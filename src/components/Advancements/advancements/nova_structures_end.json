@@ -1,0 +1,46 @@
+{
+  "nova_structures:end/find_end_ship": {
+    "parrent": "minecraft:end/enter_end_gateway",
+    "frame": "task",
+    "iconId": "minecraft:shulker_box",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAADr0lEQVR4nO1WTW/aQBTk/6RtGlISEjWt0jaogYAJMkogMalwPrTNxSf7ZPnoo4/83FfN233L2phGiLS9dKWndcDxzJuZfabR+L+2WMVDQckooeKp4Gr8rZVdZZTf5ZSME8pnOSW+3rNJRtk0+3NEiseCQVELtdD1c0GLJ13yHZRBvRpwNtUdo0spAbVEHhf6Huc+KLUVkSLUHrPEP3JaPBgwAD+b7lGuGuZ7sYYz8lBQdrOBNcVjYbvBA/NbvZeARHohpWoUucn5PlGkuC+4akFVR2kPh7rwz/wAkdp9uAOyUi4ZFAjc5lysCOoqWSUR92OKPV2ccvEanWB/Lj/UKlAJoktWsgL7JBOzgzsKDmc1BLyYws8hhachqTNFUCS7zjRjKIKHicdV71UNOI4p/nec8NH0933y98Y02PXIe+etElAdRfMvIUXfI13nEbEq/ZgiL9KKOAmvAxep5Z5oEHG3qMn+VFdzyiRWCXxVDJoOUlsgBFVADkQgoZ0DVc/VwnqMgQRQdI1uvbdDmh+FFLZD3kFk1YKLmDtPhymllyml/dQqgR3WgATIoDP4ypMQ+yhhdaCU3/QZHKC2670pAzOJw3u6bk1qCAxibcG5IYHqm32gyUAN7MgICEtG4HHQnrHH1x8mLDF2gHEdmP3wngnVW9BR3CWrIDYIESHRiVgd3AOyUIQ7bs9YajxcQCC31Px4eQ1ia0MYAbxvLBiZXSwRRcw1yICwK7ftFmX85s8ALmq012WgH2v5L5YhZLCLpQJMSj6/1CFF95AUD5eglcqQcUnUE+jF2oJuOYjWCsmDkDG5gAXstwPCRFqVzgW8OV1vQYiQwWcBMp2WMmF2PiHdiPzdMXckoYPfVnpXFXO9PgNnJgOV4JW8d0jALliA0QoLQMICHxjgGvnXZ2BgMjCqgLvAjvy45hCaEyBHzZ53AXXzYP6GCrUhDE+NBW4A5bpKwMkAnwDx3JG7REaOYWvCp2aFwBxj90SPXhtAOYpSQgCzoBOVQogHV7stHUNjx9qXkQSR3wkImAGwuajYALvsHMAQaprhA8DWMnwSUN5bE/Lfj7kav1vBSUAoAEAVmX7VcOL7WeuOJbVTD7Ifa2Bco2NUb6dH3Te9zX4fqm+K576MXg6pMw/cDPC4NScAf3s7ejrimOKejYCrC2rAGvm9wOBd/aaUF5C88WTQ4PONO35pISPBx4DB5beCHEN5HwD0RY+3XcGngGCPDeHOkKV+9Y4bLyyQQMC29vhfrl/vI2zj+XZ+bAAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.end.find_end_ship.title",
+    "description": "advancement.dnt.end.find_end_ship"
+  },
+  "nova_structures:end/find_end_lighthouse": {
+    "parrent": "minecraft:end/enter_end_gateway",
+    "frame": "task",
+    "iconId": "minecraft:end_rod",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAABSElEQVR4nO2VMUvDQBiG74d110UoOBdECFTEOnQuCkW0RpFDXdrF1UWjg9ChnGRJOvgnHBw6OGb95P2aCxEckrveZYgvPCQEwvvw8SUnxH8skq0+iPlcI3yFsi8CKB8GQSHgXIJKuRyPmNenx+LeXXGW/VmscSZA+ahB+TnG7rb4O1+ulcfFip9nXOZ9o3XitxlBQot4z/vihRqVSFXEAr1utzmBVEU06O8XeBVIkoQAiq8uxgym0ajAoMYU5OkRAe8CMi/W7O5s0XanU18kVYoFMPY6AjdnhwRQivJ+sMdXA4GIBXAPCVBF4HpywgK63EogVdGvF6ss4V04IuBEoEpQLqW0F1jOp5QuHmq/iPKyAHbBaAmX8yn/CU0FjIt1+AywEBCbSGxwBtyG4eYETKK/AtFugclxcwL35wf8J2yvgLQ9hkXb8wPn3bCqRnouPAAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.end.find_end_lighthouse.title",
+    "description": "advancement.dnt.end.find_end_lighthouse"
+  },
+  "nova_structures:end/find_end_castle": {
+    "parrent": "nova_structures:end/find_end_lighthouse",
+    "frame": "task",
+    "iconId": "minecraft:end_portal_frame",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.end.find_end_castle.title",
+    "description": "advancement.dnt.end.find_end_castle"
+  },
+  "nova_structures:end/kill_phantom_boss": {
+    "parrent": "nova_structures:end/find_end_castle",
+    "frame": "challenge",
+    "iconId": "minecraft:phantom_membrane",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAACCbXLDuaHc2cCOf3qpm4ecioN+YnuVjHlvUWx4XYtIAAAAAXRSTlMAQObYZgAAAGJJREFUeNqVjzkSxDAIBD2XLf7/4S2k9RE4MQFFN0zA9qEAPGEDpcuBbDblWiztjqlTSDZp4ziqmTEphRrrwJN3akwBKr2/E3KSmM+EAkp/UabQPEYn2vRUAJqXqZqtXn/8Afv5AmLOG89GAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.end.kill_phantom_boss.title",
+    "description": "advancement.dnt.end.kill_phantom_boss"
+  }
+}

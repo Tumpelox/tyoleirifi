@@ -10,6 +10,17 @@
     "title": "advancements.husbandry.root.title",
     "description": "advancements.husbandry.root.description"
   },
+  "minecraft:husbandry/uh_oh": {
+    "parrent": "minecraft:husbandry/root",
+    "frame": "task",
+    "iconId": "minecraft:tnt",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancements.husbandry.uh_oh.title",
+    "description": "advancements.husbandry.uh_oh.description"
+  },
   "minecraft:husbandry/tame_an_animal": {
     "parrent": "minecraft:husbandry/root",
     "frame": "task",

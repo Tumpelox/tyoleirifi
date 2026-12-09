@@ -2,7 +2,7 @@
   "minecraft:adventure/root": {
     "parrent": null,
     "frame": "task",
-    "iconId": "minecraft:map",
+    "iconId": "minecraft:buried_treasure_map",
     "icon": {
       "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAACnqEja3arq6sf8/PK7wXeHiDl+gYyIAAAAAXRSTlMAQObYZgAAAEZJREFUeNqVjzkSgDAMA3U4+v+TGQJMHCrYTrtujB+Qr21xy6oyW64TZeULZm65bsRsuzwv8hgrQDNOgGU8gkU0EnSS7z8eqkoBXX1zFmAAAAAASUVORK5CYII=",
       "type": "blob"
@@ -229,6 +229,17 @@
     },
     "title": "advancements.adventure.who_needs_rockets.title",
     "description": "advancements.adventure.who_needs_rockets.description"
+  },
+  "minecraft:adventure/what_goes_around_comes_around": {
+    "parrent": "minecraft:adventure/kill_a_mob",
+    "frame": "task",
+    "iconId": "minecraft:ice_ball",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAABGUZ5PXqhNbcRYfcxcgdZ8pfSSuf6hw/+81P/I3P/U5P/qALoUAAAAAXRSTlMAQObYZgAAAFpJREFUGJWNz0kOwCAMQ9EAsTNw//tWlBSxrHf/LSJF5O907Q6bM/qBmDM88gNlutE8WKIWu4Et6lztGKPVCTML54GeSQDkQIFhrIHcIB0lrUA6iStF2ru/Xz5kFgJnBpyeIAAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancements.adventure.what_goes_around_comes_around.title",
+    "description": "advancements.adventure.what_goes_around_comes_around.description"
   },
   "minecraft:adventure/walk_on_powder_snow_with_leather_boots": {
     "parrent": "minecraft:adventure/sleep_in_bed",

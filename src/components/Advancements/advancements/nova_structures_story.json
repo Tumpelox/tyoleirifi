@@ -1,0 +1,299 @@
+{
+  "nova_structures:story/librarian_witch_villa": {
+    "parrent": "nova_structures:adventure/find_witch_villa",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_witch_villa.title",
+    "description": "advancement.dnt.story.librarian_witch_villa"
+  },
+  "nova_structures:story/librarian_traveler": {
+    "parrent": "nova_structures:adventure/find_shrine",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_traveler.title",
+    "description": "advancement.dnt.story.librarian_traveler"
+  },
+  "nova_structures:story/librarian_toxic_lair": {
+    "parrent": "nova_structures:adventure/find_toxic_lair",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_toxic_lair.title",
+    "description": "advancement.dnt.story.librarian_toxic_lair"
+  },
+  "nova_structures:story/librarian_sealing_halls": {
+    "parrent": "nova_structures:nether/find_sealing_halls",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_sealing_halls.title",
+    "description": "advancement.dnt.story.librarian_sealing_halls"
+  },
+  "nova_structures:story/librarian_piglin_donjon": {
+    "parrent": "nova_structures:nether/find_donjon",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_piglin_donjon.title",
+    "description": "advancement.dnt.story.librarian_piglin_donjon"
+  },
+  "nova_structures:story/librarian_pale_residence": {
+    "parrent": "nova_structures:adventure/find_pale_residence",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_pale_residence.title",
+    "description": "advancement.dnt.story.librarian_pale_residence"
+  },
+  "nova_structures:story/librarian_nether_port": {
+    "parrent": "nova_structures:nether/find_port",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_nether_port.title",
+    "description": "advancement.dnt.story.librarian_nether_port"
+  },
+  "nova_structures:story/librarian_nether_keep": {
+    "parrent": "nova_structures:nether/find_keep",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_nether_keep.title",
+    "description": "advancement.dnt.story.librarian_nether_keep"
+  },
+  "nova_structures:story/librarian_lone_citadel": {
+    "parrent": "nova_structures:adventure/find_lone_citadel",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_lone_citadel.title",
+    "description": "advancement.dnt.story.librarian_lone_citadel"
+  },
+  "nova_structures:story/librarian_jungle_ruins": {
+    "parrent": "nova_structures:adventure/find_jungle_ruins",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_jungle_ruins.title",
+    "description": "advancement.dnt.story.librarian_jungle_ruins"
+  },
+  "nova_structures:story/librarian_illager": {
+    "parrent": "nova_structures:adventure/find_illager_mansion",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_illager.title",
+    "description": "advancement.dnt.story.librarian_illager"
+  },
+  "nova_structures:story/librarian_end_castle": {
+    "parrent": "nova_structures:end/find_end_castle",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_end_castle.title",
+    "description": "advancement.dnt.story.librarian_end_castle"
+  },
+  "nova_structures:story/librarian_desert_ruins": {
+    "parrent": "nova_structures:adventure/find_desert_ruins",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_desert_ruins.title",
+    "description": "advancement.dnt.story.librarian_desert_ruins"
+  },
+  "nova_structures:story/cure_villager_witch_villa": {
+    "parrent": "nova_structures:adventure/find_witch_villa",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_witch_villa.title",
+    "description": "advancement.dnt.story.librarian_witch_villa"
+  },
+  "nova_structures:story/cure_villager_traveler": {
+    "parrent": "nova_structures:adventure/find_shrine",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_traveler.title",
+    "description": "advancement.dnt.story.librarian_traveler"
+  },
+  "nova_structures:story/cure_villager_toxic_lair": {
+    "parrent": "nova_structures:adventure/find_toxic_lair",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_toxic_lair.title",
+    "description": "advancement.dnt.story.librarian_toxic_lair"
+  },
+  "nova_structures:story/cure_villager_sealing_halls": {
+    "parrent": "nova_structures:nether/find_sealing_halls",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_sealing_halls.title",
+    "description": "advancement.dnt.story.librarian_sealing_halls"
+  },
+  "nova_structures:story/cure_villager_piglin_donjon": {
+    "parrent": "nova_structures:nether/find_donjon",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_piglin_donjon.title",
+    "description": "advancement.dnt.story.librarian_piglin_donjon"
+  },
+  "nova_structures:story/cure_villager_pale_residence": {
+    "parrent": "nova_structures:adventure/find_pale_residence",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_pale_residence.title",
+    "description": "advancement.dnt.story.librarian_pale_residence"
+  },
+  "nova_structures:story/cure_villager_nether_port": {
+    "parrent": "nova_structures:nether/find_port",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_nether_port.title",
+    "description": "advancement.dnt.story.librarian_nether_port"
+  },
+  "nova_structures:story/cure_villager_nether_keep": {
+    "parrent": "nova_structures:nether/find_keep",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_nether_keep.title",
+    "description": "advancement.dnt.story.librarian_nether_keep"
+  },
+  "nova_structures:story/cure_villager_lone_citadel": {
+    "parrent": "nova_structures:adventure/find_lone_citadel",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_lone_citadel.title",
+    "description": "advancement.dnt.story.librarian_lone_citadel"
+  },
+  "nova_structures:story/cure_villager_jungle_ruins": {
+    "parrent": "nova_structures:adventure/find_jungle_ruins",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_jungle_ruins.title",
+    "description": "advancement.dnt.story.librarian_jungle_ruins"
+  },
+  "nova_structures:story/cure_villager_illager_hideout": {
+    "parrent": "nova_structures:adventure/find_illager_mansion",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_illager.title",
+    "description": "advancement.dnt.story.librarian_illager"
+  },
+  "nova_structures:story/cure_villager_end_castle": {
+    "parrent": "nova_structures:end/find_end_castle",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_end_castle.title",
+    "description": "advancement.dnt.story.librarian_end_castle"
+  },
+  "nova_structures:story/cure_villager_desert_ruins": {
+    "parrent": "nova_structures:adventure/find_desert_ruins",
+    "frame": "goal",
+    "iconId": "minecraft:enchanted_book",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.story.librarian_desert_ruins.title",
+    "description": "advancement.dnt.story.librarian_desert_ruins"
+  },
+  "nova_structures:story/bookworm": {
+    "parrent": "minecraft:story/enchant_item",
+    "frame": "challenge",
+    "iconId": "minecraft:lectern",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.story.bookworm.title",
+    "description": "advancement.dnt.story.bookworm"
+  }
+}

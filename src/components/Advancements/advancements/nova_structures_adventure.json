@@ -1,72 +1,408 @@
 {
+  "nova_structures:adventure/find_well": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:water_bucket",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAKlBMVEUAAAD////Y2NioqKiYmJiWlpZagvN4eHhycnJEb+k0X9ouWNMjT8w1NTVOyVFYAAAAAXRSTlMAQObYZgAAAFtJREFUeNptz0sOwCAIBNBWqvzvf90aKKkxzo4XhoTrHI8sI+IzU+RoyiKqhp5gPAbLEDavAybMYnXGG3iEesEMQKcF7gT4AHaggKxUJyDn7DToAb/Ewv7c+fEXrL0ElZIZxT0AAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_well.title",
+    "description": "advancement.dnt.adventure.find_well"
+  },
+  "nova_structures:adventure/find_trident_trial_monument": {
+    "parrent": "minecraft:adventure/throw_trident",
+    "frame": "task",
+    "iconId": "minecraft:trident",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbUlEQVQ4y2NgoAeYNm3afxCgSPONGzfABoBoog3DpRkkTrQBZGsGgezs7P96cQH/0TUT7Q2Q5oi5fWBD0DWDDCfKAIfKTDBGdglRmsXcLcEaQTQIgzTBMNE2gzSSHO8wf480zWQHGCy6yNYMBACktqum4kbbjgAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_trident_trial_monument.title",
+    "description": "advancement.dnt.adventure.find_trident_trial_monument"
+  },
+  "nova_structures:adventure/find_tavern": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:cartography_table",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.adventure.find_tavern.title",
+    "description": "advancement.dnt.adventure.find_tavern"
+  },
+  "nova_structures:adventure/find_stray_outlook": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:ice",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACRklEQVR4nO1VsUoDURC8T7KzsLQSsbVL4aFwaKPNoYJWElIEJbExjRiQCIppbAT1GhsbCZh0yTfcH0RlzwxO9va9JCQKggvDXd7dZWZ3Z98Lgv+YIorNfsIIfiuq9++JoHz3ddX4MeJis5+RMpi4/vwxhJkTF5t9M2NXJaauSNVBpKvgW2eMTfzSGy4lyuvKUJsRFePvRramUOp4y4gWuMgmgdmWQqmTCDZOeqmLyIJk5PMAnuH91YP7dHnnyi0gqrQzbNe6KT7U/ddtQcseO1/QrRMs7T5mxAtb18l8dJMXEFXaSVj+FhDX3pLjRis5uuym4/jAlf3K/kMqhEIsAuR+bv3WFhAZInRF+M81uDVSamQr4OxNAWG5k5GzAAaebZ72UmsTAiTjtb2LjAyEfI/fpgdCgxxrLE4qc1jvpui3eGAxfsoylkyRrSbmVowlICRybgtaI1cpp4AJmVQ/hzjnFIQqY0ALxLpLAPebM3cKCBUhlxziIIJFgcDqtSZnbzinIDLAxJy9rLvMJleujJAje+8YRhPC53T85tKjZTkB8cBcbDIuP08AwyLEvRAJ8ebhec4XOQFnN69DxCgxAELZHQV4lz2gySFAG9P0QOzInAVAJL8HIiZnARa514QhGUwfUBYmIfduRBI6a+1+PRkCJufDRgvjM0EmIvBFYZC1L3s9htrluioQEEwSUaWdGc46lFgAG81V/mCaiNV0cEt4xrn82HiCWUZoHNky49x7p8tnLSQejOPIHe4n47jRcu/tfyU+ARcTQpAh8d24AAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_stray_outlook.title",
+    "description": "advancement.dnt.adventure.find_stray_outlook"
+  },
+  "nova_structures:adventure/find_shrine": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:polished_deepslate",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACWElEQVR4nO2VwY7aQBBE+QwucFmQuJhIkczmQKSYyxwSKUf7K/z/N0c18kO1nTZkA9lTRmrhGYOruqrarFb/1wNrHMdpGIZJn6oPBe66roJ7/XMiwzBMX15fawH6/cfPWiJEPZ3IOI4VRICANE1TywnEMyx6CLjrutqxHuxdqrxzFOH8IWuGYbh24w/UXmToEAsyUH3X9yiySKTv+zeeekcxcNlZzAJ7J+JnKYF+rox9PCOQeJ4BQ9JtvFwu0+l0ygmUUmo5EX8YQeMaO7Amkub7u93uCnz89LnWTQKllOn89duVjB4AmVthi+HUbwTq4HymBNq2rcAqXauOTVNJiExmg8tO0THAXpvNZtq9vOQEznPXTmK/379RA0WyjLjHAqFj9gLX9eFw+J1AKaV2K0BIoAIEvJyIdyxQAQhM1wBDhnspgXYGFAkHxgrPB/ei1ALwcukhkirQzz7rwQKDjApgEYtEHJyEOzCkuLdoQT9nwGX3clARIRtxvJyE7yPJlMBxzkD0nT32cK7vi4B3jPSuRLyfZqC3MUTqrHvuoxTBw2PAvWMFUeWqLBJozXPfo0AkIgI83EePT4jdtaAkIXMi2T2de8i8Q6yI7wMILU5BScbO3xGco0j0HjXiBPhYLipwDi8cz0J8L7CPGfDxw/84lum/oRbj5aFz+bNxJAMuc3z1eq3X61qrW2u73V7nnMRnoUQBlxdgH0eAU+9vLYE7mRhKJ+BSuyWqux3fW5CI04EFmfd/JPXfEFF5DrL/+3dL/d6FNfwbIvnTO17dWSJB1x8K/Mz1C5aVNud5piRxAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_shrine.title",
+    "description": "advancement.dnt.adventure.find_shrine"
+  },
+  "nova_structures:adventure/find_overworld_skull_camps": {
+    "parrent": "minecraft:adventure/kill_a_mob",
+    "frame": "goal",
+    "iconId": "minecraft:bone",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD///38++3o5dLLxqV7fmuVDo9QAAAAAXRSTlMAQObYZgAAADtJREFUeNqNz7ENADAMAkFj+P1XTk2KKHRHYZl5Jc7lhSpWa6pYhzLQnvl22rZUXkn0w3IfxGEq8Jh8AHk/AOKbFvVMAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_overworld_skull_camps.title",
+    "description": "advancement.dnt.adventure.find_overworld_skull_camps"
+  },
+  "nova_structures:adventure/find_jungle_ruins": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:mossy_stone_bricks",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAADFklEQVR4nO2WTWsTURiF8ytEXOlOEBFBLA2FNooamkVrqNWGhkHLbEo7iwoS20VXLqQL10L/65XnMk94uZkW+6G48MLhTm4mc84977nvpNf7P24wzn+ep9PT08T86esg/XXis+9n83lyOEifv40z/hjx7MssCXYMEBDJwfGPdxm3RnzcPnBvby+TAQUgRhcU4HcAt65NfBYsloAHjqfLaf9wP5WOcK+CIq7syCw8pBQBEAEmO5MsBEdiWRSDYH/v5wsz0hw02WIeGFHuJgIBIpIroITf4eCCgJPZSQLrHx/lG8paA0VJigs6wm/i7wCkbiKv7UzS6tsH6cX2/W4BdV0nnPiwv5yBI5aDORLHdUukkPJ3rEE63hynZ+t3MjoFNAdNFvHq/eM0PerPITEPM1BAAsidgScG7O7sZvLRaDTHhQLquk7VtMoCdAEBzHwfLTb9MWSWiqBBit2SsvunL++l4ethnjtDWE2rnAFd4Bpy13QkHkPJFWONATuFnDWI8/VgNc8LAqppNd+91+ZBAcJ1hECMGMgkZwassXNdUATzgoCNjY20tb0137lkXEcx5oT17MbmONdZiyV2117znSXodGB61E+IGL4ZZhGI0QkJY0Zcg9wdSmLatZ9ryVdWVjIWBKy3O2KXa6OHWQxkCjGUOmNe3H2011kHIH/Sv5txYR9oDpokbErREciAGbFcOgBRJCdskZj7FAsWBNRFyBTCjAhcgVB4Lw/1aOV6D1bz56XnSxklseXpFNAEF6IgBCAGEcBsAO23/taYdQR4CmKZOvtA1YatBOsIiKUxI1lcazdk0WqIWIt5iMdxQcBWGzbmGDI+IyCWBxEEEhHumHBptSQIiMSxJ1zaB6qW3B6AgNicBKfGrmd9JdAVU68Lotc11toax9QrwCNYCondztkTgQBfRJYKtyhVpwBHDJsh9D0Q85H/OxTknn0FGE5IOxvQZcM+YC/QgfjaLmvr+94Q2gd6NxnD0Adie2aONS93D3q3Odba0nhiPIaxD1zL6qsOSuO7gp2DW7G6d8WBG7+V6n95/AIDSQ2jyBhv+gAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_jungle_ruins.title",
+    "description": "advancement.dnt.adventure.find_jungle_ruins"
+  },
+  "nova_structures:adventure/find_desert_ruins": {
+    "parrent": "minecraft:adventure/root",
+    "frame": "task",
+    "iconId": "minecraft:chiseled_sandstone",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACdUlEQVR4nO2WMUsDQRCF7//4H2xTaZnSRhuFFFeJzQkqKlrZCGnSKBzhQCQERG3FxkrBRssIKcTfcPKWfeHdZPcSjdHGheE2d+HeN29mNkmS/zXDGrxeli9PZ+XH+4OL5LfWhxd8vDkqn+9OHcSvgAx8xgjsEQQhDOLHQQZeTIUJgri/SCsgvD98u3XxbeGhf4F9sbqA+wBAUDQE8iVHBiZDC0IXIMqruoHg9/VZrSPXV+0KNUVY12lAuLeioXtjAL1ipwQEQfhCuqFWWxB9uYaFx/f2dldcjAF0262yON90oSC23qEmIwRhKUoAPDvYX3fC21vLLoIlyE9WSwXp944rIDrzvEdH1H4VZsYU3lxbcBEEuPYBEMIgcA8wIatVWPsAGSNUONtYjJeg3zt2WWsvEMQ6wizVCWt1ljacMERVmPeDTVh4Ie0FiIZA6IgKM2OIWGE64Z6ljXoHCi/UOVxyQUFA4LOCWKutMGvO54SIOtArdkYQKhgD2cualawJRFHcU4CoA912q5J9HQxB8NkKa6djD0BCTixBLrWmMMuAz2o/gLUEFRGUIGuOgdSOYd9npSAUVQgFwFXrz1BxAnDveiNr1k9BPwJipwQQ7HBrtRPLmtWm9GC1AB2fbQhES8NDiqJ6HROWaXAHUmwKcp8tXkzBWPePAGTGQ2OoZSFY8CDKJUOC8DgOdT+CDtRlzCmZeA5gac11FPVHis1oxzB44nnh0TVtxKdAlz16ubeTgb0K8weHY+j2/uyfSrgORPuCEAQYiaeNyiQoVDLLys1vAN2wU6C1phMzCcdA9E8LhW0zJvNcHTMFc8s4mQLkT4R/cn0C/YPDsPWXzvkAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_desert_ruins.title",
+    "description": "advancement.dnt.adventure.find_desert_ruins"
+  },
   "nova_structures:adventure/find_all_illager_structures": {
+    "parrent": "minecraft:adventure/root",
     "frame": "challenge",
     "iconId": "minecraft:dark_oak_log",
     "icon": {
       "src": "data:image/png;base64, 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",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.find_all_illager_structures.title",
-    "description": "nova_structures.adventure.find_all_illager_structures.description"
+    "title": "advancement.dnt.adventure.find_all_illager_structures.title",
+    "description": "advancement.dnt.adventure.find_all_illager_structures"
   },
-  "nova_structures:adventure/find_tavern": {
+  "nova_structures:adventure/tavern_quest": {
+    "parrent": "nova_structures:adventure/find_tavern",
     "frame": "task",
-    "iconId": "minecraft:smoker",
+    "iconId": "minecraft:filled_map",
     "icon": {
-      "src": "data:image/png;base64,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",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD/8NHy4sLr17LUwJ26pX+IqUiUf11vizqHclFLVvZzYEEeihY9RskadhNhSjkVYBBwzQXYAAAAAXRSTlMAQObYZgAAAIZJREFUeNoFwQFygzAMADDFeEDX/z91V8iCXWk4ADeQTDAOEInt7d7Xf2v2xG/3T9t2c5XAaqAyCcZ8oK4VGRHCyMdd4oxo8brjxaNkiZbVWUXWHlWfEGRk2k7l6uMvmJPNU1M0YVOzjV7GaiK6hK0yD9Wk9jyG070a6YgK5tXdBgPwBuXzBWnNSipa51EmAAAAAElFTkSuQmCC",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.find_tavern.title",
-    "description": "nova_structures.adventure.find_tavern.description"
+    "title": "advancement.dnt.adventure.tavern_quest.title",
+    "description": "advancement.dnt.adventure.tavern_quest"
   },
-  "nova_structures:adventure/find_illager_mansion": {
-    "frame": "task",
-    "iconId": "minecraft:dark_oak_door",
+  "nova_structures:adventure/kill_guardian_boss": {
+    "parrent": "nova_structures:adventure/find_trident_trial_monument",
+    "frame": "goal",
+    "iconId": "minecraft:prismarine_shard",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAASklEQVR42mMYXMBIkf9/oIkUQUzQACANwZh8/Abk5+fDNbjoiIEwOp+gC4a0AYgwwIr/3478f2YKA8WxMATCgD4uoG1eIAKjGAAAG/3YOLOUvh4AAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAACk0cKRwqx8s6RVmopTmIJDgG4zaVswZFYuYFNEStN+AAAAAXRSTlMAQObYZgAAAE9JREFUeNpjwAJYA2AMVSgrVVDEAczgFFQUDQAzjARNTcBik5QChUQKgIzJyoqCFhA5JcEIMCNIWRkoA5JTMoUwpppGQIxkD22A2tKBbDcA1moLoYUJByEAAAAASUVORK5CYII=",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.find_illager_mansion.title",
-    "description": "nova_structures.adventure.find_illager_mansion.description"
+    "title": "advancement.dnt.adventure.kill_guardian_boss.title",
+    "description": "advancement.dnt.adventure.kill_guardian_boss"
+  },
+  "nova_structures:adventure/find_witch_huts": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:spider_eye",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAZklEQVQ4y2NgGAW0A9W86v9BOJRJCYxJ1jxXTvf/g5NnwDSIr8UgQLwhIBsfrNvy/0h8NtiAVDZt0g0AaYTZTpYBMI0gDOKTZAAIgDQgY7IMQXcRWQbAwoPkcED2CtmakQ2hWYoFACSiSEOc11stAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_witch_huts.title",
+    "description": "advancement.dnt.adventure.find_witch_huts"
+  },
+  "nova_structures:adventure/find_toxic_lair": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:slime_block",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACZklEQVR4nO1WPUvDUBTNJLiLuAgWP+rk0oIIKQ5WkL6pRQcdswguDnUQOjkogltHK0JRQZyDP6BjB39HfobcNCccb99Lov2YfHBoel/6zrn3ntzU8/7XBKs9CMLO10Uon8FnI5w7cUcwVNfDIJwt8XAEyRhABSAE8ZkQtwcjgOTs4yD9jj2NPxMHdChny3DFdPxXFelQprjmAyVrZM7g39limR4xvdqPwwH0VR+qyRDTv9ftQswqwPRqYeO5Guleu3pbBPx7OXfvYTPa6KyOC2j1/bD5Wo8h16fv9cjmei49x/L8UrpZjraul8LS1Uq4cO6NC/C75ZQcQqQi9cedKH7Ekuc9j1y3qHK7HQkpsHjpxZ/WFjQTUgEE4fr45XBUEeWJVJzyhGQMMgGyzxXgd8sxdu/XUzGMo6dq5JqEIqZyt2bNuFAFWn0/JhFygQiRGERBhMRO3vZTIdxjMZhAk0vfWUimAF8RMnAPKoYDQQxSlBzkiOdWwCdylwjsSZVAzg7nzGWPs5c9uTdTgLGQS7ZoDe+j7Dhcl5orAYFWAb4iZjKIgy/4PiFF6ZG9Np5GpgBDcD0JDJTZ5njtfpTf6oFWYi5ugzad9gAE8DNuawP7IleAKQgtAARChj5rUYhb3wVNMhlGss317BG5RwtwlR9VcAowyaF4DG2e0HtFBLApeVCNCZDFmfNQYmEwpuxDgGvsshf0oPKyliED6tmANkGgNpfuPY/mXGK9QIpXNLdCC0CWLIiHkDfJ8pMK8B8WiNIjGMSogDfNZWgsA0Km5//EGect/sOCl41zwMxyGRrFcyWe5voGPH5oYn3VWRYAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_toxic_lair.title",
+    "description": "advancement.dnt.adventure.find_toxic_lair"
+  },
+  "nova_structures:adventure/find_tavern_unsafe": {
+    "parrent": "nova_structures:adventure/find_tavern",
+    "frame": "task",
+    "iconId": "minecraft:bell",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAAD+/73/9o3/7E/+1jn1zCfTljK0ZSqDW0qcTxZfNSNAIRQzGQ49alwmAAAAAXRSTlMAQObYZgAAAFJJREFUeNpjQIAVq3avWr0ayNi158zuPXtAQuxpaQVguVJnk0wwI8XI2BPCUEJnlMAYSYJKmmBGmYsLWBeboqCQUgHIPGcXZ7MJIKGZQMCABQAAkUwWP9V0SPAAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_tavern_unsafe.title",
+    "description": "advancement.dnt.adventure.find_tavern_unsafe"
+  },
+  "nova_structures:adventure/find_stray_fort": {
+    "parrent": "nova_structures:adventure/find_stray_outlook",
+    "frame": "task",
+    "iconId": "minecraft:packed_ice",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACO0lEQVR4nO1Vu0oDURTcz7G29g+st1zQQli0stlCxCIQSCWYKmnEFD5JPkCwS2MTDNHSz7BI5ZXZZMLk7L03CXlUXhj2mZ05c87cJMn/WmNd3v+4em/seEx2tZqvvy6GrRHXe2NHkAznb1/OdfpVbMXqpqkW9wgVSJFrtabTd3Nk+tEQGavXexS+EnFHgB9bMbxHInXCurFUa9LawFtZDEoWGkgrjPAKSGsDlzWGFRIls9DW+BzS9uH9w/PHEhUBWWNYkuc3nzOE+s0PY/pxfP+eWMs0aHt4fXD2UhLvnzy7vaOnqoBciIHrhw9XtEclQtbGnOEzErJynEcFFO3RHDldwdFaGpoJWo2qAYigEADnUQeyxtDpTFAErtmaENRqC5BTVHQGMhEAF3gPoDOA9h4E+PDxxd1MAK5ZMZ0IDmE6rVadYMUgUzfYGhxpKytjn7XnfKbuRGOYS8WECuC7gFaI6lUQ7ys57wdbkHlAJ9QZgiQaMYqyzkRjWEx7rWkgbETVJa1Qe22r52wsjGG+JChMSZRc7dbqow4Unqq1/9YZwPZaydmC06vbudZ4Z6DwEOvA2U2K79isa+UghPUUE90HCtn57KQDIG51J/uCvqeVaStsGuw7C1OQmlhqAvS5j1wToOSamIqARVH0CdMY2ijaJCg5ZiKJrcyzGdn8UwB7roOnAvRPyWt9bPliZ/8z7A7ns9s79ausPCAAsBm31iebXJkZSJ+ArRDbpRuSrT7Z5Wp1JynYOfEm1x/9hsurR5lRsQAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_stray_fort.title",
+    "description": "advancement.dnt.adventure.find_stray_fort"
+  },
+  "nova_structures:adventure/find_shrine_plus": {
+    "parrent": "nova_structures:adventure/find_shrine",
+    "frame": "task",
+    "iconId": "minecraft:waxed_oxidized_copper_bulb",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.adventure.find_shrine_6.title",
+    "description": "advancement.dnt.adventure.find_shrine_6"
   },
   "nova_structures:adventure/find_pillager_outpost": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
     "frame": "task",
     "iconId": "minecraft:crossbow",
     "icon": {
       "src": "data:image/png;base64, UklGRtoBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEMAAAABDzD/ERGCcds2kgykgLQyu/udo/UUsMVc3wBzONNDRP8DgMSutD8mbxK6gdav8HTdWnDv8enCfG/SlR3emGGdAPZMAFZQOCBwAQAA8AgAnQEqIAAgAD5tMpRHpCKiISgIAIANiWwAsSVBUB3BTA0QQYDbnzTNfgGhVewDnw1e/kjqPP9754/7fosUQfLxGtLRx0gj272+H0dabIgA/OUuqEx3bt6odEmXhg6v1Ky+ljvcBNGC3V3f4PUsZ6HIoTaN/9mS3Ry1xleTrX5x+zWe2McN+uZudsOZ5kqyc3jIf6q5zYXBAoy6qnqY4YDO8i8DDFfxvV8CgUoL412O/956poc2A3WbXTSVtuAd3Ff0qxU3YUfvWB6v60z6cIvU5JAhqQ327Ay8gEVu2IFee10dXMIyuceW+z7JjebiOpMyCv/DzStPCf8GOL6px/syc7r+QrtbgNckMZVvltNCn229R0pCemO/B0rXj0+95z1r+P08zHLaFav9H6/FuZdNVYI1cA2f7ETOsppPHsiwVTWp1ykjW7Q8r60lhmtnDEM3i6+IyE6YYX/3RTUY/KIeXEXwSYzaOPQ9w35uAAA=",
+    },
+    "title": "advancement.dnt.adventure.find_pillager_outpost.title",
+    "description": "advancement.dnt.adventure.find_pillager_outpost"
+  },
+  "nova_structures:adventure/find_pale_residence": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:pale_oak_door",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD/+/jn4+Hdzs3HuLiwpKSId3dvb29fX19KSkrWSBHzAAAAAXRSTlMAQObYZgAAAERJREFUeNpjwALYlAQFhRRADNXQ0FAQg7O9vNxFACxiYmICZoiiMziBupqgusLDwQxRF/dyhBqoOSZwcxRQ7EoDggQGAJIjD1K7WzE3AAAAAElFTkSuQmCC",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.find_pillager_outpost.title",
-    "description": "nova_structures.adventure.find_pillager_outpost.description"
+    "title": "advancement.dnt.adventure.find_pale_residence.title",
+    "description": "advancement.dnt.adventure.find_pale_residence"
+  },
+  "nova_structures:adventure/find_illager_camp": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:campfire",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD+/vv566vvzVbfohvCnWK4lF+fhE2YeEnJbAOWdEGRcUJ0WjaxPwBfSitMPSY2Kxv8xuXJAAAAAXRSTlMAQObYZgAAAGJJREFUeNp1j0sOgDAIBe1XsbzS+5/WQjSRGtlMZvI2bL+H1bEUIvh99gWUM8F5Su+iHmd5XEA5hkSQ20stFAJNDHMpe0WImBhapNd6duamsMBdhFszWDgO5qldVxqGu+/XF9Q9BR3Tq8mHAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_illager_camp.title",
+    "description": "advancement.dnt.adventure.find_illager_camp"
+  },
+  "nova_structures:adventure/find_illager_barracks": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:cobblestone_wall",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.adventure.find_illager_barracks.title",
+    "description": "advancement.dnt.adventure.find_illager_barracks"
+  },
+  "nova_structures:adventure/find_dappled_townhall": {
+    "parrent": "nova_structures:adventure/find_all_illager_structures",
+    "frame": "task",
+    "iconId": "minecraft:poplar_sapling",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAABg0lEQVR4nO1UvUrDYBS9k0s3XUQhUKoFi4RqFmsRG6dAB9Ghs1CfQWcnB5cuPkOh7+Dsi/geV07SE65Bm3z5cdAcONwvX5qcc893U5EWLVqUwOq6qx9PR8r6crGv7/PD9BqU38BsMojFQe7x2u7VgpXpLtvldOwrzID4HYhEQGkCV8OBkuj0uyQaEZ+OfQXvb07jl1OU6TQiOpsknTJme892DBO1i1vwjOXfYRltKVjm2WdfdL6XEGtnYVnXtzvRx+OO0wsg+Bom4qhgYRPLtSiFF6NOXF1MQOyhJ3re344r9lhzsRglQhTGOgq82FDR40DnqDAgZREFnoIwgQpDMFE0ekvnGSBowMa/KQWIM3oIozrPgJ1+dkwj9oiyoABEGT1MOM8AwLhRKZ43A1YAHTMFzkNpnPW76deQNwP2C/C93TSFygZERHgEm1LgEGJNA5VxOex9MfDTDGSPITio2YArYCA82almIgo8hYHb0N0EDFT6I7IzACPiAAjXNgMt/jQ+AbfBKrRAQw32AAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_dappled_townhall.title",
+    "description": "advancement.dnt.adventure.find_dappled_townhall"
+  },
+  "nova_structures:adventure/find_catacomb": {
+    "parrent": "nova_structures:adventure/find_stray_outlook",
+    "frame": "task",
+    "iconId": "minecraft:chiseled_deepslate",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACKElEQVR4nO2VvWoDMRCE/RhurCYncHMXCNhx4UBcuUggrd//RS6suC9M5iTHxLGrCIaT7m9md0erxeJ/XDF2z8/j4XAYu64rWNxr9H0/BhDw9v5RcHMhb0ICQggCbiak67oSbeB0OhWoCJ5FNhRXC+mmCEkz1yDjqqUAV2dkN0UEkSIIeHYuC3x7sUdSSl81JWoHJLzjftDvdV0rzUzA0PdjiEBIKwMBSJSMuUerQuK6XC4LqgI2m824f3n9JkR/TARhQoS40JpZ4z2I1+t1wUxAznlUES7Ea+y+UHItFcTD41NBkHcPD3UBeQICzglReI1bxIHValVQFZAmIoRENkCtNO50rTGkCIC46YG9EABKomWpCXFijZiU87wpIOc8Ho/HgpoAROg13nFiJ3cB2+22oNoHhr4vCBFBosYMxNxLEz+HiFTrvZjHvXgWxLFumnCYyBBCb/A1Hok1P9Qac4/Idd3cBSmlWa3VmBD72s0VqK0pDyKqArJsQTLhpnSzOhkkLQExbwpIKc0y4NsTj2BWBGAuyqHkRI1Bq31gkDprBrRBkSE1q5uLDFAaBHhfaO6CTWXLqem8RK0Igbdg5k0P5GmbKRHbUs8KsoDLtQ+wjszoPcRWSxBDzeaG9PMBoZiq1YS8HzQ7oY7WmYAYhbvcOyJRX0T8U0a0SZEFfqw+0I74K+JzQrw8Sq4G/BNiH94POAvUYDchPifEW+/iniPJcXxX4r8cn2H3yTtPaMSgAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_catacomb.title",
+    "description": "advancement.dnt.adventure.find_catacomb"
+  },
+  "nova_structures:adventure/find_all_wells": {
+    "parrent": "nova_structures:adventure/find_well",
+    "frame": "challenge",
+    "iconId": "minecraft:water_bucket",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAKlBMVEUAAAD////Y2NioqKiYmJiWlpZagvN4eHhycnJEb+k0X9ouWNMjT8w1NTVOyVFYAAAAAXRSTlMAQObYZgAAAFtJREFUeNptz0sOwCAIBNBWqvzvf90aKKkxzo4XhoTrHI8sI+IzU+RoyiKqhp5gPAbLEDavAybMYnXGG3iEesEMQKcF7gT4AHaggKxUJyDn7DToAb/Ewv7c+fEXrL0ElZIZxT0AAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_all_wells.title",
+    "description": "advancement.dnt.adventure.find_all_wells"
+  },
+  "nova_structures:adventure/find_all_taverns": {
+    "parrent": "nova_structures:adventure/find_tavern",
+    "frame": "challenge",
+    "iconId": "minecraft:compass",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.adventure.find_all_taverns.title",
+    "description": "advancement.dnt.adventure.find_all_taverns"
+  },
+  "nova_structures:adventure/raid_pale_residence": {
+    "parrent": "nova_structures:adventure/find_pale_residence",
+    "frame": "task",
+    "iconId": "minecraft:ominous_bottle",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAAB+RTzQlHY6eH9KyNUeR1ITJTCiYphJM0gjHyoMBhmoAC//AEhXB3HmAAAAAXRSTlMAQObYZgAAAEpJREFUeAFjwAqEFCE0s4txAISVKAaVMmBFY7AAmRBGeQWE4TGjsxnM8Fw1E8xgnn1izk4HECOqc9VSEIPBdNbKELAa1tBgAySbAfBND0qWJYdzAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.raid_pale_residence.title",
+    "description": "advancement.dnt.adventure.raid_pale_residence"
+  },
+  "nova_structures:adventure/master_quest_trader": {
+    "parrent": "nova_structures:adventure/tavern_quest",
+    "frame": "goal",
+    "iconId": "minecraft:filled_map",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD/8NHy4sLr17LUwJ26pX+IqUiUf11vizqHclFLVvZzYEEeihY9RskadhNhSjkVYBBwzQXYAAAAAXRSTlMAQObYZgAAAIZJREFUeNoFwQFygzAMADDFeEDX/z91V8iCXWk4ADeQTDAOEInt7d7Xf2v2xG/3T9t2c5XAaqAyCcZ8oK4VGRHCyMdd4oxo8brjxaNkiZbVWUXWHlWfEGRk2k7l6uMvmJPNU1M0YVOzjV7GaiK6hK0yD9Wk9jyG070a6YgK5tXdBgPwBuXzBWnNSipa51EmAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.master_quest_trader.title",
+    "description": "advancement.dnt.adventure.master_quest_trader"
+  },
+  "nova_structures:adventure/kill_cave_spider_boss": {
+    "parrent": "nova_structures:adventure/find_toxic_lair",
+    "frame": "goal",
+    "iconId": "minecraft:fermented_spider_eye",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADTmojEX2udHi17DSdlBitVAiJFBSE5BiAoCSIqABBqhS70AAAAAXRSTlMAQObYZgAAAENJREFUeNpjIBKwlxdAGCXG7mAWh7GQiReYYaLsDGG4mDiBGSUmoWAp9jRnV7cFIJHKmWleUIOWRUEZSxZAGVzI9gAA4IUMdq0ZhF8AAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.kill_cave_spider_boss.title",
+    "description": "advancement.dnt.adventure.kill_cave_spider_boss"
+  },
+  "nova_structures:adventure/kill_all_minibosses": {
+    "parrent": "nova_structures:adventure/tavern_quest",
+    "frame": "challenge",
+    "iconId": "minecraft:diamond_sword",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAAAOPzYIJSAz68uk/fArx6weincVY1VoTh5JNhUoHguJZycazUdMAAAAAXRSTlMAQObYZgAAAExJREFUGNN1jsENwDAMAgGndpLuv29/jZFa/+4QwkA/ks5jyPky8cHxwyQAxslZNAaYiux9Zlb4A0XjNcVu1r0hvYacGwB0Rq0OSC4ehwkBE0lygnsAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.kill_all_minibosses.title",
+    "description": "advancement.dnt.adventure.kill_all_minibosses"
   },
   "nova_structures:adventure/find_swamp_village": {
+    "parrent": "nova_structures:adventure/find_witch_huts",
     "frame": "task",
     "iconId": "minecraft:glass_bottle",
     "icon": {
       "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbElEQVQ4y2NgGNTgSq7nfxBe6a76n3TNT7//P7N+KRxvPv+GNENAGkA2g/B0czHSDYAZAqJj+w/9JysMKDIAFAbIfJIMgWlG9zdRhuDSTLQhFBuAS2P32gvEBSguBUQbgE0RSZqRDUHHNMlwADOSe7Rn5KNOAAAAAElFTkSuQmCC",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.find_swamp_village.title",
-    "description": "nova_structures.adventure.find_swamp_village.description"
+    "title": "advancement.dnt.adventure.find_swamp_village.title",
+    "description": "advancement.dnt.adventure.find_swamp_village"
+  },
+  "nova_structures:adventure/find_lone_citadel": {
+    "parrent": "nova_structures:adventure/find_stray_fort",
+    "frame": "task",
+    "iconId": "minecraft:blue_ice",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACMElEQVR4nO2Vv07DMBDGM/JIjPGYlTlSl27NRscidWJE4gE6VQzQAXXjEViRqr4Mao0u8Wc+X840qH8kJCydnNhtv999d3aL4n8cMSaLTy/RLHdtFJcazXLntbjEdLVv42zC09U+igFAQ3CcTLhRgiwqUM/v3ufgjnJkooQkHt76IQAyY58hsCfzrzJuKBtkBwHA8DtmdoiB+TumqJttzTqyldoNhFUi3hvUH2629eW8Cy3ADug1q+4MATcwX41ffTFa2wAuQFT3XbC1/CNWpgzJPYG4uX3y15OXTtwCKOffAAwhz7kjx+/8zACSsQhLxOzrAQAlhawLjM4KYdU9CtXrmH0LUGcAqpAtl4IBJMaPG3+3+Mj2CGqcZFqvowtxbTQAoAolEFGZZU3E5R1r3CPyo4l4eIcg1uNnciVwIXtkC0FAQRzuxIxUoO7Jft2t/whQhgaEsEDAAYD1ABQELE9qHsTjacgBVCTOwXDsVgIQ6i0iUYgAACZ72YuoUgDoBd2cEYCaDVmax45mswROXUIsrrOGU20JqL5ce27I+ExOmABO3Yb6QuLjCEDOUl86DJA4lbsJSwoLgGc0Jx81LY693tE8BOCMK5nvBnbByj5newI21AEXYLjuWBMXGCBrOwHFW9EapdGEuuv1bamt7XW+IW46wEMfQ10SdkQfsSTqgZnnhlV/fTSti4jrPyjjQwNNlwUw/gNiA55yVIYL2f+Ac44x9YgWLy45Knbgr44vcm9veXxJYScAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_lone_citadel.title",
+    "description": "advancement.dnt.adventure.find_lone_citadel"
+  },
+  "nova_structures:adventure/find_illager_mansion": {
+    "parrent": "nova_structures:adventure/find_pillager_outpost",
+    "frame": "task",
+    "iconId": "minecraft:dark_oak_door",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAASklEQVR42mMYXMBIkf9/oIkUQUzQACANwZh8/Abk5+fDNbjoiIEwOp+gC4a0AYgwwIr/3478f2YKA8WxMATCgD4uoG1eIAKjGAAAG/3YOLOUvh4AAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_illager_mansion.title",
+    "description": "advancement.dnt.adventure.find_illager_mansion"
+  },
+  "nova_structures:adventure/cure_zillager_pale_residence": {
+    "parrent": "nova_structures:adventure/find_pale_residence",
+    "frame": "task",
+    "iconId": "minecraft:golden_apple",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z0sOgCAMRVGg70P3v2EDptEY9c3uSSdt3/OjNX8PJE/7SnZOgXZ1jN77CNoFewgWIBAAArnBJECCN+BqBrOVYFF1s1aCKmgpSmeX2M58f/oACs4CWTAWE9cAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.cure_zillager_pale_residence.title",
+    "description": "advancement.dnt.adventure.cure_zillager_pale_residence"
+  },
+  "nova_structures:adventure/conquer_miner_outpost": {
+    "parrent": "nova_structures:adventure/find_illager_barracks",
+    "frame": "task",
+    "iconId": "minecraft:iron_pickaxe",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD////Y2NjBwcGJZydoTh5ERERJNhUoHgsYGBhl7cYfAAAAAXRSTlMAQObYZgAAAEVJREFUeNpjwArS0hLANJuQsVopmJU509gDKllkCaHZI4wmgBklDZMnQAQYgAywAMOkCRABhokTIAIMnFABqBYoowPNZgA3CQ9j/SFa9AAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.conquer_miner_outpost.title",
+    "description": "advancement.dnt.adventure.conquer_miner_outpost"
+  },
+  "nova_structures:adventure/conquer_barrack_captain": {
+    "parrent": "nova_structures:adventure/find_illager_barracks",
+    "frame": "task",
+    "iconId": "minecraft:ominous_bottle",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAAB+RTzQlHY6eH9KyNUeR1ITJTCiYphJM0gjHyoMBhmoAC//AEhXB3HmAAAAAXRSTlMAQObYZgAAAEpJREFUeAFjwAqEFCE0s4txAISVKAaVMmBFY7AAmRBGeQWE4TGjsxnM8Fw1E8xgnn1izk4HECOqc9VSEIPBdNbKELAa1tBgAySbAfBND0qWJYdzAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.conquer_barrack_captain.title",
+    "description": "advancement.dnt.adventure.conquer_barrack_captain"
   },
   "nova_structures:adventure/loot_illager_hideout": {
+    "parrent": "nova_structures:adventure/conquer_miner_outpost",
     "frame": "task",
     "iconId": "minecraft:deepslate_emerald_ore",
     "icon": {
       "src": "data:image/png;base64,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",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.loot_illager_hideout.title",
-    "description": "nova_structures.adventure.loot_illager_hideout.description"
+    "title": "advancement.dnt.adventure.loot_illager_hideout.title",
+    "description": "advancement.dnt.adventure.loot_illager_hideout"
   },
-  "nova_structures:adventure/tavern_quest": {
-    "frame": "task",
-    "iconId": "minecraft:map",
+  "nova_structures:adventure/kill_breeze_boss": {
+    "parrent": "nova_structures:adventure/find_lone_citadel",
+    "frame": "goal",
+    "iconId": "minecraft:breeze_rod",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAACnqEja3arq6sf8/PK7wXeHiDl+gYyIAAAAAXRSTlMAQObYZgAAAEZJREFUeNqVjzkSgDAMA3U4+v+TGQJMHCrYTrtujB+Qr21xy6oyW64TZeULZm65bsRsuzwv8hgrQDNOgGU8gkU0EnSS7z8eqkoBXX1zFmAAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAWElEQVR42mOgOwjPmfvfLq79P9maty499b+q6ch//aD6/yRr3r/+JEgzyAXkaZ7aexmsmVxnU6yZ/n6Ghzb9o4r+moGBRE5oI0BO2WpEIiEHAJ0M0TwQAABFm4JBm0Q9dgAAAABJRU5ErkJggg==",
       "type": "blob"
     },
-    "title": "nova_structures.adventure.tavern_quest.title",
-    "description": "nova_structures.adventure.tavern_quest.description"
+    "title": "advancement.dnt.adventure.kill_breeze_boss.title",
+    "description": "advancement.dnt.adventure.kill_breeze_boss"
+  },
+  "nova_structures:adventure/find_witch_villa": {
+    "parrent": "nova_structures:adventure/find_swamp_village",
+    "frame": "task",
+    "iconId": "minecraft:cauldron",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAG1BMVEUAAABnYWFZWFhPT09JSEg/PkI0NDgtLTIbGyGy1Y61AAAAAXRSTlMAQObYZgAAAFRJREFUeNpjwAtYXFwgtHtHO5il0tHR0Z4AZCSpd7S7FgAZboImLukghpNZaloomCFoHgpmJAsqu4aDGO7BJqHpDkBGQXlQeUEB2MgSIAUGbCg2AgAFXRNUfZjCgAAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.adventure.find_witch_villa.title",
+    "description": "advancement.dnt.adventure.find_witch_villa"
   }
 }
