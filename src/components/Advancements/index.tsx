@@ -4,6 +4,17 @@ import en_US from "./lang/en_us.json";
 import AdvancementIcon from "./Icon";
 import React from "react";
 
+function truncate(str, maxLength, suffix = "...") {
+  if (str.length <= maxLength) {
+    return str;
+  }
+
+  if (maxLength <= suffix.length) {
+    return suffix.slice(0, maxLength);
+  }
+
+  return str.slice(0, maxLength - suffix.length).trimEnd() + suffix;
+}
 const Advancements = async ({
   children,
   className,
@@ -71,18 +82,22 @@ const Advancements = async ({
               {!hideTitle && (
                 <>
                   <p className="text-center">
-                    {
+                    {truncate(
                       (en_US as Record<string, string>)[
                         advancementsData[key].title
-                      ]
-                    }
+                      ],
+                      30,
+                      "...",
+                    )}
                   </p>
                   <p className="text-center text-xs">
-                    {
+                    {truncate(
                       (fi_FI as Record<string, string>)[
                         advancementsData[key].title
-                      ]
-                    }
+                      ],
+                      30,
+                      "...",
+                    )}
                   </p>
                 </>
               )}

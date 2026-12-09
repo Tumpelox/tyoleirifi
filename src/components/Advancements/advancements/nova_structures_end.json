@@ -15,7 +15,7 @@
     "frame": "task",
     "iconId": "minecraft:end_rod",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAABSElEQVR4nO2VMUvDQBiG74d110UoOBdECFTEOnQuCkW0RpFDXdrF1UWjg9ChnGRJOvgnHBw6OGb95P2aCxEckrveZYgvPCQEwvvw8SUnxH8skq0+iPlcI3yFsi8CKB8GQSHgXIJKuRyPmNenx+LeXXGW/VmscSZA+ahB+TnG7rb4O1+ulcfFip9nXOZ9o3XitxlBQot4z/vihRqVSFXEAr1utzmBVEU06O8XeBVIkoQAiq8uxgym0ajAoMYU5OkRAe8CMi/W7O5s0XanU18kVYoFMPY6AjdnhwRQivJ+sMdXA4GIBXAPCVBF4HpywgK63EogVdGvF6ss4V04IuBEoEpQLqW0F1jOp5QuHmq/iPKyAHbBaAmX8yn/CU0FjIt1+AywEBCbSGxwBtyG4eYETKK/AtFugclxcwL35wf8J2yvgLQ9hkXb8wPn3bCqRnouPAAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAuElEQVR42u3VtQFCMRAGYFbCB0Bq3B3S4TXulLhTZRuGYAgGON7hUGKH5KT+v6eRiRIl6mtr2anCZr3abdhtBhIALobTAIZVwA37zLgEgFlvDwh5aQB82QNcFvbiEgE43wMYIwBwvgcwRgQQgOWSFnB+CcPSemk/Q3pAyEYAmFSBz9oIIPoTTvZnAQuY/xDQKufg9jjOxmLvQbhsJsim44CIyzUadKBVyd93JxAhYTAUw+8OFiVK1BaIS8eXR96KsQAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancement.dnt.end.find_end_lighthouse.title",
@@ -26,8 +26,8 @@
     "frame": "task",
     "iconId": "minecraft:end_portal_frame",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEUBAABBcmYuV00kQjqXxJGzrXjq77e+wIUDEg4GGRQqSkIaLSkeODJif148TjoTIx8MHSPh46oHEhYPIihuVj1ENSYJFRh+ell2bExJQi9OSzeDf1lUVjqJjF+ZnnNRTjeOk2meoHlYW0FhY0teYUf9lDXFAAAAAXRSTlMAQObYZgAAAXFJREFUeNrMjbWBBQEUAg+efF/X/htdd4mPdAb4+39Bm1tMigCXWGnuJgQu2jQj3R8nK4DZgwSfT0qrqAIb3JeBV5tWobsNK/M33MkODwrgDplW3u9+wB0YuNDaiODz6YXvr1ceD3eww8SDqi0OwlGIolkhjYjZtZNkEtIs6hXtj8z00eMkLwYhjcqqGhQSEBlwXTd1jkWCQDEIQ/ffzUqhyv3POCnjlu17kNB1mfAs/v5Q0P2OiTdnwr3sErxvyt51fX81HJF+IxPkWYYhZSjHPg7zdJ3AhfHI8asg99IUufFrmK+NqNR53jbiVyEFTGiKlwfC5qI27OhdCBLSgwXY2C0Qrqth52op1YR8e0liyrDsmGiYi6qWtw/ehyRQ7uV5nNsImEslfq8I+JBFJN3YS8xUgGqMxPhgQUNCcoLF3F4jzNHguxJytqKiMZaq9bX/mwIaUlaOkQue/05IN35Uogj8dzyeaNv+fySp/oP+ywtRASd/hskN3AAAAABJRU5ErkJggg==",
+      "type": "blob"
     },
     "title": "advancement.dnt.end.find_end_castle.title",
     "description": "advancement.dnt.end.find_end_castle"

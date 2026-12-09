@@ -136,8 +136,8 @@
     "frame": "task",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancements.story.enchant_item.title",
     "description": "advancements.story.enchant_item.description"

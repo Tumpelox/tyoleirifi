@@ -15,8 +15,8 @@
     "frame": "task",
     "iconId": "minecraft:tnt",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAVFBMVEUBAACPLBGMjIznQhivFSdVVVURER7YLhqWKw9XEwpGCA+MHhFxDRlcGgk5EgddHQukpKRlZWWEhISOi4tXVlYjIzdRUVEWFSJ6cnMRESYLChhLRkcIyBRoAAAAAXRSTlMAQObYZgAAAVpJREFUeNqUT4MBBEAM+yZNT9p/27ddG5s/wQB+SLuZRPr7blAyvZ7iNFcweBzC524pkgBAySQg3XXT96zYgyA/Rs7dh3ZZQIoDgCEJ4HFKzp5oUngKRWjvBeiJpR4KWuvZDGCc37QAyDrqPBWslltKhjiCwJRGmeWmoPWezUG6m28rIY8Eh2EohK7d2m9q97/nYJOiTI8lrXhAwuWG+gpcKVcT3R2wE8DDz8X/G0YoBA4CojdgwlsWKATMCKi6CAFwUAiEpTAm5FJU9RUw6MmMgLjgqjwBs6hhtbEiKwLcpYgSsEiBC6YRyFnUVVxddTu7LeGLaI3APANxcdwi+2GpRkIF5PUx1ImgAlX70SCnOOWxW3LeiGS1sGqQx/Xz1DMQFT2M7m7qeb4ApqCC7hvAb5s59YwUuO9Tj1S7FJRt48ipx15mSjd15+5THgDd3yIEvleJbHS/8X0AgGgfhTg3QQAAAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancements.husbandry.uh_oh.title",
     "description": "advancements.husbandry.uh_oh.description"

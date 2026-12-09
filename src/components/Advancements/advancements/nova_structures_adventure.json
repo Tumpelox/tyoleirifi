@@ -26,8 +26,8 @@
     "frame": "task",
     "iconId": "minecraft:cartography_table",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAdVBMVEUBAAAQCgUTDAUYEAcXDgcdEwkfFAkhFgoqHAxSNxpOMRhILhdELRM9KBI5JBFKKhg3IRZxeG2ampqpqqkvHg4oGgwlFwsfEwkaEQgAVAAAZwBWeiY+Pvc1NdXDw8M1JBEzIA8vHg+6n1+DbTX25b35+e9nZ2fv1ZmCAAAAAXRSTlMAQObYZgAAAZNJREFUeNqVylUCw0YQA9A3axeSuBwq9/7HKjOGyKsy8/uakeR/eu211173OwUAr1BieAcAIwDP5lZPkrtVTn8erE+cI+okNpdv/M56tVouF89snnlmuVwtf/iWQMHmomNf/RMPq7OnlHI+on5To+ZvrnN7+dMez32Wykljmd77ch/KPDy/Hrwz1JAvu7lT7Pr5pc9tVarMmvemS9clyd0Ii2t8bKsYzMajiNyHolHTKutNXvz4w97ho56k3/uDYkSSykvX1AerZ+oDEbmNxjkYCZDFKp9dED2tKgUaqXJQJpd1Mvf5nop0PWg4KCop1pv7vQbSNGloqGNBHaKC6nSdCo1aLqleKEmbIepRikZhOihTOVIiTTKChhI4Hioh6LQmQSMHgWWpSfU2A0CjnMqE5BCt+tgoUoUGSw5iAg2NVAINqg4TFMUAYA4NLRyoUOlBp+uVByMf2tXqKGQiMmtaJEEBO4tzX10W+js11MPwoIMR+MiuEFIxzI8EMPLL5Ayou+4v7Xebt2pozd/b7ar5f74FMH/hECEs7vMAAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancement.dnt.adventure.find_tavern.title",
     "description": "advancement.dnt.adventure.find_tavern"
@@ -169,8 +169,8 @@
     "frame": "task",
     "iconId": "minecraft:waxed_oxidized_copper_bulb",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/octet-stream;base64,UklGRgACAABXRUJQVlA4TPQBAAAvH8AHEAehoI0k5fjumRS8f4//NhRGkmTcvc3807QYSZKUiMEdbv7/H+rq/MetvTOOPzDCEGAsCfmC0RtywT7xH3jnF4YhAuhgjBQopGJk+kf7MGrgpkRgiQogf8wwbNQJWZNDPokbrEdNBWGAYFtb1AZoQIbYiBEzONTsf5UVyLSC74voPwO3bRvxlu+Q6/zF48vHsGD9KE0kZ2xvp47oJwId3wr9tKw9BgAdV3J7o4JcVvZ40tLT0C/oUbT7x4n1GFiFAQvuGwf0Hf8umPLV37mt3IpwY4+lRx7qgqKoaHLl1hwKI28DOs7rk3aWjhtbb1RF38Yec9cPqMKeKJpatBq5mY6ciI5FgmSDgj5ZxzjmME/AmtuBUNKICqxDGjWYBsxovUDIRM1ZYKR2Z+DU0kNJn7Fm3S5pd4tE62kUEYSirIy0ZBZPmTnsICRCU0u0cdRO42xbL6CkNyLQN6oqSYy/1A4athVQlObnGLxAxWnEX1wtmUnA/PCYm60B+vovseSD2S+pKuPZOnC86jTG/DmA4uh3CChE2h01cM4gUK57W7qlU5a0fVbig1DShPLFRV1wsEQrZAVBFQAHjfGsnS1h1wjUCQCsSzHva0ajZDAo/ngaqBFPyfrGHATK9Dok7kwwUj3ePJxNaKvVeDvA8/HdAw==",
+      "type": "blob"
     },
     "title": "advancement.dnt.adventure.find_shrine_6.title",
     "description": "advancement.dnt.adventure.find_shrine_6"
@@ -181,6 +181,7 @@
     "iconId": "minecraft:crossbow",
     "icon": {
       "src": "data:image/png;base64, UklGRtoBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEMAAAABDzD/ERGCcds2kgykgLQyu/udo/UUsMVc3wBzONNDRP8DgMSutD8mbxK6gdav8HTdWnDv8enCfG/SlR3emGGdAPZMAFZQOCBwAQAA8AgAnQEqIAAgAD5tMpRHpCKiISgIAIANiWwAsSVBUB3BTA0QQYDbnzTNfgGhVewDnw1e/kjqPP9754/7fosUQfLxGtLRx0gj272+H0dabIgA/OUuqEx3bt6odEmXhg6v1Ky+ljvcBNGC3V3f4PUsZ6HIoTaN/9mS3Ry1xleTrX5x+zWe2McN+uZudsOZ5kqyc3jIf6q5zYXBAoy6qnqY4YDO8i8DDFfxvV8CgUoL412O/956poc2A3WbXTSVtuAd3Ff0qxU3YUfvWB6v60z6cIvU5JAhqQ327Ay8gEVu2IFee10dXMIyuceW+z7JjebiOpMyCv/DzStPCf8GOL6px/syc7r+QrtbgNckMZVvltNCn229R0pCemO/B0rXj0+95z1r+P08zHLaFav9H6/FuZdNVYI1cA2f7ETOsppPHsiwVTWp1ykjW7Q8r60lhmtnDEM3i6+IyE6YYX/3RTUY/KIeXEXwSYzaOPQ9w35uAAA=",
+      "type": "blob"
     },
     "title": "advancement.dnt.adventure.find_pillager_outpost.title",
     "description": "advancement.dnt.adventure.find_pillager_outpost"
@@ -212,8 +213,8 @@
     "frame": "task",
     "iconId": "minecraft:cobblestone_wall",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAOVBMVEUBAAA+Pj5CQkJHRkZISEgmJiYrKys2NTY1NTVXV1dgYGBqamptbGwgICBRUVF0dHSzs7OkpKSGhYbiRHGuAAAAAXRSTlMAQObYZgAAAQ1JREFUeNrN0UcSHSEQA9DpIGkaJt//sKa846etrSpWeuTlP0xrP+untW27v9b3dj8jR3vax/p6xgJjbM8QH8hqrR0DPNu2Ce3ZX0GtdrYB7ttdu/AGws7e67qAFCHh/YK9qmzfUw45Nddj6bF7j1VwMl3Iqbe67muYZoSETEIT6BbVrkMsOCS5dk6grCwMUk8nQMAxgzCzk8hTEtMlzxlUrHXS1V2ERHdNIMLMSqBJkIDMGZRVnSF68W8gcgIWcVZHKijsxA5hBrZWVbpMQIIQZhC1WliKJspdlF62OM8eQWIFUiJ8mWO9lxnTjXAKev/rih5yhQhgeUtFVFWKNm0+X7TChZrrmZiw/Iv8ASY6C27QBVxqAAAAAElFTkSuQmCC",
+      "type": "blob"
     },
     "title": "advancement.dnt.adventure.find_illager_barracks.title",
     "description": "advancement.dnt.adventure.find_illager_barracks"
@@ -223,7 +224,7 @@
     "frame": "task",
     "iconId": "minecraft:poplar_sapling",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAABg0lEQVR4nO1UvUrDYBS9k0s3XUQhUKoFi4RqFmsRG6dAB9Ghs1CfQWcnB5cuPkOh7+Dsi/geV07SE65Bm3z5cdAcONwvX5qcc893U5EWLVqUwOq6qx9PR8r6crGv7/PD9BqU38BsMojFQe7x2u7VgpXpLtvldOwrzID4HYhEQGkCV8OBkuj0uyQaEZ+OfQXvb07jl1OU6TQiOpsknTJme892DBO1i1vwjOXfYRltKVjm2WdfdL6XEGtnYVnXtzvRx+OO0wsg+Bom4qhgYRPLtSiFF6NOXF1MQOyhJ3re344r9lhzsRglQhTGOgq82FDR40DnqDAgZREFnoIwgQpDMFE0ekvnGSBowMa/KQWIM3oIozrPgJ1+dkwj9oiyoABEGT1MOM8AwLhRKZ43A1YAHTMFzkNpnPW76deQNwP2C/C93TSFygZERHgEm1LgEGJNA5VxOex9MfDTDGSPITio2YArYCA82almIgo8hYHb0N0EDFT6I7IzACPiAAjXNgMt/jQ+AbfBKrRAQw32AAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IB2cksfwAAAARnQU1BAACxjwv8YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAulJREFUWMPtlktME1EUhv+Ze2em7Qy1UF4GUTS6kGqJUaLiKzFqRBONlqBREgOJbowbcWFYSaKJC127c4kPUBcqQRNjIibgIylVQkQoVR7V8ij0MZ1O5+VK47I0ZddvdRf3nPvnv+fcc4ECBQoUyCNn3GCXG8PketjQ9WN2PTIeX11ditEfP50T08mUpqpNDd5NF+rufT2RbZ5lKe69XH/l71qN/kppLKUZWkS/B2dSB/Z4sWvbxh6bnfW8u7rPyruA1+37Lbe+uDNweYsZvX3cpZsq3Gtr8C4wijQnwjQMcNQCw3FVkYWl/F9BV2udtbPKiURcgW4CMTmNmbgCf3gOkkPAaj0GQc+cdpaUR+4+nx0YBLJygWYrIDw1zY8mycnxsVm2ZmP1o6TBYGYx3RZOGigjuH+usRHWYqS79s4gXdEiHGmvvyVI7o4XbwcQpy58/h1DpVvEgUoLayQLYLgntHqrr6HzJZNXBwBg4OK6nsVE0hf+OQuFOCCzAgTRBdMy4fF6QOJhUML5xucWss6ZtYBnl+quFrk4X8qwwf85iJitBLqD41IZRatyOfHqTT+KmXTTKrsLzg07evLeBUVS8d3gxCQmQiGc8vnA8ALShqmZpo54YgkHDx1GQtbR3Dv/RFGUrB0g2W48sr78hhmbJ6JAPIQytZu3bIc/MAzWxqHC7YASCaLes7a5xUO9jfeHa/PuQEvXR+ZsX9RcVSQ+lBwODAVGIKsZEJ7AZADTsMAyPCoqK3bvXUZxL+sl7G/1dInO0m4ilZX6Q/OczBdDKiuDyYCTZQK/P9QUHIu2d147aq6IgGTG4L/MxJ7WdTxYUDgR1CEhoxvQiI1N8cWTMVqOKUX6NhrR8t8FABDVKH+zZ/gkABi8QBhVhqYTqHaH2tn36T/bR5gVEXD+8fC/KWdSIW3oKtIaARXFnEc4zTXQEiQkkinEExYW5ETOAthcA1MZo63/wxDzfiDAWMTeVviOFSiQK38AIPkl+ozyOgUAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancement.dnt.adventure.find_dappled_townhall.title",
@@ -256,7 +257,7 @@
     "frame": "challenge",
     "iconId": "minecraft:compass",
     "icon": {
-      "src": null,
+      "src": "/sprites/Invicon_Compass.gif",
       "type": "url"
     },
     "title": "advancement.dnt.adventure.find_all_taverns.title",

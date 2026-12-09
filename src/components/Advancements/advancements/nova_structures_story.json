@@ -4,8 +4,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_witch_villa.title",
     "description": "advancement.dnt.story.librarian_witch_villa"
@@ -15,8 +15,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_traveler.title",
     "description": "advancement.dnt.story.librarian_traveler"
@@ -26,8 +26,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_toxic_lair.title",
     "description": "advancement.dnt.story.librarian_toxic_lair"
@@ -37,8 +37,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_sealing_halls.title",
     "description": "advancement.dnt.story.librarian_sealing_halls"
@@ -48,8 +48,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_piglin_donjon.title",
     "description": "advancement.dnt.story.librarian_piglin_donjon"
@@ -59,8 +59,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_pale_residence.title",
     "description": "advancement.dnt.story.librarian_pale_residence"
@@ -70,8 +70,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_nether_port.title",
     "description": "advancement.dnt.story.librarian_nether_port"
@@ -81,8 +81,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_nether_keep.title",
     "description": "advancement.dnt.story.librarian_nether_keep"
@@ -92,8 +92,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_lone_citadel.title",
     "description": "advancement.dnt.story.librarian_lone_citadel"
@@ -103,8 +103,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_jungle_ruins.title",
     "description": "advancement.dnt.story.librarian_jungle_ruins"
@@ -114,8 +114,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_illager.title",
     "description": "advancement.dnt.story.librarian_illager"
@@ -125,8 +125,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_end_castle.title",
     "description": "advancement.dnt.story.librarian_end_castle"
@@ -136,8 +136,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_desert_ruins.title",
     "description": "advancement.dnt.story.librarian_desert_ruins"
@@ -147,8 +147,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_witch_villa.title",
     "description": "advancement.dnt.story.librarian_witch_villa"
@@ -158,8 +158,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_traveler.title",
     "description": "advancement.dnt.story.librarian_traveler"
@@ -169,8 +169,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_toxic_lair.title",
     "description": "advancement.dnt.story.librarian_toxic_lair"
@@ -180,8 +180,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_sealing_halls.title",
     "description": "advancement.dnt.story.librarian_sealing_halls"
@@ -191,8 +191,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_piglin_donjon.title",
     "description": "advancement.dnt.story.librarian_piglin_donjon"
@@ -202,8 +202,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_pale_residence.title",
     "description": "advancement.dnt.story.librarian_pale_residence"
@@ -213,8 +213,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_nether_port.title",
     "description": "advancement.dnt.story.librarian_nether_port"
@@ -224,8 +224,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_nether_keep.title",
     "description": "advancement.dnt.story.librarian_nether_keep"
@@ -235,8 +235,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_lone_citadel.title",
     "description": "advancement.dnt.story.librarian_lone_citadel"
@@ -246,8 +246,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_jungle_ruins.title",
     "description": "advancement.dnt.story.librarian_jungle_ruins"
@@ -257,8 +257,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_illager.title",
     "description": "advancement.dnt.story.librarian_illager"
@@ -268,8 +268,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_end_castle.title",
     "description": "advancement.dnt.story.librarian_end_castle"
@@ -279,8 +279,8 @@
     "frame": "goal",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
-      "type": "blob"
+      "src": "/sprites/Invicon_Enchanted_Book.gif",
+      "type": "url"
     },
     "title": "advancement.dnt.story.librarian_desert_ruins.title",
     "description": "advancement.dnt.story.librarian_desert_ruins"
@@ -290,8 +290,8 @@
     "frame": "challenge",
     "iconId": "minecraft:lectern",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEUBAABRSxARHzBKCQkfDQN8ZkQTJ0A5BwcnEAIcIQdJOiYlLQUvEwNIMBNMPypRPyMaEwp9GhpCMx5CMxwpIBFmTytIOCCYIyM9Dg5gSioyJxZ9YTZ2Xz07Lhq/nWlqUzF0WjOUc0C2kl6kgEyzi09TaygSAAAAAXRSTlMAQObYZgAAAVRJREFUeNp1kQWCw0AMA4+5RKFlW/9/48lJuRuVO2M58PQQIPJ9NqqluHkDKKWIFMxOE0MVVUOnaWVqBgwDhLHWAThimTAqho+xGJYoChr2XvTCc/YRBZwnUAEftx19zu+AdchosMHRv+pI2XsrVRvn05UiUbUMF8P3/tQhxbkYAQnB0GWL19FwrhhGsx8oXJJo2FqWy4SNPxgoGqWKKdB4V3ZIFVPok/deNRgmf0juU+qzD8Tr9bwQDP+um0cec8oppRDWf3+/H43e4wgKmcfRfC4WJujhCksEkPtRCM+Lr++XcDhw5oQtpRDbkvD69/b9E4ihh6klJRSnChmV5vPrZ7nZqBJvt6Ow2/ksUDhHJTdL4pZx2+1+T2xZcb0tFUEOhpmuG0Z8Una9FxG7z6qGmQs9LfKHqCw5uAoelVVOgHPbpoJPx5JSsz3triu7/VAF8/kHhpg+oUTqLg4AAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancement.dnt.story.bookworm.title",
     "description": "advancement.dnt.story.bookworm"
