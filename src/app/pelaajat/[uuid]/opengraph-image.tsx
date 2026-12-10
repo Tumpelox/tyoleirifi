@@ -70,7 +70,7 @@ async function generateCachedPlayerOgImage(
 
   const [playerHead, backgroundData, rawLogoData] = await Promise.all([
     getPlayerHead(playerProfile.skin),
-    readFile(join(staticDir, "2025.png")),
+    readFile(join(staticDir, "light_mode.png")),
     readFile(join(staticDir, "tyoleirifi.png")),
   ]);
 

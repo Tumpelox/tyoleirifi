@@ -79,7 +79,7 @@ async function generateCachedCategoryOgImage(
 
   const [category, backgroundData, rawLogoData] = await Promise.all([
     getCategoryMetadata(slug),
-    readFile(join(staticDir, "2025.png")),
+    readFile(join(staticDir, "light_mode.png")),
     readFile(join(staticDir, "tyoleirifi.png")),
   ]);
 

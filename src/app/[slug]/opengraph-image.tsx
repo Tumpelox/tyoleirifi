@@ -178,7 +178,7 @@ async function generateCachedPageOgImage(
   }
 
   if (!outputBuffer) {
-    const backgroundData = await readFile(join(staticDir, "2025.png"));
+    const backgroundData = await readFile(join(staticDir, "light_mode.png"));
     const backgroundBuffer = await sharp(backgroundData)
       .resize(size.width, size.height)
       .blur(8)
