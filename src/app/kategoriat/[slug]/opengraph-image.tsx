@@ -16,69 +16,17 @@ export const contentType = "image/webp";
 const fontPath = join(process.cwd(), "src", "fonts", "RobotoSlab-Bold.ttf");
 const textToSVG = TextToSVG.loadSync(fontPath);
 
-// Generoi kategorioiden OG-kuvat valmiiksi jo build-vaiheessa.
-// Vaihda funktion nimi vastaamaan ../getCategory-tiedostosta löytyvää listaavaa funktiota.
 export async function generateStaticParams() {
-  // Esim. const categories = await getCategories();
+  // Palauta kategorioiden slugit, esim:
+  // const categories = await getCategories();
   // return categories.map((cat) => ({ slug: cat.slug }));
   return [];
-}
-
-let cachedAssetsPromise: Promise<{
-  backgroundBuffer: Buffer;
-  logoOverlay: { input: Buffer; left: number; top: number };
-}> | null = null;
-
-function getCachedAssets() {
-  if (!cachedAssetsPromise) {
-    cachedAssetsPromise = (async () => {
-      const staticDir = join(process.cwd(), "src", "static_images");
-
-      const [backgroundData, rawLogoData] = await Promise.all([
-        readFile(join(staticDir, "2025.png")),
-        readFile(join(staticDir, "tyoleirifi.png")),
-      ]);
-
-      const logoImage = sharp(rawLogoData);
-      const logoMeta = await logoImage.metadata();
-
-      const targetHeight = 64;
-      const targetWidth = Math.round(
-        targetHeight * ((logoMeta.width ?? 1) / (logoMeta.height ?? 1)),
-      );
-      const padding = 40;
-
-      const [backgroundBuffer, resizedLogo] = await Promise.all([
-        sharp(backgroundData)
-          .resize(size.width, size.height)
-          .blur(8)
-          .png()
-          .toBuffer(),
-        logoImage
-          .resize({ width: targetWidth, height: targetHeight, fit: "contain" })
-          .png()
-          .toBuffer(),
-      ]);
-
-      return {
-        backgroundBuffer,
-        logoOverlay: {
-          input: resizedLogo,
-          left: size.width - targetWidth - padding,
-          top: size.height - targetHeight - padding,
-        },
-      };
-    })();
-  }
-  return cachedAssetsPromise;
 }
 
 function createCategoryNameSvg(categoryName: string): Buffer {
   let fontSize = categoryName.length > 16 ? 48 : 58;
   let textWidth = textToSVG.getMetrics(categoryName, { fontSize }).width;
 
-  // Pienennetään fonttia automaattisesti, jos nimi on erittäin pitkä,
-  // jotta kortti ei ulotu oikean alakulman logon päälle (max leveys 780 px)
   const maxCardWidth = 780;
   while (textWidth + 96 > maxCardWidth && fontSize > 32) {
     fontSize -= 2;
@@ -122,49 +70,67 @@ function createCategoryNameSvg(categoryName: string): Buffer {
   return Buffer.from(svg);
 }
 
-export default async function Image({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
+async function generateCachedCategoryOgImage(
+  slug: string,
+): Promise<Uint8Array | null> {
+  "use cache";
 
-  const [category, { backgroundBuffer, logoOverlay }] = await Promise.all([
+  const staticDir = join(process.cwd(), "src", "static_images");
+
+  const [category, backgroundData, rawLogoData] = await Promise.all([
     getCategoryMetadata(slug),
-    getCachedAssets(),
+    readFile(join(staticDir, "2025.png")),
+    readFile(join(staticDir, "tyoleirifi.png")),
   ]);
 
   if (!category) {
-    return new Response("Not found", { status: 404 });
+    return null;
   }
+
+  const logoImage = sharp(rawLogoData);
+  const logoMeta = await logoImage.metadata();
+
+  const targetHeight = 64;
+  const targetWidth = Math.round(
+    targetHeight * ((logoMeta.width ?? 1) / (logoMeta.height ?? 1)),
+  );
+  const padding = 40;
 
   const iconBuffer = Buffer.from(
     category.icon.src.split(",")[1].trim(),
     "base64",
   );
-
   const iconWidth = category.icon.width * 20;
   const iconHeight = category.icon.height * 20;
 
-  const iconBufferResized = await sharp(iconBuffer)
-    .resize({
-      width: iconWidth,
-      height: iconHeight,
-      fit: "fill",
-      kernel: sharp.kernel.nearest,
-    })
-    .png()
-    .toBuffer();
+  const [backgroundBuffer, resizedLogo, iconBufferResized] = await Promise.all([
+    sharp(backgroundData)
+      .resize(size.width, size.height)
+      .blur(8)
+      .png()
+      .toBuffer(),
+    logoImage
+      .resize({ width: targetWidth, height: targetHeight, fit: "contain" })
+      .png()
+      .toBuffer(),
+    sharp(iconBuffer)
+      .resize({
+        width: iconWidth,
+        height: iconHeight,
+        fit: "fill",
+        kernel: sharp.kernel.nearest,
+      })
+      .png()
+      .toBuffer(),
+  ]);
 
-  // Muuta tarvittaessa kenttä (esim. category.title), jos objektissa on eri kenttänimi
   const categoryName = category.title ?? slug;
   const nameOverlay = createCategoryNameSvg(categoryName);
 
-  // Keskitetään ikoni yläosaan (keskipiste y = 240) nimikortin yläpuolelle
   const iconLeft = Math.round((size.width - iconWidth) / 2);
   const iconTop = Math.max(40, Math.round(240 - iconHeight / 2));
 
-  const compositeImage = await sharp(backgroundBuffer)
+  const outputBuffer = await sharp(backgroundBuffer)
     .composite([
       {
         input: iconBufferResized,
@@ -173,12 +139,32 @@ export default async function Image({
         top: iconTop,
       },
       { input: nameOverlay, blend: "over" },
-      { ...logoOverlay, blend: "over" },
+      {
+        input: resizedLogo,
+        blend: "over",
+        left: size.width - targetWidth - padding,
+        top: size.height - targetHeight - padding,
+      },
     ])
-    .webp({ quality: 80 })
+    .webp({ nearLossless: true, quality: 90 })
     .toBuffer();
 
-  return new Response(compositeImage.buffer as ArrayBuffer, {
+  return new Uint8Array(outputBuffer);
+}
+
+export default async function Image({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const imageBytes = await generateCachedCategoryOgImage(slug);
+
+  if (!imageBytes) {
+    return new Response("Not found", { status: 404 });
+  }
+
+  return new Response(imageBytes.buffer as ArrayBuffer, {
     status: 200,
     headers: {
       "Content-Type": "image/webp",

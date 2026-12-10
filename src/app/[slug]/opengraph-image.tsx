@@ -16,8 +16,6 @@ export const size = {
 
 export const contentType = "image/webp";
 
-// Ladataan staattinen Roboto Slab Bold -fontti muistiin.
-// join(process.cwd(), ...) varmistaa, että Vercel sisällyttää tiedoston serverless-pakettiin.
 const fontPath = join(process.cwd(), "src", "fonts", "RobotoSlab-Bold.ttf");
 const textToSVG = TextToSVG.loadSync(fontPath);
 
@@ -70,7 +68,6 @@ function createTitleCardSvg(title: string): Buffer {
 
   const lineHeight = Math.round(fontSize * 1.28);
 
-  // Lasketaan todellinen tekstin leveys Roboto Slabin metriikoilla
   const lineWidths = lines.map(
     (line) => textToSVG.getMetrics(line, { fontSize }).width,
   );
@@ -125,68 +122,39 @@ export async function generateStaticParams() {
   return slugs.map((slug) => ({ slug }));
 }
 
-let cachedAssetsPromise: Promise<{
-  backgroundBuffer: Buffer;
-  logoOverlay: { input: Buffer; left: number; top: number };
-}> | null = null;
+async function generateCachedPageOgImage(
+  slug: string,
+): Promise<Uint8Array | null> {
+  "use cache";
 
-function getCachedAssets() {
-  if (!cachedAssetsPromise) {
-    cachedAssetsPromise = (async () => {
-      const staticDir = join(process.cwd(), "src", "static_images");
-
-      const [backgroundData, rawLogoData] = await Promise.all([
-        readFile(join(staticDir, "2025.png")),
-        readFile(join(staticDir, "tyoleirifi.png")),
-      ]);
-
-      const logoImage = sharp(rawLogoData);
-      const logoMeta = await logoImage.metadata();
-
-      const targetHeight = 64;
-      const targetWidth = Math.round(
-        targetHeight * ((logoMeta.width ?? 1) / (logoMeta.height ?? 1)),
-      );
-      const padding = 40;
-
-      const [backgroundBuffer, resizedLogo] = await Promise.all([
-        sharp(backgroundData)
-          .resize(size.width, size.height)
-          .blur(8)
-          .png()
-          .toBuffer(),
-        logoImage
-          .resize({ width: targetWidth, height: targetHeight, fit: "contain" })
-          .png()
-          .toBuffer(),
-      ]);
-
-      return {
-        backgroundBuffer,
-        logoOverlay: {
-          input: resizedLogo,
-          left: size.width - targetWidth - padding,
-          top: size.height - targetHeight - padding,
-        },
-      };
-    })();
-  }
-  return cachedAssetsPromise;
-}
-
-export default async function Image({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
-  const { slug } = await params;
   const page = await getMarkdownPage(slug);
-
   if (!page) {
-    return new Response("Not found", { status: 404 });
+    return null;
   }
 
-  const { backgroundBuffer, logoOverlay } = await getCachedAssets();
+  const staticDir = join(process.cwd(), "src", "static_images");
+  const rawLogoData = await readFile(join(staticDir, "tyoleirifi.png"));
+
+  const logoImage = sharp(rawLogoData);
+  const logoMeta = await logoImage.metadata();
+
+  const targetHeight = 64;
+  const targetWidth = Math.round(
+    targetHeight * ((logoMeta.width ?? 1) / (logoMeta.height ?? 1)),
+  );
+  const padding = 40;
+
+  const resizedLogo = await logoImage
+    .resize({ width: targetWidth, height: targetHeight, fit: "contain" })
+    .png()
+    .toBuffer();
+
+  const logoOverlay = {
+    input: resizedLogo,
+    left: size.width - targetWidth - padding,
+    top: size.height - targetHeight - padding,
+  };
+
   let outputBuffer: Buffer | null = null;
 
   if (page.image) {
@@ -210,6 +178,13 @@ export default async function Image({
   }
 
   if (!outputBuffer) {
+    const backgroundData = await readFile(join(staticDir, "2025.png"));
+    const backgroundBuffer = await sharp(backgroundData)
+      .resize(size.width, size.height)
+      .blur(8)
+      .png()
+      .toBuffer();
+
     const titleCardOverlay = createTitleCardSvg(page.title);
 
     outputBuffer = await sharp(backgroundBuffer)
@@ -221,7 +196,22 @@ export default async function Image({
       .toBuffer();
   }
 
-  return new Response(outputBuffer.buffer as ArrayBuffer, {
+  return new Uint8Array(outputBuffer);
+}
+
+export default async function Image({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const imageBytes = await generateCachedPageOgImage(slug);
+
+  if (!imageBytes) {
+    return new Response("Not found", { status: 404 });
+  }
+
+  return new Response(imageBytes.buffer as ArrayBuffer, {
     status: 200,
     headers: {
       "Content-Type": "image/webp",
