@@ -5,6 +5,8 @@ import netherAdvancements from "./minecraft_nether.json";
 import novaAdventure from "./nova_structures_adventure.json";
 import novaNether from "./nova_structures_adventure.json";
 import storyAdvancements from "./minecraft_story.json";
+import novaEnd from "./nova_structures_end.json";
+import novaStory from "./nova_structures_story.json";
 
 export interface Advancement {
   frame: "task" | "goal" | "challenge";
@@ -25,6 +27,8 @@ const advancements: Record<string, Advancement> = {
   ...(endAdvancements as unknown as Record<string, Advancement>),
   ...(novaAdventure as unknown as Record<string, Advancement>),
   ...(novaNether as unknown as Record<string, Advancement>),
+  ...(novaEnd as unknown as Record<string, Advancement>),
+  ...(novaStory as unknown as Record<string, Advancement>),
 };
 
 export default advancements;

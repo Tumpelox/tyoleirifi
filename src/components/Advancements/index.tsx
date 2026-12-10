@@ -4,7 +4,7 @@ import en_US from "./lang/en_us.json";
 import AdvancementIcon from "./Icon";
 import React from "react";
 
-function truncate(str, maxLength, suffix = "...") {
+function truncate(str: string, maxLength: number, suffix: string = "..."): string {
   if (str.length <= maxLength) {
     return str;
   }
