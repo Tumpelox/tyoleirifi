@@ -1,29 +1,15 @@
 import { join, parse } from "https://deno.land/std@0.224.0/path/mod.ts";
 import { exists } from "https://deno.land/std@0.224.0/fs/mod.ts";
+import { renderBlockIconBase64 } from "./blocks.ts";
 
 // --- ASETUKSET ---
 
-// Oletetaan, että ollaan Minecraftin/Paketin juuressa.
-const MINECRAFT_ROOT =
-  "C:/Users/Tumpe/AppData/Roaming/.minecraft/versions/1.21.11_unobfuscated";
-
-// Polku advancement-tiedostoihin (Data Pack -standardi)
-const ADVANCEMENTS_DIR = join(
-  MINECRAFT_ROOT,
-  "data",
-  "minecraft",
-  "advancement"
-);
-
-const LANGUAGES_DIR = join(MINECRAFT_ROOT, "assets", "minecraft", "lang");
-
-// Polku tekstuureihin (Resource Pack -standardi)
-const TEXTURES_BASE_DIR = join(
-  MINECRAFT_ROOT,
-  "assets",
-  "minecraft",
-  "textures"
-);
+// Listaa tähän purettu Minecraft-versio sekä mahdolliset datapaketit / resource packit.
+// Skripti yhdistää näiden data- ja assets-kansiot automaattisesti.
+const PACK_ROOTS = [
+  "C:/Users/Tumpe/AppData/Roaming/.minecraft/versions/26.4/unpack",
+  // "C:/polku/omaan/datapackiin",
+];
 
 // Mihin tulokset tallennetaan
 const OUTPUT_DIR = "./advancements";
@@ -43,55 +29,145 @@ interface AdvancementData {
   description: string | null;
 }
 
+/**
+ * Purkaa Minecraftin tekstikomponentin (esim. { translate: "..." }, { text: "..." } tai suora merkkijono)
+ */
+function extractTextComponent(
+  component: unknown,
+): { key: string; isTranslationKey: boolean } | null {
+  if (!component) return null;
+
+  if (typeof component === "string") {
+    return { key: component, isTranslationKey: false };
+  }
+
+  if (typeof component === "object") {
+    const obj = component as Record<string, unknown>;
+    if (typeof obj.translate === "string") {
+      return { key: obj.translate, isTranslationKey: true };
+    }
+    if (typeof obj.text === "string") {
+      return { key: obj.text, isTranslationKey: false };
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Lataa käännöstiedostot kaikista nimiavaruuksista (assets/<namespace>/lang/<lang>.json)
+ */
+async function loadAllLanguages(
+  roots: string[],
+  targetLanguages: string[],
+): Promise<Record<string, Record<string, string>>> {
+  const langData: Record<string, Record<string, string>> = {};
+  for (const lang of targetLanguages) {
+    langData[lang] = {};
+  }
+
+  for (const root of roots) {
+    const assetsDir = join(root, "assets");
+    if (!(await exists(assetsDir))) continue;
+
+    // Käydään läpi kaikki nimiavaruudet assets-kansiossa (esim. minecraft, oma_paketti, jne.)
+    for await (const nsEntry of Deno.readDir(assetsDir)) {
+      if (!nsEntry.isDirectory) continue;
+
+      const langDir = join(assetsDir, nsEntry.name, "lang");
+      if (!(await exists(langDir))) continue;
+
+      for (const lang of targetLanguages) {
+        const langFilePath = join(langDir, `${lang}.json`);
+        if (await exists(langFilePath)) {
+          try {
+            const fileContent = await Deno.readTextFile(langFilePath);
+            const json = JSON.parse(fileContent);
+            // Yhdistetään käännökset muiden nimiavaruuksien käännöksiin
+            Object.assign(langData[lang], json);
+            console.log(
+              `Ladattu käännökset (${nsEntry.name}): ${langFilePath}`,
+            );
+          } catch (err) {
+            console.error(
+              `Virhe luettaessa kielitiedostoa ${langFilePath}:`,
+              err,
+            );
+          }
+        }
+      }
+    }
+  }
+
+  return langData;
+}
+
 async function main() {
   try {
-    // 1. Tarkistetaan hakemistot
-    if (!(await exists(ADVANCEMENTS_DIR))) {
-      console.error(
-        `VIRHE: Advancement-hakemistoa ei löytynyt: ${ADVANCEMENTS_DIR}`
-      );
-      console.error(
-        "Varmista, että ajat scriptin puretun version tai data packin juuressa."
-      );
-      Deno.exit(1);
-    }
-
-    // Luodaan output-hakemistot
     await Deno.mkdir(OUTPUT_DIR, { recursive: true });
     await Deno.mkdir(OUTPUT_LANG_DIR, { recursive: true });
 
-    console.log(`Luetaan tiedostoja hakemistosta: ${ADVANCEMENTS_DIR}`);
-    console.log(`Etsitään tekstuureja hakemistosta: ${TEXTURES_BASE_DIR}`);
-
     const targetLanguages = ["en_us", "fi_fi"];
 
-    const langData: Record<string, Record<string, string>> = {};
-
+    // 1. Ladataan käännökset kaikista nimiavaruuksista ja paketeista
+    const langData = await loadAllLanguages(PACK_ROOTS, targetLanguages);
     const outputLangData: Record<string, Record<string, string>> = {};
-
     for (const lang of targetLanguages) {
-      const fileContent = await Deno.readTextFile(
-        join(LANGUAGES_DIR, `${lang}.json`)
-      );
-      const json = JSON.parse(fileContent);
-
-      langData[lang] = json;
       outputLangData[lang] = {};
     }
 
-    // 2. Käydään läpi advancement-kansion alihakemistot (esim. "story", "nether")
-    for await (const dirEntry of Deno.readDir(ADVANCEMENTS_DIR)) {
-      if (dirEntry.isDirectory) {
-        const categoryName = dirEntry.name; // esim. "story"
-        const subDirPath = join(ADVANCEMENTS_DIR, categoryName);
+    // Rakenne: outputData[namespace][categoryName][advancementKey]
+    const allOutputData: Record<
+      string,
+      Record<string, Record<string, AdvancementData>>
+    > = {};
 
-        console.log(`\nKäsitellään kategoriaa: ${categoryName}...`);
+    // 2. Käydään läpi kaikki annetut pakettijuuret ja niiden nimiavaruudet
+    for (const root of PACK_ROOTS) {
+      const dataDir = join(root, "data");
+      if (!(await exists(dataDir))) {
+        console.warn(`Huom: data-kansiota ei löytynyt polusta: ${dataDir}`);
+        continue;
+      }
 
-        const outputData: Record<string, Record<string, AdvancementData>> = {};
+      // Käydään läpi kaikki nimiavaruudet data-kansiossa (esim. "minecraft", "terralith", "oma_datapack")
+      for await (const nsEntry of Deno.readDir(dataDir)) {
+        if (!nsEntry.isDirectory) continue;
 
-        // 3. Käydään läpi JSON-tiedostot alihakemistossa
-        for await (const fileEntry of Deno.readDir(subDirPath)) {
-          if (fileEntry.isFile && fileEntry.name.endsWith(".json")) {
+        const namespace = nsEntry.name;
+        const advancementsDir = join(dataDir, namespace, "advancement");
+
+        if (!(await exists(advancementsDir))) continue;
+
+        console.log(
+          `\nLuetaan nimiavaruutta "${namespace}" hakemistosta: ${advancementsDir}`,
+        );
+
+        if (!allOutputData[namespace]) {
+          allOutputData[namespace] = {};
+        }
+
+        // 3. Käydään läpi advancement-kansion alihakemistot (esim. "story", "nether" tai custom-kategoria)
+        for await (const dirEntry of Deno.readDir(advancementsDir)) {
+          if (!dirEntry.isDirectory) continue;
+
+          const categoryName = dirEntry.name;
+          const subDirPath = join(advancementsDir, categoryName);
+
+          console.log(
+            `  Käsitellään kategoriaa: ${namespace}:${categoryName}...`,
+          );
+
+          if (!allOutputData[namespace][categoryName]) {
+            allOutputData[namespace][categoryName] = {};
+          }
+
+          // 4. Käydään läpi JSON-tiedostot alihakemistossa
+          for await (const fileEntry of Deno.readDir(subDirPath)) {
+            if (!fileEntry.isFile || !fileEntry.name.endsWith(".json")) {
+              continue;
+            }
+
             const filePath = join(subDirPath, fileEntry.name);
 
             try {
@@ -99,45 +175,50 @@ async function main() {
               const json = JSON.parse(fileContent);
               const fileNameNoExt = parse(fileEntry.name).name;
 
-              const namespace = (json.parent ?? "minecraft:").split(":")[0];
-
-              if (!outputData[namespace]) {
-                outputData[namespace] = {};
-              }
-
-              // Avain pyydetyssä muodossa
+              // Avain muodostetaan nyt kansion todellisen nimiavaruuden mukaan
               const key = `${namespace}:${categoryName}/${fileNameNoExt}`;
 
               if (json.display) {
-                // Haetaan ikonin ID.
-                // 1.20+ versioissa se on usein "item", vanhemmissa tai muokatussa datassa voi olla "id".
-                const iconId = json.display.icon?.item || json.display.icon?.id;
+                const iconId =
+                  json.display.icon?.item || json.display.icon?.id || null;
 
-                // Yritetään etsiä ja kopioida tekstuuri
                 let localTexturePath = null;
                 if (iconId) {
-                  localTexturePath = await findAndCopyTexture(iconId);
+                  localTexturePath = await findAndCopyTexture(
+                    iconId,
+                    PACK_ROOTS,
+                  );
                 }
 
-                const title = json.display.title?.translate ?? null;
-                const description = json.display.description?.translate ?? null;
+                const titleComp = extractTextComponent(json.display.title);
+                const descComp = extractTextComponent(json.display.description);
 
-                if (title && description) {
-                  for (const lang of targetLanguages) {
-                    outputLangData[lang][title] =
-                      langData[lang][title] || title;
+                const title = titleComp?.key ?? null;
+                const description = descComp?.key ?? null;
 
+                // Tallennetaan käännökset (tai suorat tekstit) kielitiedostoihin
+                for (const lang of targetLanguages) {
+                  if (title) {
+                    outputLangData[lang][title] = titleComp?.isTranslationKey
+                      ? (langData[lang][title] ?? title)
+                      : title;
+                  }
+                  if (description) {
                     outputLangData[lang][description] =
-                      langData[lang][description] || description;
+                      descComp?.isTranslationKey
+                        ? (langData[lang][description] ?? description)
+                        : description;
                   }
                 }
 
-                outputData[namespace][key] = {
+                allOutputData[namespace][categoryName][key] = {
                   parrent: json.parent || null,
                   frame: json.display.frame || "task",
-                  iconId: iconId, // Alkuperäinen ID (esim. minecraft:stone)
+                  iconId: iconId,
                   icon: {
-                    src: localTexturePath,
+                    src: localTexturePath
+                      ? `data:image/png;base64, ${localTexturePath}`
+                      : null,
                     type: localTexturePath ? "blob" : "url",
                   },
                   title: title,
@@ -145,159 +226,52 @@ async function main() {
                 };
               } else {
                 console.warn(
-                  `   Varoitus: Tiedostolla ei ole display-osaa: ${fileNameNoExt}`
+                  `    Varoitus: Tiedostolla ei ole display-osaa: ${key}`,
                 );
               }
             } catch (err) {
               console.error(`Virhe tiedostossa ${filePath}:`, err);
             }
-          } else {
-            console.log(
-              `   Ohitetaan ei-JSON-tiedosto tai kansio: ${fileEntry.name}`
-            );
-          }
-        }
-
-        // 4. Tallennetaan kategorian JSON
-        if (Object.keys(outputData).length > 0) {
-          for (const namespace in outputData) {
-            const childrenMap: Record<string, string[]> = {};
-
-            // 1. Kartoita suhteet
-            Object.keys(outputData[namespace]).forEach((key) => {
-              const item = outputData[namespace][key];
-              const parrent = item.parrent;
-
-              if (parrent) {
-                if (!childrenMap[parrent]) {
-                  childrenMap[parrent] = [];
-                }
-                childrenMap[parrent].push(key);
-              }
-            });
-
-            const sortMinecraftTree = (
-              data: Record<string, string[]>
-            ): string[] => {
-              // 2. Etsitään kaikki uniikit solmut ja määritetään juuri (Root)
-              const allNodes = new Set<string>();
-              const childrenNodes = new Set<string>();
-
-              // Kerätään kaikki solmut talteen
-              for (const [parent, children] of Object.entries(data)) {
-                allNodes.add(parent);
-                children.forEach((child) => {
-                  allNodes.add(child);
-                  childrenNodes.add(child);
-                });
-              }
-
-              // Juuri on se, joka löytyy kaikista solmuista, mutta ei ole kenenkään lapsi
-              // Array.from muuttaa Setin listaksi, jotta voimme käyttää filteriä
-              const roots: string[] = Array.from(allNodes).filter(
-                (node) => !childrenNodes.has(node)
-              );
-
-              if (roots.length === 0) {
-                return ["Virhe: Juurta ei löytynyt"];
-              }
-              const root = roots[0];
-
-              // 3. Lasketaan "Korkeus" (Height) - Etäisyys lehteen (DFS)
-              const memoHeight = new Map();
-
-              const getHeight = (node: string): number => {
-                if (memoHeight.has(node)) {
-                  return memoHeight.get(node);
-                }
-
-                const children = data[node] || [];
-
-                // Jos ei lapsia, korkeus on 0
-                if (children.length === 0) {
-                  memoHeight.set(node, 0);
-                  return 0;
-                }
-
-                // Rekursiivisesti haetaan lasten korkeudet
-                const childHeights = children.map(getHeight);
-                const maxHeight = 1 + Math.max(...childHeights);
-
-                memoHeight.set(node, maxHeight);
-                return maxHeight;
-              };
-
-              // Alustetaan korkeuslaskenta juuresta
-              getHeight(root);
-
-              // 4. Lasketaan "Syvyys" (Depth) - Etäisyys juuresta (BFS)
-              const depths = new Map();
-              const queue = [root];
-              depths.set(root, 0);
-
-              while (queue.length > 0) {
-                // Otetaan jonon ensimmäinen (shift = pop(0))
-                const current = queue.shift();
-                const currentDepth = depths.get(current);
-
-                if (current === undefined) break;
-
-                const children = data[current] || [];
-
-                children.forEach((child) => {
-                  depths.set(child, currentDepth + 1);
-                  queue.push(child);
-                });
-              }
-
-              // 5. Järjestetään lista
-              // Array.from(allNodes) tekee Setistä taulukon sorttausta varten
-              const sortedNodes = Array.from(allNodes).sort((a, b) => {
-                // Ensisijainen: Syvyys (pienin ensin)
-                // Käytetään ?? 999 siltä varalta että solmu on irrallinen (ei pitäisi tapahtua tässä datassa)
-                const depthA = depths.get(a) ?? 999;
-                const depthB = depths.get(b) ?? 999;
-
-                if (depthA !== depthB) {
-                  return depthA - depthB;
-                }
-
-                return b.localeCompare(a);
-              });
-
-              return sortedNodes;
-            };
-
-            const sortedNodes = sortMinecraftTree(childrenMap);
-
-            outputData[namespace] = sortedNodes.reduce(
-              (acc: Record<string, AdvancementData>, cur) => {
-                acc[cur] = outputData[namespace][cur];
-                return acc;
-              },
-              {}
-            );
-
-            const outputFileName = join(
-              OUTPUT_DIR,
-              `${namespace}_${categoryName}.json`
-            );
-            await Deno.writeTextFile(
-              outputFileName,
-              JSON.stringify(outputData[namespace], null, 2)
-            );
-            console.log(`-> Luotu JSON: ${outputFileName}`);
           }
         }
       }
     }
 
-    // 5. Tallennetaan kielitiedostot
+    // 5. Järjestetään puut ja tallennetaan kategorioiden JSON-tiedostot
+    for (const [namespace, categories] of Object.entries(allOutputData)) {
+      for (const [categoryName, items] of Object.entries(categories)) {
+        if (Object.keys(items).length === 0) continue;
+
+        const sortedNodes = sortMinecraftTree(items);
+
+        const sortedCategoryData = sortedNodes.reduce(
+          (acc: Record<string, AdvancementData>, cur) => {
+            if (items[cur]) {
+              acc[cur] = items[cur];
+            }
+            return acc;
+          },
+          {},
+        );
+
+        const outputFileName = join(
+          OUTPUT_DIR,
+          `${namespace}_${categoryName}.json`,
+        );
+        await Deno.writeTextFile(
+          outputFileName,
+          JSON.stringify(sortedCategoryData, null, 2),
+        );
+        console.log(`-> Luotu JSON: ${outputFileName}`);
+      }
+    }
+
+    // 6. Tallennetaan kielitiedostot
     for (const lang of targetLanguages) {
       const outputLangFile = join(OUTPUT_LANG_DIR, `${lang}.json`);
       await Deno.writeTextFile(
         outputLangFile,
-        JSON.stringify(outputLangData[lang], null, 2)
+        JSON.stringify(outputLangData[lang], null, 2),
       );
       console.log(`-> Luotu kielitiedosto: ${outputLangFile}`);
     }
@@ -306,25 +280,92 @@ async function main() {
   }
 }
 
-// --- APUFUKTIO: Tekstuurin etsintä ja kopiointi ---
-async function findAndCopyTexture(
-  namespacedId: string
-): Promise<string | null> {
-  // namespacedId on muotoa "minecraft:apple" tai pelkkä "apple"
+// --- APUFUNKTIO: Puun järjestäminen ---
+function sortMinecraftTree(items: Record<string, AdvancementData>): string[] {
+  const childrenMap: Record<string, string[]> = {};
+  const allNodes = new Set<string>(Object.keys(items));
+  const childrenNodes = new Set<string>();
 
-  // Poistetaan "minecraft:" etuliite, koska kansiorakenne assets/minecraft/textures ei käytä sitä sisäisesti
-  const cleanId = namespacedId.replace("minecraft:", "");
-
-  const path = join(TEXTURES_BASE_DIR, "item", `${cleanId}.png`);
-
-  if (await exists(path)) {
-    // Löytyi! Kopioidaan se talteen.
-
-    return (await Deno.readFile(path)).toBase64(); // Palautetaan tiedostonimi JSONia varten
+  for (const [key, item] of Object.entries(items)) {
+    const parent = item.parrent;
+    // Huomioidaan vanhempi puurakenteessa vain, jos se kuuluu tähän samaan kategoriaan
+    if (parent && items[parent]) {
+      if (!childrenMap[parent]) {
+        childrenMap[parent] = [];
+      }
+      childrenMap[parent].push(key);
+      childrenNodes.add(key);
+    }
   }
 
-  // Jos ei löytynyt
-  // console.warn(`   Tekstuuria ei löytynyt ID:lle "${namespacedId}"`);
+  // Juuria voivat olla kaikki solmut, joilla ei ole vanhempaa tässä kategoriassa
+  const roots = Array.from(allNodes).filter((node) => !childrenNodes.has(node));
+
+  const depths = new Map<string, number>();
+  const queue: string[] = [];
+
+  for (const root of roots) {
+    depths.set(root, 0);
+    queue.push(root);
+  }
+
+  while (queue.length > 0) {
+    const current = queue.shift()!;
+    const currentDepth = depths.get(current) ?? 0;
+
+    for (const child of childrenMap[current] || []) {
+      depths.set(child, currentDepth + 1);
+      queue.push(child);
+    }
+  }
+
+  return Array.from(allNodes).sort((a, b) => {
+    const depthA = depths.get(a) ?? 999;
+    const depthB = depths.get(b) ?? 999;
+    if (depthA !== depthB) {
+      return depthA - depthB;
+    }
+    return b.localeCompare(a);
+  });
+}
+
+// --- APUFUKTIO: Tekstuurin etsintä kaikista nimiavaruuksista ---
+async function findAndCopyTexture(
+  namespacedId: string,
+  roots: string[],
+): Promise<string | null> {
+  const [namespace, itemPath] = namespacedId.includes(":")
+    ? namespacedId.split(":", 2)
+    : ["minecraft", namespacedId];
+
+  for (const root of roots) {
+    // 1. Jos tekstuuri on item-kansiossa, käytetään sitä sellaisenaan (2D)
+    const itemTexturePath = join(
+      root,
+      "assets",
+      namespace,
+      "textures",
+      "item",
+      `${itemPath}.png`,
+    );
+    if (await exists(itemTexturePath)) {
+      return (await Deno.readFile(itemTexturePath)).toBase64();
+    }
+
+    // 2. Jos tekstuuri on block-kansiossa, renderöidään se 3D-palikaksi
+    const blockTexturePath = join(
+      root,
+      "assets",
+      namespace,
+      "textures",
+      "block",
+      `${itemPath}.png`,
+    );
+    if (await exists(blockTexturePath)) {
+      return await renderBlockIconBase64(blockTexturePath, { size: 32 });
+    }
+  }
+
   return null;
 }
 

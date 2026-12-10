@@ -1,24 +1,145 @@
 {
-  "nova_structures:nether/find_piglin_outpost": {
-    "parrent": "nova_structures:nether/find_piglins",
-    "frame": "task",
-    "iconId": "minecraft:gilded_blackstone",
+  "nova_structures:nether/find_piglins": {
+    "parrent": "minecraft:nether/find_bastion",
+    "frame": "challenge",
+    "iconId": "minecraft:piglin_head",
     "icon": {
       "src": null,
       "type": "url"
     },
-    "title": "advancement.dnt.nether.find_piglin_outpost.title",
-    "description": "advancement.dnt.nether.find_piglin_outpost"
+    "title": "advancement.dnt.nether.find_piglins.title",
+    "description": "advancement.dnt.nether.find_piglins"
   },
-  "nova_structures:nether/find_skeleton_tower": {
+  "nova_structures:nether/find_nether_skeleton": {
+    "parrent": "minecraft:nether/find_fortress",
+    "frame": "challenge",
+    "iconId": "minecraft:skeleton_skull",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.nether.find_nether_skeleton.title",
+    "description": "advancement.dnt.nether.find_nether_skeleton"
+  },
+  "nova_structures:nether/find_skeleton_encampments": {
     "parrent": "nova_structures:nether/find_nether_skeleton",
-    "frame": "task",
+    "frame": "goal",
     "iconId": "minecraft:bone_block",
     "icon": {
       "src": null,
       "type": "url"
     },
-    "title": "advancement.dnt.nether.find_skeleton_tower.title",
-    "description": "advancement.dnt.nether.find_skeleton_tower"
+    "title": "advancement.dnt.nether.find_skeleton_encampments.title",
+    "description": "advancement.dnt.nether.find_skeleton_encampments"
+  },
+  "nova_structures:nether/find_sealing_halls": {
+    "parrent": "nova_structures:nether/find_nether_skeleton",
+    "frame": "goal",
+    "iconId": "minecraft:dried_ghast",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancement.dnt.nether.find_sealing_halls.title",
+    "description": "advancement.dnt.nether.find_sealing_halls"
+  },
+  "nova_structures:nether/find_port": {
+    "parrent": "nova_structures:nether/find_nether_skeleton",
+    "frame": "task",
+    "iconId": "minecraft:red_nether_bricks",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACV0lEQVR4nO2VP2sCQRTEn6hJFREshHwFjwhHUlxjpaWVoKWVlWW+Pxvm2JHh+fZi4p80WXgcd7vn/N7s7Gn2P64YzWCYlsPn9Dl9TcfJNNmjxnEyTW/Wa8UBsR2N2/v3Xv++INvROLHQNQqiKMCwOHdT4fde/9S1FjqmA3CD28K5qxxZDp9Pwtq12k+xEiSeAwJzPxLeZqvxIq76o7QdBQgKM4wU1Dk+LzqyH7yENqoYi04opN+arrkQ4qNn6fA0TgRhsftS4Jh+ro9ywIzgfmPW1hnAejBMC7OEa212AvH0CkIYQlLIZwT3c7O0M0tNrjOAyqwFgBNVBoEjKAXRo+hDp64RkB3P8rUIsB+8tMJ1roWUbo0XU0cIhvmddLwyax1oMsisBHDIHSsEHCEI1uB5tDW0f+OsRtUZALXJQGEG1jkH7BiOVAKB+argyCYLrES0zt3yeecW1M52ClKUIAwoHWHHqyzWOKuZAe9I6ECVhTwIRaN81IHNM9l3dYSQ8whgkRfBXu1YTwUgeEwJSgG/x03BEUKFAJUcPzoSdQ0QZoQ/rKlXRzi/EgdCgDq/xCCqI9qxngqs/S71/gNUdODgjh8doRuEoEtco5ar1RpMnSdUuAVrSb13RGE0I7rfGj52rR8gPi9mYCHWs2s6ojA6Nw8yoF2XtuIMoApSzy8jHVFIrvHHTUV9+JouAAxa678FPgfqSKljOuKPZPG/QEcEwXzQegXwHftTcbHwJSAMI08NxaOt+LVwF4gCwYHI5psJX+KIfnxm9xLuAvHi9shR/ZXwLccXsF4oMvg+uYgAAAAASUVORK5CYII=",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_port.title",
+    "description": "advancement.dnt.nether.find_port"
+  },
+  "nova_structures:nether/find_piglin_camps": {
+    "parrent": "nova_structures:nether/find_piglins",
+    "frame": "task",
+    "iconId": "minecraft:nether_gold_ore",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAADFUlEQVR4nO2VzWoUQRSFWxDBwGjQTIgkAYMJDBgQg7uAaFwkEhGDi96JDOYB9AHEjQE3IrgJ+AAuXYgrt2J8GtcuhJKv7G+8qenJr3Flw6Gqa3r6nHvuqeqq+n8d46rn5tJmr5cYN7rdVP2r69nSUgKQOyLiwfR0np8Y8Ua3mwkjfn5fz6Qf70ym25O/4W9/jXiz18vVUaUvZw4U8OPD1dwGwH3EkYnrhjBazVhW+nJlZdcYW4Ignj2UkLoJl5VLTLUpfcprIIqK5IBndUUBe7ZmrdMZkO0HHaDvAKLyGckQoGBBgUMC7k1NJYCQ+IJYnT32RWVrAA6BKEQnmT+cvJTWxyeGBfTnF1I9M5uxenEij5L459iC0nYF6Eb5O6Ti5tjYsICn15cyKUJwAhGAe1MP8c6T2QzT7tY0cK5DDiC8cfZMhuQjHegHF7YXq7Q8fn4ggjXDVIKqgdlADFYDCG+dPpWxpwNrnU7CBci+fK7S150XWQTrtgVBzGN/o80QS2ClK+fG07vHVdq6VmURIzOw1ukMKv22VWURjLbDgCqCZ6MLvFxi7PYewtevqoEbkDMfGcJ+k4H3d6vBvUCQjgiIqNJqn1+oMphbLSMOOH90+cqwgHpmdlCldkNKWwworijMkEou2Zu397PlEsV1nGDeKmC1eSEvL8NnNkR0QQIAQSQBZgIHEGYYWw+iOlguQXmPA4pjtEpg2Err/Z01d0RrC/oNkbsguiIx6zEDWm0GCGAkVIggHzzTugu2F/9UR+BsB+sKRAgCdcatZcpNOiNk0Q3WcAmhB27BcshD3A1mw54yxtOOOaMt4vcoqDWE/eJ7ANwV8ahm9ODihXEnkHaPX8+BuEsU1CqgLva9ZNherrsTrNgDB4t1hAB6FMcstDpQinD/MzeQVs7cY9qexypdww1ElIfSSAFesXrIPIA8riEnB+TDl+uCo47Q9yiwOsy12lRNQCE1qPHI5sVl2ukzQtyWrV+/w1z9+YVdHyFb5LcgVuiZcKSKD+pIFGILIo5d8X5XzEgZwupfXnUj4MQrPsnrF7MmFRJWbixYAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_piglin_camps.title",
+    "description": "advancement.dnt.nether.find_piglin_camps"
+  },
+  "nova_structures:nether/find_hamlet": {
+    "parrent": "nova_structures:nether/find_piglins",
+    "frame": "task",
+    "iconId": "minecraft:polished_blackstone",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACIklEQVR4nO1WwUrDQBTM2YOIBysaEEupFCSwF6EQyEl6KOTU//+VyqSZZjJ9W6ytBcGFYbdbmpl58/K0KP7XGatdb7b1crXlflXidr3ZpveP/U4hwK8R18tVR0ZCBwXw88WI2/7BdEvnwNu03N+5uLOjacWNl1nvAArR84+jaYVYnTipkmD3avC3HllI2tSfYRmPZQ5CQKPx3+XuQgENRFT1yMnL/XOYM4HvInFKSqF41nyWOhwISFXdkS9mVScEIHEkgA/UzHX3XkjVDq/lvENYgUVPTjFaEcJLm2s8dUxius8KaHoRKkBF8aF0DvCz3zkxzhRQTu6O90CSOCgoiibKWktNt+ocCAUkIcE+LSd7AZEQnOGUxOpSs1aAOBtBsibkGUJ41r4Yoho7VqdagW9HsJAe8Cj8u93nwbUKAIkK0ftsBE3vTl1GEejZHZNY71UQYwgrkKwPtNQaAftjF88ugqjheFZhvM8KaCxjkHgfECrAhXjTeRzZQZSEgGIogOdxVYaOd8cK3j3dPOQHUbKMlVzLzh3QkvvbAIAwaszsHEhB8wHl7eNoNqgAf/+xe9PRfTaChTkHYVSJwyodzgFtQn0rtBpFtKa9K3Wojn04AST0OeDNp40JIaGAnBCNgt+hQqyAT0AFyIDsADq2SMSdZefZ3wIS+htwMrEvdc2G9FHsA4dCikuuqUQzzIvxn96LOD5FyFWJC1uIIvsPxl9ZX0T8xcHKfGlyAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_hamlet.title",
+    "description": "advancement.dnt.nether.find_hamlet"
+  },
+  "nova_structures:nether/use_sealing_boss_key": {
+    "parrent": "nova_structures:nether/find_sealing_halls",
+    "frame": "challenge",
+    "iconId": "minecraft:ominous_trial_key",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAApKCg3OzVFSkJscWtSWlGaHjOhnpSFg3reQFg5bll727BpwJw+gWtVo4YvSkI2WU0yao3pAAAAAXRSTlMAQObYZgAAAGlJREFUeNoFwbFxw0AQBDDsHT3jyGb/XSoW9SsgYKkWAjsjT57iwnYfVMqykav5cbYsQee0lME63sfJYtG0v9e7ORja6qq2DMK//SO4cJBqYQAngAHUuW8YgE9OYQCSvGAA8ekNF9BF4QvEeTNkuErGogAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.use_sealing_boss_key.title",
+    "description": "advancement.dnt.nether.use_sealing_boss_key"
+  },
+  "nova_structures:nether/find_piglin_outpost": {
+    "parrent": "nova_structures:nether/find_piglin_camps",
+    "frame": "task",
+    "iconId": "minecraft:gilded_blackstone",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAC30lEQVR4nO2VTWpUQRSFHzjyJyaSkKB2IDZtQkNoeINEhA6OGgcBnQjuwZErcK4Dwa04deoqXIQrEJ58L/2Fk0p1InQ6IwsO9aq6Uufcc++tNM3/scQ4GA669vC4Ywa3SnwwHHS/vq2fz59mD7u9zUGPlRG3h8fd9OXrHnwLBeUeuFHido43p+96KEQgQAfE9vrGcqnZ2zyLzMuTBDEQpAPuA9KSwhH5z8TTsNjo+E5BgLwzz57eORegQ/z25/fpBZc4B6qk49Gkv2SRxUYFdCF/K/dSqFBAtT6Gg51OlMWk1UQEMs9cmM5wFqQr+duLtabHJQFbD9Y6XPj+sel21x/38DJhq2V6gCT87lpXFLM/artng/0eVQEfjpqeHAf4PtlqOkVpH5dlEZbpUphn+LvBzkZPigDA+sn97cUpGI8mXX7rButSgB1QpgyxkEJk1ApgDxGXBLSTaU+YkBy4x7lsRwsL+ylQCB7dvdfP4Mvbpvv6+QxGXxUwnl+eIGqjJz2eYSZFFhf2ezn5NXr2iPr98zNyZwQuFPBqOrswmwq+f/5ozsUpAjIuJVIJjJ7f2slxj1JcVcB4nn/Ic40L7FGcimAfARYZc/mtEFwgagS4Vy3CcRDSAcCCVESuARcTfVlsKSI7YWEX7M5znYVHhLYkayJnZs/z2i4BdusCESuEc6agWoTDeAm9XFeyNXEFQa7LPucbVyA03ziU55gX1kA7LzCjzMgVhABmxEhssZlrycx7CrzyHWijymk96wBS1ghTEChza86zDRXoQ4Q7VQFt5R2g6ksXTIECjCrJfYxsxayL6v+C4bz9hCnRhdIdX0oFGD3R+fqliDxTTQEjiy5bUbsVlw5Z5RZZPkwSlmlZKMCR5MCCLAsVlLkuOyGJq9ZfNRSQOc/H6qo2tBuYr434umH/52PlI5UvoG++ApYmLkf5DCMi2yyjb1Y5TuIlTPLqG7/KMYwuuFXimxx/AX3vlT/9mZv5AAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_piglin_outpost.title",
+    "description": "advancement.dnt.nether.find_piglin_outpost"
+  },
+  "nova_structures:nether/find_keep": {
+    "parrent": "nova_structures:nether/find_port",
+    "frame": "task",
+    "iconId": "minecraft:chiseled_nether_bricks",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACgklEQVR4nO2V3YrbMBSEc1VKwCU/DU6Kk6VNWqgptHgvHAjkat//lVRGmy8MZ2Wz7aa5quBgWZI9c+aMpMnkf3tDezq06de6SXqed4c0uVc77w5pU80y+PfVJh3Xu/z+ef7x3xJ5umTs4cCMaZ3ipsDHS5YOrBAwikgNBWuY+2vgs2UVgQGg/iLopYkkpNIfAR/Xuxz60IEFqDGX3Qk4UYBdqUFFTs0+/yTKCBhlAChGzNhLE1XUP4oETs0+9fX2mq1Ci8k6knJ5MZ6v8fLwv5/zOscLAn29Te2yTt1ikx6q2ZVIdDbA9PVzPwuQnHHK0byv0uPqU/r2YZHjBYF2WWcCX+erVE+rrAZRIoIfyDq+Q4SMV++m+TlIoK+3GVjZowCkvDRxN1AOL5HGlS0ZC1gKqC8iisEStMs6E1GgCONaI3JDxiJjlxoCAKv/o1qWTdgaARRRQIKxqAjAXucv1SyHA/t80QPdYnMlAIjGIIICqKUnUisrrzPA6mtOa0RA/SKBU7O/AiE/JAD0OcIzFgDAAsKAkGJez6IHOlPAgTXOvJdGc/HnDkq2+GK0BH0wocvsfalCGbQOuXlG9/OOEUc90BoBgACjHJrXmN6liO9tiLgKyprMRz3QXwymKHkAUIhRrkjAS+L1Zx5Cgx7oLq4nQ4H5GcATkr4DfLs5EXYBJSieA715AACXHCLsFpQY8oBLDzinYbEE3WKTDxzuArJ3YGSnHK6AE+HdzwPmBgmolc4BMvULCoIlD+D4kgKjd4G3eOA4MIEy8RxAat+OrwZ+DRHA3QMYzQ33JuAxIk6IcyB64GbAsZXuAkrgN9/NgWOLd4GDT+7Z6ulzze8OfMv2G+OxR2YQLN93AAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_keep.title",
+    "description": "advancement.dnt.nether.find_keep"
+  },
+  "nova_structures:nether/find_donjon": {
+    "parrent": "nova_structures:nether/find_hamlet",
+    "frame": "goal",
+    "iconId": "minecraft:chiseled_polished_blackstone",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACT0lEQVR4nO1VTWvCQBTMtdJaW0SlDZQGsQQksJdAIdBT6UHIyf//V1Jmk4mT5yZKjZ668NgPk8y8ebPPKPofF4xyt6/cNq8wI24O7LZ59fb8WhWfP36N+apEyt3egyAAjMAZ1/xtdEXKHmA9VyJU52IiZQOAj30ksQ+VWn9XIvrsn4i45kUFZt1DKqgnSATBdy3JIOhX8R1kbT9iQVSNEBGS13LhLEjgqwlbR74UyoyKWAIEVqJ4brN2lcvyMIF0nVUuK3xgv3icHdVc3a6esMDqD59Qlnvw93jj514C8XTVEqEiIMKPKRGVW4npGYAVHGvMgwTiJkACZ0rEeiR0JRUYYIh4OateJouWzLHzs1p6ABMwiZetIkNEtCuGgBE4wwzw3hK4rPCgXCsRhHoEQQ/4ucmMgWwJzDPue0vgRAFrSEuEitgaK7A1nhIaVCBtP14cZY1zkqzP8haYNdasWQo+cxYBJ1lTDYaWqd4fCISAVYWTJUjXWUcBNaSWhSStAlyz2SD0HGuSOVkCZ26EXks1KjPUumso6KAHXJNRV95D7dWculbXU3JbDn2mtwRpU2NmqtkqkSEFKD2z5rk1YZBAIrXndVNVuFcFLAHWn3uSsrdkkEAqHc82IGtC3gKbKYlYYL0dRwQwtPXae68tudus6oxCXS8EzEYVDY3EENGbwOjzgPZ+/U94upucBrZjfv9QIVR+7Q9aglDvRwAYv0WXjHlDRLuhXkNeP5UbwIhozBFPVx0iCDUeazw68JBH6P6zzHUVIsvadDcFHnP8AmLxyaOI/rV0AAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.find_donjon.title",
+    "description": "advancement.dnt.nether.find_donjon"
+  },
+  "nova_structures:nether/powder_snow_keep": {
+    "parrent": "nova_structures:nether/find_keep",
+    "frame": "challenge",
+    "iconId": "minecraft:powder_snow_bucket",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////w/f3c9fW+8PDY2Nhxw9KoqKiWlpZycnI1NTUdnAYYAAAAAXRSTlMAQObYZgAAAGNJREFUeNptzEEOxDAIQ9EQjAm+/4FHoqmYRf/OT4j1RJLrL5o5RkSzDQf1bmyHmxN6ALRtDoIXJLrDIV2IlCSozgsRkYnyAYvMU5UXsgEDdS/6R0tEQ++GjMjTMJKzW7r12Q/9QwPlgecLVgAAAABJRU5ErkJggg==",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.powder_snow_keep.title",
+    "description": "advancement.dnt.nether.powder_snow_keep"
+  },
+  "nova_structures:nether/give_netherite_piglin_gold_armor": {
+    "parrent": "nova_structures:nether/find_donjon",
+    "frame": "challenge",
+    "iconId": "minecraft:golden_chestplate",
+    "icon": {
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAD////9/3bq7lfpsRXclhOCXRY/Lg5AegawAAAAAXRSTlMAQObYZgAAAFNJREFUeNqNjzkSgAAMAjEQ+P+PHY3jNRZuxW4HfuCN+/BSNG7DRcqAVZxAsmSLPEKLS1WRVBtA0qNkJ9jI4QyGcIKuwFfQ+BVaOx2c5elAdr6/rjKqAlA9+CnCAAAAAElFTkSuQmCC",
+      "type": "blob"
+    },
+    "title": "advancement.dnt.nether.give_netherite_piglin_gold_armor.title",
+    "description": "advancement.dnt.nether.give_netherite_piglin_gold_armor"
   }
 }

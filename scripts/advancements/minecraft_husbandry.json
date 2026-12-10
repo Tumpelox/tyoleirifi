@@ -10,12 +10,23 @@
     "title": "advancements.husbandry.root.title",
     "description": "advancements.husbandry.root.description"
   },
+  "minecraft:husbandry/uh_oh": {
+    "parrent": "minecraft:husbandry/root",
+    "frame": "task",
+    "iconId": "minecraft:tnt",
+    "icon": {
+      "src": null,
+      "type": "url"
+    },
+    "title": "advancements.husbandry.uh_oh.title",
+    "description": "advancements.husbandry.uh_oh.description"
+  },
   "minecraft:husbandry/tame_an_animal": {
     "parrent": "minecraft:husbandry/root",
     "frame": "task",
     "iconId": "minecraft:lead",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAACFRhuuc0umm5O1qJ9yYFSLcF+mZz1eLxCyzwsuAAAAAXRSTlMAQObYZgAAAEpJREFUeNqNj0EKgEAMA5usmvn/i0UEu4gLzqVkILStf8i2oylLQBusHhco9WkUnhJJIlPVCm2DmmHs72tYidyxdyh2TBcOAFaPnrehAXmOdEC6AAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAACFRhuuc0umm5O1qJ9yYFSLcF+mZz1eLxCyzwsuAAAAAXRSTlMAQObYZgAAAEpJREFUeNqNj0EKgEAMA5usmvn/i0UEu4gLzqVkILStf8i2oylLQBusHhco9WkUnhJJIlPVCm2DmmHs72tYidyxdyh2TBcOAFaPnrehAXmOdEC6AAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.tame_an_animal.title",
@@ -26,7 +37,7 @@
     "frame": "task",
     "iconId": "minecraft:tadpole_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAD////Y2NioqKiYmJiWlpamf154eHhycnKTaUY+gnY7em85dms3cmd/TSMUV0w1NTUASj4WCgD4PmDZAAAAAXRSTlMAQObYZgAAAF9JREFUeNqNz0EOgDAIBEAVKxWKxf7/sRIqsTEe3BsTloTpZ9QzjIirJUhRCjETC2oHIW5bOyuJxoGyH3vlOKMLqCenAAtAygPMHeAGeEM2iEp0HGK2jkFyeMQXPp+7AM33BVzxNgJtAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAD////Y2NioqKiYmJiWlpamf154eHhycnKTaUY+gnY7em85dms3cmd/TSMUV0w1NTUASj4WCgD4PmDZAAAAAXRSTlMAQObYZgAAAF9JREFUeNqNz0EOgDAIBEAVKxWKxf7/sRIqsTEe3BsTloTpZ9QzjIirJUhRCjETC2oHIW5bOyuJxoGyH3vlOKMLqCenAAtAygPMHeAGeEM2iEp0HGK2jkFyeMQXPp+7AM33BVzxNgJtAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.tadpole_in_a_bucket.title",
@@ -48,7 +59,7 @@
     "frame": "task",
     "iconId": "minecraft:honey_bottle",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAADU5ff/0y2zz+zMr6WLrdD/kRbUbUldj8LXbxi6XxupRyWXNxZSfuqYAAAAAXRSTlMAQObYZgAAAElJREFUeNpjwArYq6EMERcDCMN6D5TBzMEAZWRAGUJqDWCaUXnmDIiA1bLMBghjkiaYYTYrKQrMaJuZBmFwpE2FKGbo6GhAshkALmoPrUvQSeIAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAADU5ff/0y2zz+zMr6WLrdD/kRbUbUldj8LXbxi6XxupRyWXNxZSfuqYAAAAAXRSTlMAQObYZgAAAElJREFUeNpjwArYq6EMERcDCMN6D5TBzMEAZWRAGUJqDWCaUXnmDIiA1bLMBghjkiaYYTYrKQrMaJuZBmFwpE2FKGbo6GhAshkALmoPrUvQSeIAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.husbandry.safely_harvest_honey.title",
@@ -59,7 +70,7 @@
     "frame": "task",
     "iconId": "minecraft:oak_boat",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABHOiS8mGJZSC2fhE2DbD3Fpng5JBtvWji00CDNAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABHOiS8mGJZSC2fhE2DbD3Fpng5JBtvWji00CDNAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.husbandry.ride_a_boat_with_a_goat.title",
@@ -70,7 +81,7 @@
     "frame": "task",
     "iconId": "minecraft:wheat",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADcu2XNsVmmlVONdz1/ajNWUTi//tJYAAAAAXRSTlMAQObYZgAAAFhJREFUeNpVjrcNBEEQwzRy/Zf8wJ/ZOWUkGAhnxmeNtioiZ2WNaUVv82cfhjymafcRHG2ORjSl9A1GdHpzOqODSFOlde4LVNsCvZJQbHFmJZvh9isKbP4B8UgB4E+3qN4AAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADcu2XNsVmmlVONdz1/ajNWUTi//tJYAAAAAXRSTlMAQObYZgAAAFhJREFUeNpVjrcNBEEQwzRy/Zf8wJ/ZOWUkGAhnxmeNtioiZ2WNaUVv82cfhjymafcRHG2ORjSl9A1GdHpzOqODSFOlde4LVNsCvZJQbHFmJZvh9isKbP4B8UgB4E+3qN4AAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.husbandry.plant_seed.title",
@@ -92,7 +103,7 @@
     "frame": "task",
     "iconId": "minecraft:sniffer_egg",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAAfNzgmTUV4JTUva1aWMDqzQkBPgHFPnnHEWFFXGS6WBGZaAAAAAXRSTlMAQObYZgAAAGBJREFUeNpNzEkOwDAIBEEwq/n/g6MxccjcuoQgomJmpllZhOpQiUfmj8rM88jiD9whCwLokwxpKXll2yeHdqZdWKpqHunawgvi7jsuXAkFQDB8OjAiIkU0gga0gLqHOh/UrAMwV4TQygAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAAfNzgmTUV4JTUva1aWMDqzQkBPgHFPnnHEWFFXGS6WBGZaAAAAAXRSTlMAQObYZgAAAGBJREFUeNpNzEkOwDAIBEEwq/n/g6MxccjcuoQgomJmpllZhOpQiUfmj8rM88jiD9whCwLokwxpKXll2yeHdqZdWKpqHunawgvi7jsuXAkFQDB8OjAiIkU0gga0gLqHOh/UrAMwV4TQygAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.obtain_sniffer_egg.title",
@@ -103,7 +114,7 @@
     "frame": "task",
     "iconId": "minecraft:glow_ink_sac",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAACA/8BL3rq9jIE6tbIyoaEvl5mRaF8Vc3QSbW4XUFAZMTEND/ZYAAAAAXRSTlMAQObYZgAAADxJREFUeNpjIARWLYDQXMVVUJHlq6EiXRDGqmUeq8G0mMuMDSDxEBdPLRCDu81RA6Jk9yJvoACYtQG/dQBa/hCPCUIWZQAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAACA/8BL3rq9jIE6tbIyoaEvl5mRaF8Vc3QSbW4XUFAZMTEND/ZYAAAAAXRSTlMAQObYZgAAADxJREFUeNpjIARWLYDQXMVVUJHlq6EiXRDGqmUeq8G0mMuMDSDxEBdPLRCDu81RA6Jk9yJvoACYtQG/dQBa/hCPCUIWZQAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.make_a_sign_glow.title",
@@ -114,7 +125,7 @@
     "frame": "task",
     "iconId": "minecraft:fishing_rod",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAf0lEQVQ4y2NgGAiQkpLy38XF5T/Zmj3NRP9ryHGTbgDIVpDmDD850g2Aae5MVwdrJskL6JphYmRrhoUF2ZqJMoBQgJWUlPynKLTxuoAqmrds3gzGpqam/7G5EKdmWCqbNm0aVgOI0gzigzQia/4PBMg0BgBpxJc8QS7CqZkSAADs7H6sIgQ4AAAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAf0lEQVQ4y2NgGAiQkpLy38XF5T/Zmj3NRP9ryHGTbgDIVpDmDD850g2Aae5MVwdrJskL6JphYmRrhoUF2ZqJMoBQgJWUlPynKLTxuoAqmrds3gzGpqam/7G5EKdmWCqbNm0aVgOI0gzigzQia/4PBMg0BgBpxJc8QS7CqZkSAADs7H6sIgQ4AAAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.fishy_business.title",
@@ -125,7 +136,7 @@
     "frame": "task",
     "iconId": "minecraft:wheat",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADcu2XNsVmmlVONdz1/ajNWUTi//tJYAAAAAXRSTlMAQObYZgAAAFhJREFUeNpVjrcNBEEQwzRy/Zf8wJ/ZOWUkGAhnxmeNtioiZ2WNaUVv82cfhjymafcRHG2ORjSl9A1GdHpzOqODSFOlde4LVNsCvZJQbHFmJZvh9isKbP4B8UgB4E+3qN4AAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADcu2XNsVmmlVONdz1/ajNWUTi//tJYAAAAAXRSTlMAQObYZgAAAFhJREFUeNpVjrcNBEEQwzRy/Zf8wJ/ZOWUkGAhnxmeNtioiZ2WNaUVv82cfhjymafcRHG2ORjSl9A1GdHpzOqODSFOlde4LVNsCvZJQbHFmJZvh9isKbP4B8UgB4E+3qN4AAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.husbandry.breed_an_animal.title",
@@ -136,7 +147,7 @@
     "frame": "task",
     "iconId": "minecraft:cookie",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAADomFDZgz65czWLSytXLxpLKBdFKhOKF3TuAAAAAXRSTlMAQObYZgAAAFpJREFUeNqNzzEOxDAMA0Hvipb//+ODdQiQMux2Oq6Pq9kr06oPlQAIZho2pAlyxS26my3UBSAIQgaQBhS5EBHTsPGstU7cMDNnjZRqW7dHTqqqcqb/NPv48wfCsQGUnbDkzQAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAADomFDZgz65czWLSytXLxpLKBdFKhOKF3TuAAAAAXRSTlMAQObYZgAAAFpJREFUeNqNzzEOxDAMA0Hvipb//+ODdQiQMux2Oq6Pq9kr06oPlQAIZho2pAlyxS26my3UBSAIQgaQBhS5EBHTsPGstU7cMDNnjZRqW7dHTqqqcqb/NPv48wfCsQGUnbDkzQAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.allay_deliver_item_to_player.title",
@@ -147,7 +158,7 @@
     "frame": "challenge",
     "iconId": "minecraft:bone",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD///38++3o5dLLxqV7fmuVDo9QAAAAAXRSTlMAQObYZgAAADtJREFUeNqNz7ENADAMAkFj+P1XTk2KKHRHYZl5Jc7lhSpWa6pYhzLQnvl22rZUXkn0w3IfxGEq8Jh8AHk/AOKbFvVMAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD///38++3o5dLLxqV7fmuVDo9QAAAAAXRSTlMAQObYZgAAADtJREFUeNqNz7ENADAMAkFj+P1XTk2KKHRHYZl5Jc7lhSpWa6pYhzLQnvl22rZUXkn0w3IfxGEq8Jh8AHk/AOKbFvVMAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.whole_pack.title",
@@ -158,7 +169,7 @@
     "frame": "task",
     "iconId": "minecraft:honeycomb",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD63in6vynqjhbleyTVayvu/TBzAAAAAXRSTlMAQObYZgAAAFdJREFUeNp1jLENgEAQwz7xef+VKQ4kKHBnK8pZZs6HSebrkNnV7kNj4+0tCYW4Lpkx9AkQgYQNJIMW3A9BNLZPaW0oeLsE3gFiSz2LCWV9UYueN3p+uADn9AGu+0rk4AAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD63in6vynqjhbleyTVayvu/TBzAAAAAXRSTlMAQObYZgAAAFdJREFUeNp1jLENgEAQwz7xef+VKQ4kKHBnK8pZZs6HSebrkNnV7kNj4+0tCYW4Lpkx9AkQgYQNJIMW3A9BNLZPaW0oeLsE3gFiSz2LCWV9UYueN3p+uADn9AGu+0rk4AAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.wax_on.title",
@@ -169,7 +180,7 @@
     "frame": "task",
     "iconId": "minecraft:pufferfish_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAASFBMVEUAAACjcRe/hBt+qL1Cm7q2eCbYlRr7pwz/yQg1iqgdLCb85bz6+vruz5vSpE3///9Eb+kjT8w0X9rY2NioqKhycnKWlpY1NTU5DYdgAAAAAXRSTlMAQObYZgAAAH1JREFUeNoFwcFtwzAUBTC+LylGgAI9ev/xPEHTWpZKAgCgtSFHckQh+rbyYs12I7w/77qzrWdvis9I7t52VOsa57P3uJd5PJk6vn5r/vj2+ntdOqYx+s5Y0KEmeywDBZmqsFAIFKAQWCgE5yRqJxcFQQEKVwt2ciHgBBf8A98WLD12aXLMAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAASFBMVEUAAACjcRe/hBt+qL1Cm7q2eCbYlRr7pwz/yQg1iqgdLCb85bz6+vruz5vSpE3///9Eb+kjT8w0X9rY2NioqKhycnKWlpY1NTU5DYdgAAAAAXRSTlMAQObYZgAAAH1JREFUeNoFwcFtwzAUBTC+LylGgAI9ev/xPEHTWpZKAgCgtSFHckQh+rbyYs12I7w/77qzrWdvis9I7t52VOsa57P3uJd5PJk6vn5r/vj2+ntdOqYx+s5Y0KEmeywDBZmqsFAIFKAQWCgE5yRqJxcFQQEKVwt2ciHgBBf8A98WLD12aXLMAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.tactical_fishing.title",
@@ -180,7 +191,7 @@
     "frame": "task",
     "iconId": "minecraft:wolf_armor",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADGiIS2e3atcW2Ze2CgZGCWWVR5XkeCSEhxPj5cLTA4I3JnAAAAAXRSTlMAQObYZgAAAEtJREFUeNpjwAI4mIOMQDSz8tKkoBWqAgysZkubUleGCTD9NmJUBkoIMDHMZ2JwYHQpYGBg4Vq1iqEArI+dgcEBxaB0KGZoAGNiAABtWgykz0PucgAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADGiIS2e3atcW2Ze2CgZGCWWVR5XkeCSEhxPj5cLTA4I3JnAAAAAXRSTlMAQObYZgAAAEtJREFUeNpjwAI4mIOMQDSz8tKkoBWqAgysZkubUleGCTD9NmJUBkoIMDHMZ2JwYHQpYGBg4Vq1iqEArI+dgcEBxaB0KGZoAGNiAABtWgykz0PucgAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.repair_wolf_armor.title",
@@ -191,7 +202,7 @@
     "frame": "task",
     "iconId": "minecraft:shears",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAADV1dWoqKhwcHCmTz+LQzZvNStCQkJcLR/CipSaAAAAAXRSTlMAQObYZgAAAEhJREFUeNqVzDESgEAIQ9EQJHD/EzvoDGypv3spgu+JZjztba6DbRtfr21c/pg7ADR6HYZTNY8FSGOQkiLWgEfUGA5kc8vEn26f6QFCsmQsWgAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAADV1dWoqKhwcHCmTz+LQzZvNStCQkJcLR/CipSaAAAAAXRSTlMAQObYZgAAAEhJREFUeNqVzDESgEAIQ9EQJHD/EzvoDGypv3spgu+JZjztba6DbRtfr21c/pg7ADR6HYZTNY8FSGOQkiLWgEfUGA5kc8vEn26f6QFCsmQsWgAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.remove_wolf_armor.title",
@@ -202,7 +213,7 @@
     "frame": "challenge",
     "iconId": "minecraft:netherite_hoe",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbElEQVR42mOgKfDStPsPw2Rpbqtug2HyDJEWEf0PwgXpBWBDjNTV/+srKv1PMDH6T7JBsWGxYIOKXZ1BhpLuGqDNYEP8bexINwDqbJBGsjRT4myEzSA+fW12dqBAs7WlNUU209XPmMmWgd4AAO5pU4PA7PyXAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbElEQVR42mOgKfDStPsPw2Rpbqtug2HyDJEWEf0PwgXpBWBDjNTV/+srKv1PMDH6T7JBsWGxYIOKXZ1BhpLuGqDNYEP8bexINwDqbJBGsjRT4myEzSA+fW12dqBAs7WlNUU209XPmMmWgd4AAO5pU4PA7PyXAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.netherite_hoe.title",
@@ -213,7 +224,7 @@
     "frame": "task",
     "iconId": "minecraft:lead",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAACFRhuuc0umm5O1qJ9yYFSLcF+mZz1eLxCyzwsuAAAAAXRSTlMAQObYZgAAAEpJREFUeNqNj0EKgEAMA5usmvn/i0UEu4gLzqVkILStf8i2oylLQBusHhco9WkUnhJJIlPVCm2DmmHs72tYidyxdyh2TBcOAFaPnrehAXmOdEC6AAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAACFRhuuc0umm5O1qJ9yYFSLcF+mZz1eLxCyzwsuAAAAAXRSTlMAQObYZgAAAEpJREFUeNqNj0EKgEAMA5usmvn/i0UEu4gLzqVkILStf8i2oylLQBusHhco9WkUnhJJIlPVCm2DmmHs72tYidyxdyh2TBcOAFaPnrehAXmOdEC6AAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.leash_all_frog_variants.title",
@@ -224,7 +235,7 @@
     "frame": "task",
     "iconId": "minecraft:torchflower_seeds",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAADTulStpFKFi053bUYog1wjb0sibkodWjkcWTgURjMXxLZDAAAAAXRSTlMAQObYZgAAAFRJREFUeNoFwYEBAyEIBLAIaO/Zf+AmAAAANg8A2AcA7Hd/ALDsFwB3sSyA8IJ94C1U3AD20qeQC4KuQkAqTDUqkNPMoE+Bqga6GnQNMAOYAQAAwB/aCwF91gLzjwAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAADTulStpFKFi053bUYog1wjb0sibkodWjkcWTgURjMXxLZDAAAAAXRSTlMAQObYZgAAAFRJREFUeNoFwYEBAyEIBLAIaO/Zf+AmAAAANg8A2AcA7Hd/ALDsFwB3sSyA8IJ94C1U3AD20qeQC4KuQkAqTDUqkNPMoE+Bqga6GnQNMAOYAQAAwB/aCwF91gLzjwAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.feed_snifflet.title",
@@ -235,7 +246,7 @@
     "frame": "challenge",
     "iconId": "minecraft:cod",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUBAQGYbU7GonGxiVPWxa0AAABrRCsXNcZKAAAAAXRSTlMAQObYZgAAAEtJREFUeNp9zzESwDAMAkFxKPz/yWnijOzCdHsddRs+QrcO41XskrClz93CSMkKYJxakzFWfoO7GUHsBmGN8GCGS7C5YiupsSSXyy+GAwEOdr/hlwAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUBAQGYbU7GonGxiVPWxa0AAABrRCsXNcZKAAAAAXRSTlMAQObYZgAAAEtJREFUeNp9zzESwDAMAkFxKPz/yWnijOzCdHsddRs+QrcO41XskrClz93CSMkKYJxakzFWfoO7GUHsBmGN8GCGS7C5YiupsSSXyy+GAwEOdr/hlwAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.complete_catalogue.title",
@@ -246,7 +257,7 @@
     "frame": "challenge",
     "iconId": "minecraft:golden_carrot",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD+/+bq7lfsy0XbohOyZBFxUAhXPQZTKQZUEgkwFgBLt1TOAAAAAXRSTlMAQObYZgAAAFZJREFUeNp9i0kOwDAIAwmryf8fXKEmDarUWlzGY+gr7vFqwkEeje47HsXtK0WBmNhswqw5EdgFD5Zq1sZ0DFFLnAGLak7CYuXy9MRKd176FKV7MukvF0a5Aj/F1yF7AAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD+/+bq7lfsy0XbohOyZBFxUAhXPQZTKQZUEgkwFgBLt1TOAAAAAXRSTlMAQObYZgAAAFZJREFUeNp9i0kOwDAIAwmryf8fXKEmDarUWlzGY+gr7vFqwkEeje47HsXtK0WBmNhswqw5EdgFD5Zq1sZ0DFFLnAGLak7CYuXy9MRKd176FKV7MukvF0a5Aj/F1yF7AAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.breed_all_animals.title",
@@ -257,7 +268,7 @@
     "frame": "challenge",
     "iconId": "minecraft:apple",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD/lp3/Xmn/HCvdFyV+Nw60Ex51KAKcEBdUJAlUCQ5dkieqAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z0EOgEAIQ1GQ2jLc/8BmxhCNUbv7L2yw7+nR+/g9yNSQrqRzJCh1x+buW1BqWEOwAYEAEKgFIgESvAFnM1jWgkndppwJZoNVMvPsFklV708fJ30CoAEZcEMAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD/lp3/Xmn/HCvdFyV+Nw60Ex51KAKcEBdUJAlUCQ5dkieqAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z0EOgEAIQ1GQ2jLc/8BmxhCNUbv7L2yw7+nR+/g9yNSQrqRzJCh1x+buW1BqWEOwAYEAEKgFIgESvAFnM1jWgkndppwJZoNVMvPsFklV708fJ30CoAEZcEMAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.husbandry.balanced_diet.title",
@@ -268,8 +279,8 @@
     "frame": "task",
     "iconId": "minecraft:note_block",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACG0lEQVR4nO1Vy0rDUBTswo07RZAWLYR2k0CFgi4qSLC7LlIQ3BVcuchH2M/wf69MyITp4eRl2roxMJybRzNz58xJR6P/Y8CRxFHYvSQBFTgr8ffHOny9PR/UkwtJ4qggIyGxjseVEODoQpLSaiUGKYl3T1G1VgwWkojVIEFVIhWg53bdW0giVuNFFIA1qkId8O7x961C5rNJoNUALSZIokS975XvdkXMZ5NAWCF0wAMd8MDfaSvu724KuAKy5TTkaVwrxNuVtsDeU+tJ/P4wDun82heQp3HYbxYVPCHMhgaTVUeUVivx5+MkLMcXxdoVsN8swiq6KoA1BLU5wqByze8AiUGqxKg4rxWwL7GNbyshbY6w1u2YIl6nlwVqBeRpfECMynN1xQqxO1ZyAKR0gPcaHViVxIBe00ohdsck5k5ZrZBaB1YluW2FCuJzmBqQI9WWRO2n9cxA7RRk5RjaDGgWtC14lrv3es0WDM7AVlwgMd2wSScBCb0MNI5hLm0A6AhF2esUYK3XDNChXhnITSu8DFAAA6jWa1s6ZyBP4yoHXgZUoGagbt41AyBvdSBbTquZt63wMsApYF+7ZqBxCjIRwVao5V4G8EJrPS1X62m/KwAHv3AUQmIbSl7XMSSZFaJ9B2r/jpuEkKwtAyrE7rgTcRchmg/NAEhIyvNfE/dxRL+Eg3fcV4j+F5yUuEkIBZyFeOQI+RPiYx4/pNnw/Kr6UP0AAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancements.husbandry.allay_deliver_cake_to_note_block.title",
     "description": "advancements.husbandry.allay_deliver_cake_to_note_block.description"
@@ -279,7 +290,7 @@
     "frame": "task",
     "iconId": "minecraft:stone_axe",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAACampqJiYl/f39sbGyJZydoTh5JSUlJNhUoHgsYGBjWYkmQAAAAAXRSTlMAQObYZgAAAD9JREFUeNpjQAHsBVBGoThUQFgdKmBskQBmLFR2ngBmcK0wsYLItU2GMDgiuRZABIAqwAKZUONacQkwzGRABQBo6wxNqlW2uwAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAACampqJiYl/f39sbGyJZydoTh5JSUlJNhUoHgsYGBjWYkmQAAAAAXRSTlMAQObYZgAAAD9JREFUeNpjQAHsBVBGoThUQFgdKmBskQBmLFR2ngBmcK0wsYLItU2GMDgiuRZABIAqwAKZUONacQkwzGRABQBo6wxNqlW2uwAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.wax_off.title",
@@ -290,7 +301,7 @@
     "frame": "task",
     "iconId": "minecraft:pitcher_pod",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAADbtXLRmWKtZT9+VU17QyRlPzNNMCY2JRsySJE7AAAAAXRSTlMAQObYZgAAAFpJREFUeNp1zzEOBDEIQ1ESzDf3P/EWSzSKRuPOT1A4PiIR+Opb4gjKvTKXBizByto50MIpPT+NS1Ii9x9cFiJxxwggygeisaG644DtuT/Snn7R28Bxx/3e/QNjHAKRVlwYHwAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAADbtXLRmWKtZT9+VU17QyRlPzNNMCY2JRsySJE7AAAAAXRSTlMAQObYZgAAAFpJREFUeNp1zzEOBDEIQ1ESzDf3P/EWSzSKRuPOT1A4PiIR+Opb4gjKvTKXBizByto50MIpPT+NS1Ii9x9cFiJxxwggygeisaG644DtuT/Snn7R28Bxx/3e/QNjHAKRVlwYHwAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.plant_any_sniffer_seed.title",
@@ -312,7 +323,7 @@
     "frame": "task",
     "iconId": "minecraft:axolotl_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAD/////4vP8yOfY2NjpjtWoqKjycJOWlpbgYJTWTomxV55ycnJEb+nRNnQ0X9ojT8w1NTU6AGzhAOAvAAAAAXRSTlMAQObYZgAAAHJJREFUeNpFzlESwyAIBFBbcbXGiuT+h40Jq+FD5MnOGO76BTavHHK9e50Xf8jx+1TM3KnnHCaelZF3wyM2EmuYg9qhquMwIwiSjb+lVhb02KHz2IAOoPUGAkQEWtqGJh8BJjASzIEzMyiEJVzYYrZ+dQG/aAXHrFzbwgAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAD/////4vP8yOfY2NjpjtWoqKjycJOWlpbgYJTWTomxV55ycnJEb+nRNnQ0X9ojT8w1NTU6AGzhAOAvAAAAAXRSTlMAQObYZgAAAHJJREFUeNpFzlESwyAIBFBbcbXGiuT+h40Jq+FD5MnOGO76BTavHHK9e50Xf8jx+1TM3KnnHCaelZF3wyM2EmuYg9qhquMwIwiSjb+lVhb02KHz2IAOoPUGAkQEWtqGJh8BJjASzIEzMyiEJVzYYrZ+dQG/aAXHrFzbwgAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.husbandry.axolotl_in_a_bucket.title",
@@ -323,7 +334,7 @@
     "frame": "task",
     "iconId": "minecraft:tropical_fish_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAC7UCwjT8xpLgn0byD72MLvvaHfWQrrsI/1ikgAAABEb+n///80X9rY2NioqKhycnKWlpY1NTXbytgFAAAAAXRSTlMAQObYZgAAAGhJREFUeNptzuEOhCAMA+AbFM47xEHf/2EV3Qwm7l+/rEk/rxdF5JG/+CcRzoAkuIlRlpyBnEwY4gL8kBAMyFJLqYE02JQcsXWH47T2NsF6gRroAJ2gHeAV74yPM3tn027gonf2bb5qBxk1B3v+Mw6FAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAAC7UCwjT8xpLgn0byD72MLvvaHfWQrrsI/1ikgAAABEb+n///80X9rY2NioqKhycnKWlpY1NTXbytgFAAAAAXRSTlMAQObYZgAAAGhJREFUeNptzuEOhCAMA+AbFM47xEHf/2EV3Qwm7l+/rEk/rxdF5JG/+CcRzoAkuIlRlpyBnEwY4gL8kBAMyFJLqYE02JQcsXWH47T2NsF6gRroAJ2gHeAV74yPM3tn027gonf2bb5qBxk1B3v+Mw6FAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.husbandry.kill_axolotl_target.title",

@@ -15,7 +15,7 @@
     "frame": "task",
     "iconId": "minecraft:wooden_pickaxe",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAACIZiZ1WCFqUB5JNhU3KRAoHgsgGAr7mH1CAAAAAXRSTlMAQObYZgAAAERJREFUeNpjwApCQwPANKuQsaozmBVebiwGlXQyh9AsZkYFYIZjQnEBRIAByAALMBQVQAQYCgsgAgzsUAGoFigjDc1mACKSC0HPQpJlAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAACIZiZ1WCFqUB5JNhU3KRAoHgsgGAr7mH1CAAAAAXRSTlMAQObYZgAAAERJREFUeNpjwApCQwPANKuQsaozmBVebiwGlXQyh9AsZkYFYIZjQnEBRIAByAALMBQVQAQYCgsgAgzsUAGoFigjDc1mACKSC0HPQpJlAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.mine_stone.title",
@@ -26,7 +26,7 @@
     "frame": "task",
     "iconId": "minecraft:stone_pickaxe",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAACampqJiYl/f3+JZydoTh5JSUlJNhUoHgsYGBi6HSktAAAAAXRSTlMAQObYZgAAAEVJREFUeNpjwArS0hLANJuQsVopmJU509gDKllkCaHZI4wmgBklDZMnQAQYgAywAMOkCRABhokTIAIMnFABqBYoowPNZgA3CQ9j/SFa9AAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAACampqJiYl/f3+JZydoTh5JSUlJNhUoHgsYGBi6HSktAAAAAXRSTlMAQObYZgAAAEVJREFUeNpjwArS0hLANJuQsVopmJU509gDKllkCaHZI4wmgBklDZMnQAQYgAywAMOkCRABhokTIAIMnFABqBYoowPNZgA3CQ9j/SFa9AAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.story.upgrade_tools.title",
@@ -37,7 +37,7 @@
     "frame": "task",
     "iconId": "minecraft:iron_ingot",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABWSURBVHjalc8xEcAwDENRkzKXTgIhCEIjSGbj3sWXXjpG2/ub4mbAX7B5qqrKPLULur51FwPurS46A3aPRGqCR6TtDMjeVGZEQCtIuThFz9YUZF5cfAGg5lJ3ApNkTAAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABWSURBVHjalc8xEcAwDENRkzKXTgIhCEIjSGbj3sWXXjpG2/ub4mbAX7B5qqrKPLULur51FwPurS46A3aPRGqCR6TtDMjeVGZEQCtIuThFz9YUZF5cfAGg5lJ3ApNkTAAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.story.smelt_iron.title",
@@ -48,7 +48,7 @@
     "frame": "task",
     "iconId": "minecraft:iron_chestplate",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABaSURBVHjajY85EYAAEANjIyKi7PxEUjScGxg4hm8o2Cq7XfADbdyHlo5wG+rEAuTOhCRtyckRylm6O4lLAMgaTYrEBg8PMTATfIW8gsevUN4p4ixPB7jz/XUF4chIZvUULX8AAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABaSURBVHjajY85EYAAEANjIyKi7PxEUjScGxg4hm8o2Cq7XfADbdyHlo5wG+rEAuTOhCRtyckRylm6O4lLAMgaTYrEBg8PMTATfIW8gsevUN4p4ixPB7jz/XUF4chIZvUULX8AAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.story.obtain_armor.title",
@@ -59,7 +59,7 @@
     "frame": "task",
     "iconId": "minecraft:lava_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEUAAAD////Y2Njk0lyoqKjjjD+2jHuWlpaff3hycnLMRih/Piw1NTWgo7oyAAAAAXRSTlMAQObYZgAAAFxJREFUeNptz0EOwCAIRNG2gMro/c/bqQrpwr+bF2LidW7MftNaKUDQaBAxE0MZC8BBomzQToII6oZHO4N5AlOtcE24P/AEXYAEj4tKiEcIsQlKqAtS4iBkdv74C05YBCYmMm+kAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEUAAAD////Y2Njk0lyoqKjjjD+2jHuWlpaff3hycnLMRih/Piw1NTWgo7oyAAAAAXRSTlMAQObYZgAAAFxJREFUeNptz0EOwCAIRNG2gMro/c/bqQrpwr+bF2LidW7MftNaKUDQaBAxE0MZC8BBomzQToII6oZHO4N5AlOtcE24P/AEXYAEj4tKiEcIsQlKqAtS4iBkdv74C05YBCYmMm+kAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.lava_bucket.title",
@@ -70,7 +70,7 @@
     "frame": "task",
     "iconId": "minecraft:iron_pickaxe",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD////Y2NjBwcGJZydoTh5ERERJNhUoHgsYGBhl7cYfAAAAAXRSTlMAQObYZgAAAEVJREFUeNpjwArS0hLANJuQsVopmJU509gDKllkCaHZI4wmgBklDZMnQAQYgAywAMOkCRABhokTIAIMnFABqBYoowPNZgA3CQ9j/SFa9AAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD////Y2NjBwcGJZydoTh5ERERJNhUoHgsYGBhl7cYfAAAAAXRSTlMAQObYZgAAAEVJREFUeNpjwArS0hLANJuQsVopmJU509gDKllkCaHZI4wmgBklDZMnQAQYgAywAMOkCRABhokTIAIMnFABqBYoowPNZgA3CQ9j/SFa9AAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.story.iron_tools.title",
@@ -81,7 +81,7 @@
     "frame": "task",
     "iconId": "minecraft:diamond",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAFxJREFUeNqNjzkOxDAMAyORS1n8/4MXyGEnQIpMN1Po2L7S3f3wiMi+O4mUbw4kKK8QGUl6OQmUyldIAhgrhABw1BWSrKqSxjnELEmqucW/I2Ae4kEC8jbxzvubfzBNAqq5tnU2AAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAFxJREFUeNqNjzkOxDAMAyORS1n8/4MXyGEnQIpMN1Po2L7S3f3wiMi+O4mUbw4kKK8QGUl6OQmUyldIAhgrhABw1BWSrKqSxjnELEmqucW/I2Ae4kEC8jbxzvubfzBNAqq5tnU2AAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.mine_diamond.title",
@@ -92,8 +92,8 @@
     "frame": "task",
     "iconId": "minecraft:obsidian",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACSElEQVR4nO2WS2vbQBSFJScy+IEwFEqaBoNXzrbZZFG66Lbr/v+/onItH82n4ys7wW6g0IHLjEbjueec+5Cr6v+4YszvVl1V1bAPG3X3ff+70xxANuunvw9ks37qMgsQ++2Pk/0buq4HdsGW0ot5APB3RakrGM8hr5hy1hkCohrxTuDe7Hh/vFzxdQdF4gIqY68zAiFLnTaz5YA+i6fY+GX9hWPJCZzndU8KopktRxfxAoWBawc1Lsfx7/n89dO37vnzz0yF+nCQQMiA8seeWLrcLFHafb04WDhfzb9MA3jZ/uraxeMAJtaMcVZ+nhtF5vrgMFiH85jDJnpFfXC+e3gd5nAeIMJiz1VwQFQuWIZTzbEf6/Jso108Dk5lDInex7PHnQlGuenU91MArZkcuhraY4Ix3mIZcrvzSQDNMd5eDWJPVRSmMF0ouRVjPesO5cGZ70U9ckbWGSC916WRbMrwkmg9kL7syrp/b2P38DpUgSpBa8munJBaBCW5s3gTUDkzkQPVUWJ/ZpUwF8SezmMuTE9BplVQgZ3H3YHwHC/WWpJ7Cb4rCRtku1hn3ZK1rbXME4/v0hx4QcxZdg5A4fBLGQp1PeYBz6Qh2Fns2Y69IWlmFTDGUkTVwbJMq6BF42Gmy8SYoLwSvOGQ8Tj+E/8bG8TfWSs83hXHmd2HxEPDZlWAnBktvgP+fXD2ZHcJxEXHPqgEWUsRgnCpmYDvduxD9Z99Ifkng5/f0pJvOBrrgAGM5XYzxpdG1glL7D9wNLPlud7+b4w/Y4vn8B2mZ0QAAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancements.story.form_obsidian.title",
     "description": "advancements.story.form_obsidian.description"
@@ -114,7 +114,7 @@
     "frame": "task",
     "iconId": "minecraft:diamond_chestplate",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAD///+h++hK7dkgxbUaqqcOPzYIJSASzXVWAAAAAXRSTlMAQObYZgAAAFNJREFUeNqNz0EOgEAIBEGkB/j/j806JmuMB/vE1I34Ua+eRx+J4T46QR3RSgxAqluAocSRmYBqwUx5Qs3Earxhwg0GbeAF8t5QuiqDZW/L1fevJzKqAlDbFhetAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAD///+h++hK7dkgxbUaqqcOPzYIJSASzXVWAAAAAXRSTlMAQObYZgAAAFNJREFUeNqNz0EOgEAIBEGkB/j/j806JmuMB/vE1I34Ua+eRx+J4T46QR3RSgxAqluAocSRmYBqwUx5Qs3Earxhwg0GbeAF8t5QuiqDZW/L1fevJzKqAlDbFhetAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.shiny_gear.title",
@@ -125,7 +125,7 @@
     "frame": "task",
     "iconId": "minecraft:flint_and_steel",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABhSURBVHjabcsxEcAwCIVhNhyggRlEPAf4iII4Ya6FuOull/ZIL2z/B9BxgF+Pgb3Tmm1gZBskSh2hgTBfZIG1RBqRRJHZ6kyvzPbo+smzv1QqRFcR5QIu6lFOWIWZqcyqGwPEFZXDuhxGAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABhSURBVHjabcsxEcAwCIVhNhyggRlEPAf4iII4Ya6FuOull/ZIL2z/B9BxgF+Pgb3Tmm1gZBskSh2hgTBfZIG1RBqRRJHZ6kyvzPbo+smzv1QqRFcR5QIu6lFOWIWZqcyqGwPEFZXDuhxGAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.enter_the_nether.title",
@@ -136,7 +136,7 @@
     "frame": "task",
     "iconId": "minecraft:enchanted_book",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADW1ta3t7fTohbUlhqZmZlbW1ukLCtlSxfFEzmdGzeJISBUPhNSLhBEMxBsFxdEJQphFBQxIQQWEAV8/BcXAAAAAXRSTlMAQObYZgAAAG1JREFUeNp1z0EWgyAMBNA0NA0WwTG5/101Ik9dOLv5ZBbQa8zsWWvOlyxLzREbr6pTbi3kPJ7/0yUx7hIAOy5aiO4Vv5jwIZoShIXI64djhfRlFsMpgGgRgzt1EeZSeh2CskYdAvhKt7j76683mGkGwVjE2/sAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.story.enchant_item.title",
@@ -147,7 +147,7 @@
     "frame": "task",
     "iconId": "minecraft:ender_eye",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAADL/N215FqX0WuIw1pxrEllm31XkUNOg4YxY2QeSDUQLDEbKxAqU3maAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjwAo4V0HpGR0Q1oy0tMwFQJqrTcg1bRaIkai8PCwbyFiZZHWqNHMDkBHqBWWkVp1yjdwAUhyyOCIbpHhGamnrbJA5Ozs6gEqAgHvnzN0QO7h3I9sMALZ6HlQBXYEgAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJ1BMVEUAAADL/N215FqX0WuIw1pxrEllm31XkUNOg4YxY2QeSDUQLDEbKxAqU3maAAAAAXRSTlMAQObYZgAAAFxJREFUeNpjwAo4V0HpGR0Q1oy0tMwFQJqrTcg1bRaIkai8PCwbyFiZZHWqNHMDkBHqBWWkVp1yjdwAUhyyOCIbpHhGamnrbJA5Ozs6gEqAgHvnzN0QO7h3I9sMALZ6HlQBXYEgAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.story.follow_ender_eye.title",
@@ -158,7 +158,7 @@
     "frame": "goal",
     "iconId": "minecraft:golden_apple",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z0sOgCAMRVGg70P3v2EDptEY9c3uSSdt3/OjNX8PJE/7SnZOgXZ1jN77CNoFewgWIBAAArnBJECCN+BqBrOVYFF1s1aCKmgpSmeX2M58f/oACs4CWTAWE9cAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAAD+/+b2+JLq7lfsy0XbohOyZBF1KAJUJAlUEglKVtcNAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z0sOgCAMRVGg70P3v2EDptEY9c3uSSdt3/OjNX8PJE/7SnZOgXZ1jN77CNoFewgWIBAAArnBJECCN+BqBrOVYFF1s1aCKmgpSmeX2M58f/oACs4CWTAWE9cAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.story.cure_zombie_villager.title",
@@ -169,8 +169,8 @@
     "frame": "task",
     "iconId": "minecraft:end_stone",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACiElEQVR4nO2Vr29UQRSF9w8joLEo9GZFFQJCwJAGUQFNCKKrntqErGllzQraCopD1lQgkZUVmEfOZL/l67zZlqbbKia5mTfzfpxzzz1z32j0f9xhnJ3v9Y7RQ40f33f7xMXlYYmfv75cme8N+Ox8rwAnyDqAmU+P/u5tXJHL319XYK2oCfhe9u+U8enR7kpe1lYBAtz3Hs8w/zPwxfIDBPW29AaLQtQfcrVHrEwT9ODw9ZWH8pLDpCx9IgTqPd9rvTcgMN/f6okA5kWCzFlbGeRvEUcdypjY+fSsf/PyUd9UYL6/1WdOLE7er2pO3e0H195G5NnaB2+3H5d4t/O0kBgQ6KaTAkrMunGZQ8qSkh2EMtuANalXL56UjANsEgMCs25cQClDCGUOiSiStQncFAAFPNfJmuybCszlATKHEIqwRuK69iEIAAF4iHz8/LxEVGkSmHXjku3xtw8FNFmzBzmuc5/mk7nO2PX23loTLpZS44GQqAEJ9kOO2gJGzQHNbB+gyoDAsbJGDcBYEyblzLgOIMQgYjWaHlg0wGzCrCEH2ew7K9fdoCa29hTMK8ebBIA2JnvImw9jMojk2qWBSLME3XQyAKbWEKsbVZ5vSeyy2Jh+9sZjeCAgE7EhQ5QPIzUGdOOByLWdcKGP17ONaaWyx0dr91t2VDCJAYHZ0t3O3MfRpLy28QxoY9b7azvhQmcdYIi5LGSf6xitlSUGrP8FzAMCGe6EPo6UwdITZIQP6jWAvtdsxR5IDWiizpyw9G5IdMAQsDqj24y5WnF9DCkZ4GQb6QF3A7oVcD3qnuCj2up6bsWjTY5u6QH/uPyfx5AbB66HlbDZmsfrPkc3nawM96DAmxx/AFSv408YoIoxAAAAAElFTkSuQmCC",
+      "type": "blob"
     },
     "title": "advancements.story.enter_the_end.title",
     "description": "advancements.story.enter_the_end.description"

@@ -4,8 +4,8 @@
     "frame": "task",
     "iconId": "minecraft:red_nether_bricks",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACV0lEQVR4nO2VP2sCQRTEn6hJFREshHwFjwhHUlxjpaWVoKWVlWW+Pxvm2JHh+fZi4p80WXgcd7vn/N7s7Gn2P64YzWCYlsPn9Dl9TcfJNNmjxnEyTW/Wa8UBsR2N2/v3Xv++INvROLHQNQqiKMCwOHdT4fde/9S1FjqmA3CD28K5qxxZDp9Pwtq12k+xEiSeAwJzPxLeZqvxIq76o7QdBQgKM4wU1Dk+LzqyH7yENqoYi04opN+arrkQ4qNn6fA0TgRhsftS4Jh+ro9ywIzgfmPW1hnAejBMC7OEa212AvH0CkIYQlLIZwT3c7O0M0tNrjOAyqwFgBNVBoEjKAXRo+hDp64RkB3P8rUIsB+8tMJ1roWUbo0XU0cIhvmddLwyax1oMsisBHDIHSsEHCEI1uB5tDW0f+OsRtUZALXJQGEG1jkH7BiOVAKB+argyCYLrES0zt3yeecW1M52ClKUIAwoHWHHqyzWOKuZAe9I6ECVhTwIRaN81IHNM9l3dYSQ8whgkRfBXu1YTwUgeEwJSgG/x03BEUKFAJUcPzoSdQ0QZoQ/rKlXRzi/EgdCgDq/xCCqI9qxngqs/S71/gNUdODgjh8doRuEoEtco5ar1RpMnSdUuAVrSb13RGE0I7rfGj52rR8gPi9mYCHWs2s6ojA6Nw8yoF2XtuIMoApSzy8jHVFIrvHHTUV9+JouAAxa678FPgfqSKljOuKPZPG/QEcEwXzQegXwHftTcbHwJSAMI08NxaOt+LVwF4gCwYHI5psJX+KIfnxm9xLuAvHi9shR/ZXwLccXsF4oMvg+uYgAAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancements.nether.root.title",
     "description": "advancements.nether.root.description"
@@ -15,7 +15,7 @@
     "frame": "task",
     "iconId": "minecraft:warped_fungus_on_a_stick",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAAD/pGi0s7OWlpb/ZQAUtIV0dHSJZyd5YVJkZGQPiXUWfoZoTh4+T1gWYVtERERJNyxJNhU1NTUoHguGc+FHAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z8EOgCAMA9CKgG7qJuz//1VD4MBi7O31sKz4DalzsclaTpu9mTpDnUHOIH8vOyPvaGlOgoO0O4SKJcrdXWx9ixj5GkatAKcUW2PjX2aRj8UP6VAEOfMdWQEAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAAD/pGi0s7OWlpb/ZQAUtIV0dHSJZyd5YVJkZGQPiXUWfoZoTh4+T1gWYVtERERJNyxJNhU1NTUoHguGc+FHAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z8EOgCAMA9CKgG7qJuz//1VD4MBi7O31sKz4DalzsclaTpu9mTpDnUHOIH8vOyPvaGlOgoO0O4SKJcrdXWx9ixj5GkatAKcUW2PjX2aRj8UP6VAEOfMdWQEAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.ride_strider.title",
@@ -26,7 +26,7 @@
     "frame": "challenge",
     "iconId": "minecraft:fire_charge",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAADurBiViW3BbQtsYFZ6XEOZNQBRSTE3NSlWKgA3KigfFhWyK1crAAAAAXRSTlMAQObYZgAAAFdJREFUeNpjwApWrYLSnRVgFld7mFPFBhCjxCg4HcRY4Spq6pQNZKxMCnSJrAYylge7Gk0BMXa4GqWmdwMZ3KUp08s2gBid5dPB2hl2t1Xshhi9ezdWmwFU7RrIw8S8CwAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAADurBiViW3BbQtsYFZ6XEOZNQBRSTE3NSlWKgA3KigfFhWyK1crAAAAAXRSTlMAQObYZgAAAFdJREFUeNpjwApWrYLSnRVgFld7mFPFBhCjxCg4HcRY4Spq6pQNZKxMCnSJrAYylge7Gk0BMXa4GqWmdwMZ3KUp08s2gBid5dPB2hl2t1Xshhi9ezdWmwFU7RrIw8S8CwAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.nether.return_to_sender.title",
@@ -37,8 +37,8 @@
     "frame": "task",
     "iconId": "minecraft:crying_obsidian",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAC70lEQVR4nO2WQW4TQRBFewxjYQdZkZAiY1CkWRmJFdl4gYjElk0kxAHYoqy8Y8+WG3AEDsAtcgruMej39Ov5M+7EQIxXtFSq6Z52169fv3ocwv9xjzF9cNKGUJkdbVTt6/WHFi8gp4+fx/nL6vO/A/Jx+j0GkimQTM8CsT5/M1jrAB1sVJlmZSsTGBlBBYB3vr9j6i/HacpUXsHI1L3eOSDN9Q4W9A5wvx14nQ6nvgKhw5WRDv3y6Gc27dF7svd37NVvdSZWDFpP5hm9Z+A2pp+9nfB6ygGOjc8sgqgn80HtCCKDBQ50sTEftmOvFQDz+2dPXrUvzt6WWKjiDwHShO0gA+gnKFkCljb0Fu3bsmofVrNoCn4yfboLoAnbuPHi/F27mK0yGD27wgHhonRwQ5qrGFBZX4av0ctuubSqGLxZbrIXKJmAaM17fNzzzoDWlaUyxr8PP+KzgJyFT7sAFrNVDqpnZ0Ge95qP647AtKbDFbALUsWgHeV9GQRiB8BV+BaDXIebLpiyX25arctrTcE1l9caGhhfPoAQ3Qqu7Anegyt0wXW4yUEQIsAw7aFMMh1IdgpGjZUlwTXXOntv1UBIVEO3Z63AMi+HPIdKbCgc0WFd23WgEOWdXXCROoFnZ0XPPsegW/RSAsABaKiJgggXs1WuOWKMlBs4hBh1ELYxmLKSR2zyrJVAFkUYUs0J5oLMmlhuiizoYNWaXldw5gKBHvoOKGigTpfOuObOiH6ouYsUShGhG8Ib01/sgsaUDf2Z6kS71137EBaXDLQ7G64Dghc1EBLFfgnlnk+3IS3JPnnvgnHfow8ZDAGmKMLGBBapt1uRjP0bAVCYkPdLB1bQwlCUhVGna5dM/RrO5UnZowUodbHhMcB5i4a7xpX1vJeFknj2BPf7378D3gF7A+/rDC+LtyxUE5DvAKD+OPB4+MVE+1Ea/5Phn9/+u3DAUdsNSNfwJ8P7/d4Z7xsOom8rOuGIo57MM+VHDXzI8QugKVvQwRHgngAAAABJRU5ErkJggg==",
+      "type": "blob"
     },
     "title": "advancements.nether.obtain_crying_obsidian.title",
     "description": "advancements.nether.obtain_crying_obsidian.description"
@@ -59,8 +59,8 @@
     "frame": "task",
     "iconId": "minecraft:nether_bricks",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACaUlEQVR4nO2VYUsqQRiF/RQRbGQlo2FKZcGVC4V9SBD61P//SxNn2UcO786Y3cxPd+BFd2bd87xnzqyDwf/xg/FnNMkv42n+WCzz+2yRB8ca77NFnjQXrbgg1uNZe303vP5dkPV4lil1rZKoSjAUawcVvhteb7v2Usc4IDfYFtZ+5MjLeLoV9q7dfsRqkJoXhNa+JbzurNYP9ekPxXaVIBAmjAj6GvNVR97SbdFGF6NwwiHj1uxaK0I8Dkd5M33IgFB0Xwsc6ef+Ug7IiK6fh6mtHsDqcpKXVynrc95cbEEivYMAAyRCMSO6np42+XV0k5/OL9vqAaSzpgWQE/ouEDmichA/ijF07hqAdDw6OWs/qwBv6bYVVvcqwVC+NVHMHQFM6+qWjv82V60D+i4QVRFg03XsEHIEEN2j+dLWYL+6dKtV990WqLQuoGIGVl0O6FiOqIDQuq5LjujBEtDDEVWpW+Z3bsE82I4gooAQUByhYwlIDAGsJgPRkaIDqROKIIiW8qGHRZslzL67I0Bqvgew7IRkr3fsp0IQHFNAEYh7jAvREaCKAMmOH46UuhYIGeHBnnp3hHWJ4kARYN4JEUR3xDv2U6F7v0p9fAFVHdiE44cjuAEELnGPW+5WezB9HajiFqws9dERh/GM+H57+OjaX0DMVzOwNOvpGkccxtfYZ8+Ad13bih5AKqSeNyOOOCT3xOPmojF8npMegAbWxndBzIE7UusYR+KRrP4X+ChBkA+sd4DYcTwVewvvA0IYOTWIl7bin4V3gTiQHCjZfDDhfRzxlw+iBxfeBRLFB8ccyf4Ljip8yPEJG1s7bunKrzsAAAAASUVORK5CYII=",
+      "type": "blob"
     },
     "title": "advancements.nether.find_fortress.title",
     "description": "advancements.nether.find_fortress.description"
@@ -70,8 +70,8 @@
     "frame": "task",
     "iconId": "minecraft:polished_blackstone_bricks",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACUElEQVR4nO2VX0sCURDFfS36YyEaJEgmykIs7IsgLPgkPQQ99f2/ysZc9recO85WltZLF4Z7Xdd7zpw5Mw4G/+sHq3paN/XmuXl9eUsx+K1Vb54bBefM55MBr+bTxocHt+Dz0YBf20sfx7MuDNgHpJTQj4is2gy5lAzH18P0zIgoqO4aB3ukcplFtUYRSEYq8L7e06tIsSgzibXG/gIl4MOXIQp7LySwrXcp/IVeESsBZSBDfRaR553lomoepsuYQFXWDbsRsR8oEdvtmXe7lsm/z16V6w7c9v26l3UHDBHOeqlKqcC+DVHEwAzcgAHvJVC02Xsy7KpI1IYaAE8nwxQA2zkswXw6aQglYp/Z8QhEVOZOlXLdya2AZM+5l0CxKLNAmYhc1i1SYzL3svO9fbdHYHZ73xAAKpgnRADogVQBBU5xdbdPYFvvEvjo4rLL1kfkE4BVdp51gAJscXN23t+G23qXSKAGSkDAe0MzR3KyTbuBToYJ1M4Q7fVAJa7XkigZLYPKm8ksBAwcc/YSqEReL7Oq4c3qna5SW0TeCLugErPpMIKAna00lAciWX0FPBFrd4z64SQsgtZTBXQ4accAajJbZB3QEoi6IvRAIe2nrres/f8EZiVjrS9ZUvvMnK1SvXNgHtTZgPxYZo/ajzME9uZARMCWtp8OJAh4c9KGyKoDCQIduBgzHES61GyEmlTb0I/crB0FEI8MDlmjQBECj/ghlA2g7wL7xYhWn6BKNOe/LPWhK5oDfgAdJePPlpL49E/mlGtmg+gvgI+53gHmz53s5LhVygAAAABJRU5ErkJggg==",
+      "type": "blob"
     },
     "title": "advancements.nether.find_bastion.title",
     "description": "advancements.nether.find_bastion.description"
@@ -81,7 +81,7 @@
     "frame": "challenge",
     "iconId": "minecraft:map",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAACnqEja3arq6sf8/PK7wXeHiDl+gYyIAAAAAXRSTlMAQObYZgAAAEZJREFUeNqVjzkSgDAMA3U4+v+TGQJMHCrYTrtujB+Qr21xy6oyW64TZeULZm65bsRsuzwv8hgrQDNOgGU8gkU0EnSS7z8eqkoBXX1zFmAAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAD/8NHy4sLr17LUwJ26pX+Uf12HclFzYEGV6tu7AAAAAXRSTlMAQObYZgAAAGRJREFUeNpNzVEOgDAIBFGYxcL9T2xcber88RIgYn3FbqVjuX4AMhEqSYY3QHDAVgb2KKkmokscm2hUOmfGT5Bwqvnf9PwDlHqg2PtJTkSrwIdRGlBJlaB8oadn5vJvJnbjuuMGYnsCwppIq0IAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.fast_travel.title",
@@ -92,7 +92,7 @@
     "frame": "task",
     "iconId": "minecraft:gold_ingot",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAD//////eD99V/61krpsRXclhOyZBF1KALSidGuAAAAAXRSTlMAQObYZgAAAE5JREFUeNqVz0ESgDAMQlFMSOH+J3YmrVaX/bvHDpwk/SVSH2WnJeaKBhT5FpGGGI8iBw0xY6rGWAOvqVGkoUpuGoCqhyo357LVSfbBxRs/dgKAjgB7sgAAAABJRU5ErkJggg==",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAD//////eD99V/61krpsRXclhOyZBF1KALSidGuAAAAAXRSTlMAQObYZgAAAE5JREFUeNqVz0ESgDAMQlFMSOH+J3YmrVaX/bvHDpwk/SVSH2WnJeaKBhT5FpGGGI8iBw0xY6rGWAOvqVGkoUpuGoCqhyo357LVSfbBxRs/dgKAjgB7sgAAAABJRU5ErkJggg==",
       "type": "blob"
     },
     "title": "advancements.nether.distract_piglin.title",
@@ -103,7 +103,7 @@
     "frame": "challenge",
     "iconId": "minecraft:ghast_tear",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAATUlEQVQ4y2NgGAV4gUVExH9zL6//ZGveevv2//mHD5NnCMiA8x8/gg0h2QCY7SADQJhkV8BsBwGyDQC5AATIDgeQBooCEWYI2ZpHEAAALQlb55AbNLUAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAATUlEQVQ4y2NgGAV4gUVExH9zL6//ZGveevv2//mHD5NnCMiA8x8/gg0h2QCY7SADQJhkV8BsBwGyDQC5AATIDgeQBooCEWYI2ZpHEAAALQlb55AbNLUAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.uneasy_alliance.title",
@@ -114,29 +114,18 @@
     "frame": "task",
     "iconId": "minecraft:warped_fungus_on_a_stick",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAAD/pGi0s7OWlpb/ZQAUtIV0dHSJZyd5YVJkZGQPiXUWfoZoTh4+T1gWYVtERERJNyxJNhU1NTUoHguGc+FHAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z8EOgCAMA9CKgG7qJuz//1VD4MBi7O31sKz4DalzsclaTpu9mTpDnUHOIH8vOyPvaGlOgoO0O4SKJcrdXWx9ixj5GkatAKcUW2PjX2aRj8UP6VAEOfMdWQEAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAAD/pGi0s7OWlpb/ZQAUtIV0dHSJZyd5YVJkZGQPiXUWfoZoTh4+T1gWYVtERERJNyxJNhU1NTUoHguGc+FHAAAAAXRSTlMAQObYZgAAAFhJREFUeNp9z8EOgCAMA9CKgG7qJuz//1VD4MBi7O31sKz4DalzsclaTpu9mTpDnUHOIH8vOyPvaGlOgoO0O4SKJcrdXWx9ixj5GkatAKcUW2PjX2aRj8UP6VAEOfMdWQEAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.ride_strider_in_overworld_lava.title",
     "description": "advancements.nether.ride_strider_in_overworld_lava.description"
-  },
-  "minecraft:nether/powder_snow": {
-    "parrent": "minecraft:nether/find_fortress",
-    "frame": "challenge",
-    "iconId": "minecraft:powder_snow_bucket",
-    "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////w/f3c9fW+8PDY2Nhxw9KoqKiWlpZycnI1NTUdnAYYAAAAAXRSTlMAQObYZgAAAGNJREFUeNptzEEOxDAIQ9EQjAm+/4FHoqmYRf/OT4j1RJLrL5o5RkSzDQf1bmyHmxN6ALRtDoIXJLrDIV2IlCSozgsRkYnyAYvMU5UXsgEDdS/6R0tEQ++GjMjTMJKzW7r12Q/9QwPlgecLVgAAAABJRU5ErkJggg==",
-      "type": "blob"
-    },
-    "title": "advancement.dnt.nether.powder_snow.title",
-    "description": "advancement.dnt.nether.powder_snow"
   },
   "minecraft:nether/obtain_blaze_rod": {
     "parrent": "minecraft:nether/find_fortress",
     "frame": "task",
     "iconId": "minecraft:blaze_rod",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbklEQVR42mOgO9icLfl/dhj7f7I0r8iV/v//s+7/nZNl/k81ZvhPss3/f9SBNa+zAWom0Waw5hvr1P7vjyLdZpizgZpJt5kizTA/U+bsdTbkaD7IQHZoD5DNG6MFyAxthO2IREIOAKZriLMHAgAAbgx59s0hcWsAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbklEQVR42mOgO9icLfl/dhj7f7I0r8iV/v//s+7/nZNl/k81ZvhPss3/f9SBNa+zAWom0Waw5hvr1P7vjyLdZpizgZpJt5kizTA/U+bsdTbkaD7IQHZoD5DNG6MFyAxthO2IREIOAKZriLMHAgAAbgx59s0hcWsAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.obtain_blaze_rod.title",
@@ -147,7 +136,7 @@
     "frame": "challenge",
     "iconId": "minecraft:netherite_chestplate",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAB2anZdVl1NSU1HPj83NTc1LS0kHyAnHB0XERElrX5TAAAAAXRSTlMAQObYZgAAAGhJREFUeNpjwATs5eUMDOXlBQzsJuEMDKXOQIareQNHcQiQEeZc0W6SCmQoBokXqgoBGdNCFIVcMycwMHA6GSmrAGkGzlBFoVAwwyU01AXMAKkBM9KcVNJADIaZqWEzwbZxzpw5AclyALL0GIDADuxaAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAB2anZdVl1NSU1HPj83NTc1LS0kHyAnHB0XERElrX5TAAAAAXRSTlMAQObYZgAAAGhJREFUeNpjwATs5eUMDOXlBQzsJuEMDKXOQIareQNHcQiQEeZc0W6SCmQoBokXqgoBGdNCFIVcMycwMHA6GSmrAGkGzlBFoVAwwyU01AXMAKkBM9KcVNJADIaZqWEzwbZxzpw5AclyALL0GIDADuxaAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.nether.netherite_armor.title",
@@ -180,7 +169,7 @@
     "frame": "challenge",
     "iconId": "minecraft:netherite_boots",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcklEQVR42mMYZsBQQ+O/irzCf1zyIDmQGgZ8CsqyysCG4JITFxTEb0BsWCxOA3w9fYkzwN3OHqIQIQ4SI2AAwha4QjRxWhmAqQiPFxByeDWb6uqiGwASwzQEzQZkzSgKoHxkNRgGwDThDSSIPAIPk/wDAP5Kfi2DXilPAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcklEQVR42mMYZsBQQ+O/irzCf1zyIDmQGgZ8CsqyysCG4JITFxTEb0BsWCxOA3w9fYkzwN3OHqIQIQ4SI2AAwha4QjRxWhmAqQiPFxByeDWb6uqiGwASwzQEzQZkzSgKoHxkNRgGwDThDSSIPAIPk/wDAP5Kfi2DXilPAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.nether.explore_nether.title",
@@ -202,7 +191,7 @@
     "frame": "task",
     "iconId": "minecraft:nether_star",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9/6ja4uLg4nfL1ta5ycnS0gCIpKRkkJBVa2uOynhjAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwA4aoDRHJZTRrj4BwmgVhTA6SkQqQSyOUhcR10qQCkXBZMHwCSARV9NwsL6ZJaKVENVTxaHap7tDGZyVDFAwAdliAFlNENjnSBVaAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAAD9/6ja4uLg4nfL1ta5ycnS0gCIpKRkkJBVa2uOynhjAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwA4aoDRHJZTRrj4BwmgVhTA6SkQqQSyOUhcR10qQCkXBZMHwCSARV9NwsL6ZJaKVENVTxaHap7tDGZyVDFAwAdliAFlNENjnSBVaAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.nether.summon_wither.title",
@@ -213,7 +202,7 @@
     "frame": "task",
     "iconId": "minecraft:potion",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbElEQVQ4y2NgGNTgSq7nfxBe6a76n3TNT7//P7N+KRxvPv+GNENAGkA2g/B0czHSDYAZAqJj+w/9JysMKDIAFAbIfJIMgWlG9zdRhuDSTLQhFBuAS2P32gvEBSguBUQbgE0RSZqRDUHHNMlwADOSe7Rn5KNOAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbElEQVQ4y2NgGNTgSq7nfxBe6a76n3TNT7//P7N+KRxvPv+GNENAGkA2g/B0czHSDYAZAqJj+w/9JysMKDIAFAbIfJIMgWlG9zdRhuDSTLQhFBuAS2P32gvEBSguBUQbgE0RSZqRDUHHNMlwADOSe7Rn5KNOAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.nether.brew_potion.title",
@@ -224,8 +213,8 @@
     "frame": "task",
     "iconId": "minecraft:beacon",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACAUlEQVR4nO2VsUoDQRCG733SC3kE38EXiCCKXaxCGkWCkniFBAu58gqxECGIaCGcYFqt7GxVxAdwZTY7ezO7s5tsYrRx4efumnzf7Ex2s+x/LbCUUqoxOle4fh3ccLJ0EQXgh9twliWiEAwAA1t9HHtxhRYWUU7FANl8ebbPk8839sS4MskiivbYqRgAd+pL58l5QkISU1tTVZUav354YLd6KvCulI0kYCWEYRUFKhNJRBJI3QH43X6/ryMKZHlPxxMR2pAyAwy81ZokJpBJIkJLgv8CI83AO9s1PCpQHNcx37HWSPHAboICBYGXBf+OiZj3KLjT5t9RgbLwExERe4xQN1GB3LSAgJsXZzpMgsyICEb4bneSJIGSg1s3V1wCRYxEsGoDXznY90WiLShrAYAf3lc68O61gwrQyjttDV7Lcx1PYtoQNk3FAD41gXdpF5gAqR7AG/mRDrxb+KxD2CQCl9Xkie2gu8Am3sChYgB3B4P5BbKysC1AAbYLEQGsHgRsC2j/px5EJZ8DhKMAlbAtcLYfJWz/kwQKLoFDyFogCZDJxyH04CGB4ei6vgcEidBf0WsB/f+H4JIASsREpJNRFJAOHgNe3+vpZLE1pCL0XkgRoOf/rOCgiHMpeQeRdOOZzAWeuTXSSZiy1QuLuHfBssAxERT4FXAmiPwJ+CfXN4A9YHLqOQz6AAAAAElFTkSuQmCC",
+      "type": "blob"
     },
     "title": "advancements.nether.create_beacon.title",
     "description": "advancements.nether.create_beacon.description"
@@ -235,7 +224,7 @@
     "frame": "challenge",
     "iconId": "minecraft:milk_bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////d8/XY2NiszNWoqKiYmJiWlpZ4eHhycnI1NTUfW6naAAAAAXRSTlMAQObYZgAAAFZJREFUeNptz9sKwDAIA9B5rc3/f/DAGhijefNgBJ970PmMVZmZJJSriKh64YDLxMEDririwIAFOnsRzCxi7Q/IgRiIP+yGU2GnoefpWKwBChconfvjL/d2A7IAtkSVAAAAAElFTkSuQmCC",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////d8/XY2NiszNWoqKiYmJiWlpZ4eHhycnI1NTUfW6naAAAAAXRSTlMAQObYZgAAAFZJREFUeNptz9sKwDAIA9B5rc3/f/DAGhijefNgBJ970PmMVZmZJJSriKh64YDLxMEDririwIAFOnsRzCxi7Q/IgRiIP+yGU2GnoefpWKwBChconfvjL/d2A7IAtkSVAAAAAElFTkSuQmCC",
       "type": "blob"
     },
     "title": "advancements.nether.all_potions.title",
@@ -246,8 +235,8 @@
     "frame": "goal",
     "iconId": "minecraft:beacon",
     "icon": {
-      "src": null,
-      "type": "url"
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAPoAAAD6AG1e1JrAAACAUlEQVR4nO2VsUoDQRCG733SC3kE38EXiCCKXaxCGkWCkniFBAu58gqxECGIaCGcYFqt7GxVxAdwZTY7ezO7s5tsYrRx4efumnzf7Ex2s+x/LbCUUqoxOle4fh3ccLJ0EQXgh9twliWiEAwAA1t9HHtxhRYWUU7FANl8ebbPk8839sS4MskiivbYqRgAd+pL58l5QkISU1tTVZUav354YLd6KvCulI0kYCWEYRUFKhNJRBJI3QH43X6/ryMKZHlPxxMR2pAyAwy81ZokJpBJIkJLgv8CI83AO9s1PCpQHNcx37HWSPHAboICBYGXBf+OiZj3KLjT5t9RgbLwExERe4xQN1GB3LSAgJsXZzpMgsyICEb4bneSJIGSg1s3V1wCRYxEsGoDXznY90WiLShrAYAf3lc68O61gwrQyjttDV7Lcx1PYtoQNk3FAD41gXdpF5gAqR7AG/mRDrxb+KxD2CQCl9Xkie2gu8Am3sChYgB3B4P5BbKysC1AAbYLEQGsHgRsC2j/px5EJZ8DhKMAlbAtcLYfJWz/kwQKLoFDyFogCZDJxyH04CGB4ei6vgcEidBf0WsB/f+H4JIASsREpJNRFJAOHgNe3+vpZLE1pCL0XkgRoOf/rOCgiHMpeQeRdOOZzAWeuTXSSZiy1QuLuHfBssAxERT4FXAmiPwJ+CfXN4A9YHLqOQz6AAAAAElFTkSuQmCC",
+      "type": "blob"
     },
     "title": "advancements.nether.create_full_beacon.title",
     "description": "advancements.nether.create_full_beacon.description"
@@ -257,7 +246,7 @@
     "frame": "challenge",
     "iconId": "minecraft:bucket",
     "icon": {
-      "src": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABdSURBVHjabc/BCcBACETRNGUn3u3hF2MNlmQ3CUxWsoSdmw8d8DrHlG0kM6uGDCICSOyFcPcACJsC9wiYGusyhRzo7qpkg1tALag/MJAC3Qg0r5uuFHwyCyPK+fEHwvlD+oD5xgIAAAAASUVORK5CYII=",
+      "src": "data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABdSURBVHjabc/BCcBACETRNGUn3u3hF2MNlmQ3CUxWsoSdmw8d8DrHlG0kM6uGDCICSOyFcPcACJsC9wiYGusyhRzo7qpkg1tALag/MJAC3Qg0r5uuFHwyCyPK+fEHwvlD+oD5xgIAAAAASUVORK5CYII=",
       "type": "blob"
     },
     "title": "advancements.nether.all_effects.title",
