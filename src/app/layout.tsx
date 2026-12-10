@@ -36,7 +36,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           />
           <link rel="manifest" href="/site.webmanifest" />
         </head>
-        <body className={`${font.className}`}>
+        <body className={`${font.className} min-h-dvh flex flex-col`}>
           <Image
             src={light_mode}
             className="light-bg"
@@ -62,9 +62,11 @@ export default function RootLayout({ children }: RootLayoutProps) {
             }}
           />
 
-          <Suspense>
-            <LayoutWrapper>{children}</LayoutWrapper>
-          </Suspense>
+          <div className="flex-1 flex flex-col">
+            <Suspense>
+              <LayoutWrapper>{children}</LayoutWrapper>
+            </Suspense>
+          </div>
           <Suspense>
             <Footer />
           </Suspense>

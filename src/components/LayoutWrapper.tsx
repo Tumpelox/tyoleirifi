@@ -30,7 +30,7 @@ const LayoutWrapper = ({ children }: LayoutWrapperProps) => {
           />
         </Link>
 
-        <div className="w-full h-fit min-h-[calc(100dvh-10rem)] z-10 flex flex-col lg:flex-row lg:justify-center gap-8">
+        <div className="w-full h-fit z-10 flex flex-col lg:flex-row lg:justify-center gap-8">
           <Sidebar />
           <main className="@container w-full h-fit min-h-60 py-8 px-8 flex flex-col gap-5 relative rounded-sm bg-white/80 dark:bg-[#0e0e0ed6] backdrop-blur-sm dark:backdrop-grayscale-0 overflow-hidden text-tumma dark:text-[#db9c5a] max-w-7xl">
             {children}
