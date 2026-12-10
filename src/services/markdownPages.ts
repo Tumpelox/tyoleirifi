@@ -1,5 +1,10 @@
 import { readdir, readFile } from "fs/promises";
 import { join } from "path";
+import {
+  collectPageImageMetadata,
+  type PageImageMeta,
+  resolvePageImageSrc,
+} from "./pageImages";
 
 const PAGES_DIR = join(process.cwd(), "src", "content", "pages");
 
@@ -9,9 +14,12 @@ export interface MarkdownPage {
   navTitle?: string;
   metaTitle: string;
   description?: string;
+  image?: string;
+  imageAlt?: string;
   buttonUrl?: string;
   buttonLabel?: string;
   content: string;
+  imageMeta: Record<string, PageImageMeta>;
 }
 
 interface FrontmatterData {
@@ -19,6 +27,8 @@ interface FrontmatterData {
   navTitle?: string;
   metaTitle?: string;
   description?: string;
+  image?: string;
+  imageAlt?: string;
   buttonUrl?: string;
   buttonLabel?: string;
 }
@@ -87,6 +97,8 @@ function parseFrontmatter(raw: string): {
       key === "navTitle" ||
       key === "metaTitle" ||
       key === "description" ||
+      key === "image" ||
+      key === "imageAlt" ||
       key === "buttonUrl" ||
       key === "buttonLabel"
     ) {
@@ -142,6 +154,14 @@ export async function getMarkdownPage(
   const title =
     data.title ?? extractFirstHeading(content) ?? formatSlugAsTitle(normalizedSlug);
   const metaTitle = data.metaTitle ?? `${title} - Työleiri.fi`;
+  const resolvedImage = data.image
+    ? resolvePageImageSrc(normalizedSlug, data.image)
+    : undefined;
+  const imageMeta = await collectPageImageMetadata(
+    normalizedSlug,
+    content,
+    resolvedImage,
+  );
 
   return {
     slug: normalizedSlug,
@@ -149,9 +169,12 @@ export async function getMarkdownPage(
     navTitle: data.navTitle,
     metaTitle,
     description: data.description,
+    image: resolvedImage,
+    imageAlt: data.imageAlt,
     buttonUrl: data.buttonUrl,
     buttonLabel: data.buttonLabel,
     content,
+    imageMeta,
   };
 }
 

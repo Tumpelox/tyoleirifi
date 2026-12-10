@@ -2,9 +2,9 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import Markdown from "react-markdown";
 import defaultMetadata from "@/app/metadata";
 import Loading from "@/components/Loading";
+import MarkdownContent from "@/components/MarkdownMedia/MarkdownContent";
 import {
   getMarkdownPage,
   getMarkdownPageSlugs,
@@ -29,13 +29,15 @@ export async function generateMetadata({
     return null;
   }
 
+  const pageTitle = page.metaTitle || page.title;
+
   return {
-    title: page.metaTitle,
+    title: pageTitle,
     description: page.description,
     openGraph: {
-      ...defaultMetadata.openGraph,
-      title: page.metaTitle,
+      title: pageTitle,
       description: page.description ?? defaultMetadata.openGraph?.description,
+      type: "article",
     },
   };
 }
@@ -59,9 +61,13 @@ const MarkdownPageContent = async ({ params }: { params: Params }) => {
           {page.buttonLabel ?? "Lataa tiedosto"}
         </Link>
       )}
-      <div className="prose dark:text-secondary dark:prose-headings:text-secondary dark:prose-strong:text-secondary dark:prose-a:text-secondary">
-        <Markdown>{page.content}</Markdown>
-      </div>
+      <MarkdownContent
+        slug={page.slug}
+        content={page.content}
+        imageMeta={page.imageMeta}
+        heroImage={page.image}
+        heroAlt={page.imageAlt ?? page.title}
+      />
     </>
   );
 };
