@@ -68,3 +68,47 @@ body {
     display: block;
   }
 }
+
+@keyframes cloud-float {
+  0%,
+  100% {
+    transform: translate3d(-50%, -50%, 0) rotate(-0.8deg);
+  }
+  33% {
+    transform: translate3d(calc(-50% + 2px), calc(-50% - 7px), 0) rotate(0.9deg);
+  }
+  66% {
+    transform: translate3d(calc(-50% - 2px), calc(-50% - 4px), 0) rotate(-0.4deg);
+  }
+}
+
+.animate-cloud-float {
+  animation: cloud-float 5.2s ease-in-out infinite;
+  backface-visibility: hidden;
+}
+
+@keyframes sticky-logo-shrink {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.32));
+  }
+  to {
+    transform: translate3d(0, -4px, 0) scale(0.64);
+    filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .logo-scroll-shrink {
+    animation: sticky-logo-shrink linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 65dvh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cloud-float,
+  .logo-scroll-shrink {
+    animation: none;
+  }
+}
