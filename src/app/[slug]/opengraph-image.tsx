@@ -1,6 +1,7 @@
 import { readFile } from "fs/promises";
 import { join } from "path";
 import sharp from "sharp";
+import TextToSVG from "text-to-svg";
 import {
   getMarkdownPage,
   getMarkdownPageSlugs,
@@ -15,18 +16,14 @@ export const size = {
 
 export const contentType = "image/webp";
 
-function escapeXml(text: string): string {
-  return text
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
-}
+// Ladataan staattinen Roboto Slab Bold -fontti muistiin.
+// join(process.cwd(), ...) varmistaa, että Vercel sisällyttää tiedoston serverless-pakettiin.
+const fontPath = join(process.cwd(), "src", "fonts", "RobotoSlab-Bold.ttf");
+const textToSVG = TextToSVG.loadSync(fontPath);
 
 function wrapTitle(
   title: string,
-  maxCharsPerLine = 24,
+  maxCharsPerLine = 22,
   maxLines = 3,
 ): string[] {
   const words = title.trim().split(/\s+/);
@@ -65,17 +62,24 @@ function createTitleCardSvg(title: string): Buffer {
 
   const fontSize = isSingleLine
     ? title.length > 18
-      ? 68
-      : 82
+      ? 64
+      : 78
     : lines.length === 2
-      ? 60
-      : 50;
+      ? 58
+      : 48;
 
-  const lineHeight = Math.round(fontSize * 1.25);
-  const longestLineChars = Math.max(...lines.map((l) => l.length));
+  const lineHeight = Math.round(fontSize * 1.28);
 
-  const estimatedTextWidth = Math.round(longestLineChars * fontSize * 0.56);
-  const cardWidth = Math.min(1060, Math.max(520, estimatedTextWidth + 120));
+  // Lasketaan todellinen tekstin leveys Roboto Slabin metriikoilla
+  const lineWidths = lines.map(
+    (line) => textToSVG.getMetrics(line, { fontSize }).width,
+  );
+  const maxTextWidth = Math.max(...lineWidths, 0);
+
+  const cardWidth = Math.min(
+    1080,
+    Math.max(520, Math.round(maxTextWidth + 120)),
+  );
   const cardHeight = lines.length * lineHeight + 90;
 
   const cardX = Math.round((size.width - cardWidth) / 2);
@@ -86,10 +90,15 @@ function createTitleCardSvg(title: string): Buffer {
     (size.height - totalTextHeight) / 2 + fontSize * 0.82 + totalTextHeight / 5,
   );
 
-  const tspans = lines
-    .map(
-      (line, i) =>
-        `<tspan x="${size.width / 2}" y="${firstLineY + i * lineHeight}">${escapeXml(line)}</tspan>`,
+  const textPaths = lines
+    .map((line, i) =>
+      textToSVG.getPath(line, {
+        x: size.width / 2,
+        y: firstLineY + i * lineHeight,
+        fontSize,
+        anchor: "center baseline",
+        attributes: { fill: "#2b1e16" },
+      }),
     )
     .join("");
 
@@ -104,26 +113,18 @@ function createTitleCardSvg(title: string): Buffer {
         ry="14"
         fill="rgba(255, 255, 255, 0.92)"
       />
-      <text
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="${fontSize}"
-        font-weight="700"
-        fill="#2b1e16"
-        text-anchor="middle"
-      >
-        ${tspans}
-      </text>
+      ${textPaths}
     </svg>
   `;
 
   return Buffer.from(svg);
 }
 
-// Generoi OG-kuvat valmiiksi jo build-vaiheessa
 export async function generateStaticParams() {
   const slugs = await getMarkdownPageSlugs();
   return slugs.map((slug) => ({ slug }));
 }
+
 let cachedAssetsPromise: Promise<{
   backgroundBuffer: Buffer;
   logoOverlay: { input: Buffer; left: number; top: number };
@@ -139,7 +140,6 @@ function getCachedAssets() {
         readFile(join(staticDir, "tyoleirifi.png")),
       ]);
 
-      // --- TÄHÄN KOHTAAN MUUTOS (korvaa aiemmat logo.width / logo.height -rivit) ---
       const logoImage = sharp(rawLogoData);
       const logoMeta = await logoImage.metadata();
 
@@ -160,7 +160,6 @@ function getCachedAssets() {
           .png()
           .toBuffer(),
       ]);
-      // --- MUUTOS PÄÄTTYY ---
 
       return {
         backgroundBuffer,
@@ -174,7 +173,6 @@ function getCachedAssets() {
   }
   return cachedAssetsPromise;
 }
-// ... escapeXml, wrapTitle ja createTitleCardSvg pysyvät ennallaan ...
 
 export default async function Image({
   params,
