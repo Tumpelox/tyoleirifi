@@ -8,12 +8,15 @@ import {
   useState,
   type ComponentPropsWithoutRef,
 } from "react";
+import Link from "next/link";
 import Markdown, { type Components } from "react-markdown";
+import type { MarkdownPage } from "@/services/markdownPages"; // Tarkista polku tiedostosi sijainnin mukaan
 import {
   type MarkdownImageItem,
   type PageImageMeta,
   resolvePageImageSrc,
 } from "@/utils/pageImagePath";
+import { parseMarkdownImage } from "@/utils/parseMarkdownImage";
 import Lightbox from "./Lightbox";
 import MarkdownImageCard, {
   type ImageDisplayVariant,
@@ -21,11 +24,7 @@ import MarkdownImageCard, {
 import remarkImageGallery from "./remarkImageGallery";
 
 interface MarkdownContentProps {
-  slug: string;
-  content: string;
-  imageMeta: Record<string, PageImageMeta>;
-  heroImage?: string;
-  heroAlt?: string;
+  page: MarkdownPage;
 }
 
 const MediaVariantContext = createContext<ImageDisplayVariant>("inline");
@@ -40,12 +39,13 @@ function extractOrderedImages(
   const items: MarkdownImageItem[] = [];
 
   if (heroImage) {
-    const resolvedHero = resolvePageImageSrc(slug, heroImage);
+    const parsedHero = parseMarkdownImage(heroImage, heroAlt ?? "");
+    const resolvedHero = resolvePageImageSrc(slug, parsedHero.src);
     const meta = imageMeta[resolvedHero];
     if (!meta || meta.exists) {
       items.push({
         src: resolvedHero,
-        alt: heroAlt ?? "",
+        alt: parsedHero.alt,
         meta,
       });
     }
@@ -55,16 +55,17 @@ function extractOrderedImages(
     /!\[([^\]]*)\]\(\s*<?([^)\s>]+)>?(?:\s+(?:"([^"]*)"|'([^']*)'))?\s*\)/g;
 
   for (const match of content.matchAll(imageRegex)) {
-    const alt = match[1] ?? "";
+    const rawAlt = match[1] ?? "";
     const rawUrl = match[2]?.trim();
     const title = match[3] ?? match[4];
     if (!rawUrl) continue;
 
-    const src = resolvePageImageSrc(slug, rawUrl);
+    const parsed = parseMarkdownImage(rawUrl, rawAlt);
+    const src = resolvePageImageSrc(slug, parsed.src);
     const meta = imageMeta[src];
     if (meta && !meta.exists) continue;
 
-    items.push({ src, alt, title, meta });
+    items.push({ src, alt: parsed.alt, title, meta });
   }
 
   return items;
@@ -95,12 +96,16 @@ function MarkdownImageSlot({
   const variant = useContext(MediaVariantContext);
   if (typeof src !== "string" || !src) return null;
 
-  const resolvedSrc = resolvePageImageSrc(slug, src);
+  const parsed = parseMarkdownImage(src, alt ?? "");
+  const resolvedSrc = resolvePageImageSrc(slug, parsed.src);
+
   return (
     <MarkdownImageCard
       src={resolvedSrc}
-      alt={alt ?? ""}
+      alt={parsed.alt}
       title={title}
+      width={parsed.width}
+      height={parsed.height}
       meta={imageMeta[resolvedSrc]}
       variant={variant}
       onOpen={onOpen}
@@ -108,13 +113,18 @@ function MarkdownImageSlot({
   );
 }
 
-export default function MarkdownContent({
-  slug,
-  content,
-  imageMeta,
-  heroImage,
-  heroAlt,
-}: MarkdownContentProps) {
+export default function MarkdownContent({ page }: MarkdownContentProps) {
+  const {
+    slug,
+    title,
+    buttonUrl,
+    buttonLabel,
+    content,
+    imageMeta,
+    image: heroImage,
+    imageAlt: heroAlt,
+  } = page;
+
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
   const lightboxImages = useMemo(
@@ -181,20 +191,36 @@ export default function MarkdownContent({
     };
   }, [slug, imageMeta, openLightboxBySrc]);
 
-  const resolvedHero = heroImage ? resolvePageImageSrc(slug, heroImage) : undefined;
+  const parsedHero = heroImage
+    ? parseMarkdownImage(heroImage, heroAlt ?? "")
+    : undefined;
+  const resolvedHero = parsedHero
+    ? resolvePageImageSrc(slug, parsedHero.src)
+    : undefined;
 
   return (
     <>
-      {resolvedHero && (
+      {resolvedHero && parsedHero && (
         <MarkdownImageCard
           src={resolvedHero}
-          alt={heroAlt ?? ""}
+          alt={parsedHero.alt}
+          width={parsedHero.width}
+          height={parsedHero.height}
           meta={imageMeta[resolvedHero]}
           variant="hero"
           onOpen={openLightboxBySrc}
         />
       )}
 
+      <h1 className="mb-4 text-2xl font-bold">{title}</h1>
+      {buttonUrl && (
+        <Link
+          href={buttonUrl}
+          className="bg-tumma mb-4 inline-block w-fit rounded-sm px-4 py-2 text-white"
+        >
+          {buttonLabel ?? "Lataa tiedosto"}
+        </Link>
+      )}
       <div className="prose max-w-none dark:text-secondary dark:prose-headings:text-secondary dark:prose-strong:text-secondary dark:prose-a:text-secondary">
         <Markdown remarkPlugins={[remarkImageGallery]} components={components}>
           {content}

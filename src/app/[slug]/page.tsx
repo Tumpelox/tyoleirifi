@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import defaultMetadata from "@/app/metadata";
@@ -50,26 +49,7 @@ const MarkdownPageContent = async ({ params }: { params: Params }) => {
     notFound();
   }
 
-  return (
-    <>
-      <h1 className="text-2xl font-bold mb-4">{page.title}</h1>
-      {page.buttonUrl && (
-        <Link
-          href={page.buttonUrl}
-          className="bg-tumma text-white rounded-sm w-fit px-4 py-2"
-        >
-          {page.buttonLabel ?? "Lataa tiedosto"}
-        </Link>
-      )}
-      <MarkdownContent
-        slug={page.slug}
-        content={page.content}
-        imageMeta={page.imageMeta}
-        heroImage={page.image}
-        heroAlt={page.imageAlt ?? page.title}
-      />
-    </>
-  );
+  return <MarkdownContent page={page} />;
 };
 
 export default async function Page({ params }: { params: Params }) {
