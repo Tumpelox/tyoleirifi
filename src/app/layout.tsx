@@ -62,7 +62,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
             }}
           />
 
-          <LayoutWrapper>{children}</LayoutWrapper>
+          <Suspense>
+            <LayoutWrapper>{children}</LayoutWrapper>
+          </Suspense>
           <Suspense>
             <Footer />
           </Suspense>
