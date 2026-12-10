@@ -18,7 +18,7 @@ Rakennelmien arkuista löytyy uusia lumouksia, joita ei saa suoraan Enchanting T
 - **Illager's Bane (Max V)**: Vahingoittaa enemmän Illagereita, Ravagereita, Vexejä ja noitia (Witches).  
   Esineet: Lähitaisteluaseet (Swords, Axes, Tridents, Maces)  
   Ei voi yhdistää: Vahinkoa lisäävät lumoukset (esim. Sharpness)  
-  Löytöpaikat: Illager Hideout
+  Löytöpaikat: Illager Hideout ja Illager Manor
 
 - **Spiteful (Max III)**: Lisää hyökkäysvoimaa tason mukaan, kun pelaajalla on enintään 2,5 sydäntä. Lisäksi mobin iskusta voi pienellä todennäköisyydellä saada Strengthin millä tahansa elämäpistemäärällä.  
   Esineet: Lähitaisteluaseet (Swords, Axes, Tridents, Maces)  
