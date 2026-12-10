@@ -6,6 +6,7 @@ const PAGES_DIR = join(process.cwd(), "src", "content", "pages");
 export interface MarkdownPage {
   slug: string;
   title: string;
+  navTitle?: string;
   metaTitle: string;
   description?: string;
   buttonUrl?: string;
@@ -15,6 +16,7 @@ export interface MarkdownPage {
 
 interface FrontmatterData {
   title?: string;
+  navTitle?: string;
   metaTitle?: string;
   description?: string;
   buttonUrl?: string;
@@ -82,6 +84,7 @@ function parseFrontmatter(raw: string): {
 
     if (
       key === "title" ||
+      key === "navTitle" ||
       key === "metaTitle" ||
       key === "description" ||
       key === "buttonUrl" ||
@@ -143,10 +146,21 @@ export async function getMarkdownPage(
   return {
     slug: normalizedSlug,
     title,
+    navTitle: data.navTitle,
     metaTitle,
     description: data.description,
     buttonUrl: data.buttonUrl,
     buttonLabel: data.buttonLabel,
     content,
   };
+}
+
+export async function getMarkdownPages(): Promise<MarkdownPage[]> {
+  const slugs = await getMarkdownPageSlugs();
+  const pages = await Promise.all(slugs.map((slug) => getMarkdownPage(slug)));
+  return pages
+    .filter((page): page is MarkdownPage => page !== null)
+    .sort((a, b) =>
+      (a.navTitle ?? a.title).localeCompare(b.navTitle ?? b.title, "fi"),
+    );
 }

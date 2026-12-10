@@ -1,5 +1,6 @@
 ---
 title: Työleiri 2026 - Simple voice chat asennus
+navTitle: Asennus
 metaTitle: Simple voice chat asennus - Työleiri.fi
 description: Ohjeet Simple voice chat -modin asentamiseen servulla pelaamiseen
 buttonUrl: https://storage.googleapis.com/nettisivusifi_testi/tyoleiri_2026.mrpack

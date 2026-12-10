@@ -5,6 +5,8 @@ import light_mode from "@/images/light_mode.png";
 import dark_mode from "@/images/dark_mode.png";
 import { Viewport } from "next";
 import PlausibleProvider from "next-plausible";
+import { Suspense } from "react";
+import Footer from "@/components/Footer";
 import LayoutWrapper from "@/components/LayoutWrapper";
 
 const font = Roboto_Slab({ subsets: ["latin"] });
@@ -61,6 +63,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
           />
 
           <LayoutWrapper>{children}</LayoutWrapper>
+          <Suspense>
+            <Footer />
+          </Suspense>
         </body>
       </html>
     </PlausibleProvider>
