@@ -1,101 +1,164 @@
 ---
 title: Rakennelmat
-image: https://storage.googleapis.com/nettisivusifi_testi/light_mode.10b72949.png
+image: https://storage.googleapis.com/nettisivusifi_testi/light_mode.10b72949.png?w=2560&h=1440
 imageAlt: Vuoden 2026 servun rakennelmia
 ---
 
-Iso osa Minecraftin tavallisista rakennelmista on saanut uuden ilmeen, jonka lisäksi:
+Iso osa Minecraftin tavallisista rakennelmista on saanut uuden ilmeen, jonka lisäksi maailmasta löytyy runsaasti uusia kohteita, karttoja ja lumouskirjoja:
 
-## Overworld (Tavallinen maailma)
+## Ylämaailma
 
-* **Taverns (taverna):** Ympäristöön teemaan sulautuvia majataloja. Sisältävät sänkyjä ja Cartographer-kyläläisen, jonka avulla voi avata karttoja muihin rakennelmiin.
+### Majatalot
 
-![Taverna](https://cdn.modrinth.com/data/tpehi7ww/images/93dc2790ee15a172f5e7a9100790dedde9ea6b35_350.webp "Taverna tarjoaa sänkyjä ja Cartographer-kyläläisen.")
+Majataloista löytyy sänkyjä sekä kauppias, jonka voi kehittää majatalon sisällä *Apprentice*-tasolle majatalon kartografiksi (*Tavern Cartographer*) ostamaan karttoja luolastoihin ja raunioihin.
 
-* **Villages (kylä):** Täydentää vanilla-kylävalikoimaa muun muassa Birch-, Jungle- ja Swamp-kylillä.
+![Taiga majatalo | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.23.14.png)
+![Jungle majatalo | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.25.36.png)
 
-![Swamp Village](https://cdn.modrinth.com/data/tpehi7ww/images/1ea33d4b7466cfd9f0636087384758fd2b25c7c7_350.webp)
-![Jungle Village](https://cdn.modrinth.com/data/tpehi7ww/images/4425a4ee3314d84b0bbe764d87f105a10fa132dc_350.webp)
+### Kylät
 
-* **Fire Watch Towers:** Ympäristöä elävöittäviä tähystystorneja.
+Täydentää pelin perinteistä kylävalikoimaa muun muassa koivu-, viidakko- ja suokylillä.
 
-![Fire Watch Tower](https://cdn.modrinth.com/data/tpehi7ww/images/c55944ee3b90dafe32c7a2e09617620bc844e8e8_350.webp "Tunnelmallinen tähystystorni, joka toimii myös kätevänä tukikohtana tai yösijana.")
+![Koivukylä | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.26.43.png)
+![Suokylä | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.28.09.png)
 
-* **Wells (kaivoja):** Esimerkiksi Jungle-, Birch-, Forest-, Plains-, Taiga- ja Savanna-kaivoja Desert Wellin rinnalle.
+### Palovartiotornit
 
-![Kaivo](https://cdn.modrinth.com/data/tpehi7ww/images/0f032349878692e3c5218dfab21180e0da499b76_350.webp "Uusia kaivoversioita eri biomeihin perinteisen aavikkokaivon rinnalle.")
+Ympäristöä elävöittäviä tähystystorneja, jotka toimivat myös kätevinä tukikohtina tai yösijoina.
 
-* **Ruined Towns ja Wild Ruins:** Raunioituneita asutuksia, yksittäisiä rakennelmia sekä Suspicious Gravel -kätköjä.
+![Tammitorni | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.30.17.png)
+![Poppelitorni | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.29.08.png)
 
-![Ruined Towns](https://cdn.modrinth.com/data/tpehi7ww/images/947381c26c275d20f5d454232a6631d7b860077b_350.webp)
-![Wild Ruins](https://cdn.modrinth.com/data/tpehi7ww/images/f5a7844f166925a55ad285c3d2a1c3963f2c01ac_350.webp)
+### Kaivot
 
-* **Desert Ruins ja Jungle Ruins:** Rauniorakennelmia, joista löytyy muun muassa uusia enchantment-lumouksia (Jungle Ruinsissa esiintyy myös Bogged-luurankoja).
+Esimerkiksi kirsikkapuu-, viidakko-, koivu-, metsä-, tasanko-, taiga- ja lumikaivoja perinteisen aavikkokaivon rinnalle.
 
-![Jungle Ruins](https://cdn.modrinth.com/data/tpehi7ww/images/1d3502e3f6267f51f31f3052d1d777dc545404e2_350.webp "Jungle Ruins tarjoaa laajemman vaihtoehdon perinteiselle viidakkotemppelille.")
+![Kirsikkapuukaivo | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.30.54.png)
+![Luminen kaivo | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.31.28.png)
 
-* **Bunkers:** Harvinaisempia, maanpinnalla näkyviä Stronghold-tyylisiä rakennelmia, joissa on vaihtelevia huoneita mutta ei End Portal-huonetta.
+### Rauniokaupungit, erämaarauniot ja jäänteet
 
-![Bunker](https://cdn.modrinth.com/data/tpehi7ww/images/9b5e943cf03211d00ce7e5cfb4e073697c29e335_350.webp "Maanpinnalle ulottuva Stronghold-tyylinen bunkkeri.")
+Raunioituneita asutuksia, leirejä, sammaloituneita redstone-golemeja sekä epäilyttävän soran kätköjä. Lisäksi maailmassa esiintyy harvinaisia jäänteitä (*Remnants*), kuten hylättyjä perinteisiä kyliä.
 
-* **Pale Residence:** Pale Garden -biomiin sijoittuva kartanon tyylinen rakennelma.
-* **Illager-rakennelmat:** Pieniä leirejä (Illager Camp), kasarmeja (Illager Barracks) sekä harvinaisia maanalaisia piilopaikkoja (Illager Hideout).
+![Rauniokaupunki | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.32.12.png)
+![Erämaaraunio | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.33.11.png)
 
-![Illager Camp](https://cdn.modrinth.com/data/tpehi7ww/images/3937be1a8289a32bbd780e87519a318d65d1e8f5_350.webp)
-![Illager Hideout](https://cdn.modrinth.com/data/tpehi7ww/images/7d92bafda8ae0586a777a3fc4acc12e16c67f1ef_350.webp)
-![Illager Manor](https://cdn.modrinth.com/data/tpehi7ww/images/88b960cf4fc20d3789536b4d2760c551468b82ef_350.webp)
+### Aavikon rauniot ja viidakon rauniot
 
-* **Badland Miner Outpost:** Badlands-biomissa sijaitseva kaivostoimintaan keskittyvä etuvartio (mm. kultaa ja TNT:tä).
+Laajoja rauniokokonaisuuksia, joista löytyy arvokkaita lumouskirjoja. Viidakon raunioissa esiintyy myös rämeisiä (*Bogged*), ja sieltä voi löytää *Photosynthesis*-lumouskirjan.
 
-![Badlands Miner Outpost](https://cdn.modrinth.com/data/tpehi7ww/images/fa8e297e7b0250921b5c81fb344b30c69342d924_350.webp "Badlandsin kaivosetuvartiosta löytyy muun muassa kultaa ja TNT:tä.")
+![Aavikon rauniot | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.33.35.png)
+![Viidakon rauniot 1 | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.34.28.png)
 
-* **Kryptat ja katakombit:** Maanalaisia luolastoja, kuten Undead Crypt, Creeping Crypt ja Catacomb.
+### Kalvas residenssi
 
-![Undead Crypt](https://cdn.modrinth.com/data/tpehi7ww/images/a84b93256dddb096694ccfd34738936ae74d2ca1_350.webp)
-![Creeping Crypt](https://cdn.modrinth.com/data/tpehi7ww/images/ad9884f56eb019873c793c52e9c114601244a83f_350.webp)
-![Catacombs](https://cdn.modrinth.com/data/tpehi7ww/images/2631fec62920fc343d12792ffa4e6c706e40b5f7_350.webp)
+Kalvaaseen puutarhaan kätkeytyvä kartanon tyylinen rakennelma.
 
-* **Shrines & Shrine Tower:** Taisteluareenoita (mm. tasoihin ja Copper Bulb -lamppuihin liittyviä huonekokonaisuuksia), joista voi saada avaimia ja Ominous Vault -saalista.
+![Kalvas residenssi | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.35.56.png)
 
-![Shrines](https://cdn.modrinth.com/data/tpehi7ww/images/64c4350272cc09de1a25bba15761d9aa4a9268ff_350.webp "Copper Bulb -lamppujen määrä paljastaa, montako taisteluareenaa pyhäkön syvyyksistä löytyy.")
+### Illagerien rakennelmat
 
-* **Toxic Lair:** Suolla sijaitseva kohde, jossa on maanpäällisiä raunioita ja maanalainen Trial Chamber / Vault -kokonaisuus minibossilla.
+Pieniä illager-leirejä (joista löytyy kartta *Pillager Outpostille*), kasarmeja sekä harvinaisia maanalaisia illagerien piilopaikkoja loppupelin haasteeksi. Vanhoissa taigametsissä voi lisäksi törmätä metsäkartanoakin harvinaisempaan jättimäiseen *Illager Manor* -kartanoon, josta voi löytää *Illagers Bane* -lumouskirjan.
 
-![Toxic Lair](https://cdn.modrinth.com/data/tpehi7ww/images/23969057f32124591f61c69feec516320fcf6965_350.webp "Suobiomin Toxic Lair kätkee sisäänsä maanalaisen luolaston ja minibossin.")
+![Illager leiri | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.36.31.png)
+![Illager kasarmi | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.37.55.png)
+![Autiomaan kaivosetuvartio | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.39.40.png "Autiomaan kaivosetuvartiosta löytyy muun muassa kultaa ja dynamiittia.")
 
-* **Small Cave Structures:** Tiheästi esiintyviä pieniä luolakohteita, mukaan lukien Trial Dungeon -kohteita.
+#### Harvinaisimmat *Illager Hideout* ja *Illager Manor*
 
-![Cave Chambers](https://cdn.modrinth.com/data/tpehi7ww/images/b379c30b40de87102652f6548fe83d43c1939bce_350.webp)
-![Trial Dungeon](https://cdn.modrinth.com/data/tpehi7ww/images/6707a793e0532760e0305bda777d97a87841a4f4_350.webp)
+![Illager piilopaikka | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.38.24.png "Harvinainen maanalainen illager-luolasto, joka haastaa kokeneetkin seikkailijat.")
+![Illager Manor | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_22.05.31.png "Harvinaistakin harvinaisempi Illager Manor")
 
-* **Conduit Ruins:** Merenalaisia raunioita, jotka toimivat arkeologisina kohteina ja opastavat Conduit-rakennelman kokoamisessa.
+### Kylmien biomien rakennelmat
 
-![Conduit Ruins](https://cdn.modrinth.com/data/tpehi7ww/images/f0c858562dd576e46e7453c05740db388ded2db2_350.webp "Merenalainen raunio opastaa Conduit-rakennelman kokoamisessa.")
+Kylmissä biomeissa esiintyy harvinaisia *Stray Outlook* -vartiopaikkoja, joista voi löytää kartan *Stray Fort* -linnoitukseen. *Stray Fort* puolestaan kätkee sisäänsä kartan, joka johdattaa valtavalle *Lone Citadelille*.
 
-* **Trident Trial Monument:** Erittäin harvinainen. Kuin Ocean monument.
+![Stray leiri | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_22.10.15.png "Stray camp")
+![Stray outlook | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_22.11.55.png "Stray outlook")
+![Stray fort | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_22.11.09.png "Stray fort")
 
-![Trident Trial Monument](https://cdn.modrinth.com/data/tpehi7ww/images/3e411b7bb17c947f4715407df9559f8918ffd51a_350.webp "Prismariinirakennelma, jonka Trial Spawner -luojista voi ansaita muun muassa atraimia.")
+#### *Lone Citadel*
+Suurin löydettävä rakennelma, josta voi löytää *Might*- ja *Aerials Bane* -lumouskirjoja.
 
-* **Mangrove Witch Huts:** Useita muunnelmia mangrove suolla.
+![Lone citadel](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_21.47.51.png "Pelimaailman suurin rakennelma, josta voi löytää Might- ja Aerials Bane -lumouskirjoja.")
 
-![Mangrove Swamp Hut](https://cdn.modrinth.com/data/tpehi7ww/images/da8d00e00d485cddb7c6b169353d9909da528019_350.webp)
-![Witch Villa](https://cdn.modrinth.com/data/tpehi7ww/images/e9a0259483552bd24cb362c080bc226d0179c001_350.webp)
+### Kryptat ja katakombit
 
-## The Nether
+Maanalaisista luurankokryptista (*Undead Crypt*) löytyy runsaasti luita ja hirviönluoja, kun taas taigabiomin *Creeping Crypt* kuhisee creepereitä, ruutia ja epäilyttävää soraa. Syvällä kylmien biomien alla (y-tason 0 alapuolella) sijaitsee syväliuskekivestä rakennettuja katakombeja.
 
-Sisältää sekä yleisempiä leirejä ja luurankotorneja että harvinaisempia suurrakennelmia, kuten Nether Port, Nether Keep (Nether Fortress -biomeissa), Piglin Donjon (Crimson Forest -biomissa Vault-holveineen ja kolosseumeineen) sekä Sealing Halls.
+![Undead crypt | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.40.18.png "Maanalainen hautakammio, joka on täynnä luita, kalloja ja hirviönluojan.")
+![Creeping crypt | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.40.44.png "Taigabiomien maanalainen krypta, josta löytyy ruutia, epäilyttävää soraa ja creepereitä.")
+![Katakombi | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.41.31.png "Syvällä kylmien biomien alla sijaitseva syväliuskekivinen katakombi.")
 
-![Piglin Camp](https://cdn.modrinth.com/data/tpehi7ww/images/048b4a06f670fb68af5071cc20a957e2ad06dc55_350.webp)
-![Nether Skeleton Towers](https://cdn.modrinth.com/data/tpehi7ww/images/c1ff164f87997bfd8a5606fa6c1517a2ca07e931_350.webp)
-![Nether Ports](https://cdn.modrinth.com/data/tpehi7ww/images/22984905a1e5e41ef1bb07d77a1df18471448be3_350.webp)
-![Nether Keep](https://cdn.modrinth.com/data/tpehi7ww/images/96086c166b12883a39462eb9aac4780de50c410a_350.webp)
-![Piglin Donjon](https://cdn.modrinth.com/data/tpehi7ww/images/8bfbfce290261f31598eaf1de798306d5d67b999_350.webp)
-![Sealing Halls](https://cdn.modrinth.com/data/tpehi7ww/images/9e58da0a70bd3f4eb6fa4953ea74fd24a849d501_350.webp)
+### Pienet luolarakennelmat
 
-## The End
+Luonnonluoliin sulautuvia luolakammioita (*Cave Chambers*), koetusluolastoja (*Trial Dungeon*) sekä harvinaisia maanalaisia taloja (*Underground House*, pieni viittaus *Terraria*-peliin). Luolakammioista ja koetusluolastoista voi löytää *Cave Chamber Key* -avaimilla avattavia holveja.
 
-Sisältää muun muassa End Lighthouse -majakan (josta voi hankkia karttoja ja avaimia), End Castle -linnan (Stronghold- ja End City -tyyppinen kokonaisuus) sekä yksittäisiä End Ship -aluksia Vault-holveineen.
+![Luolakammio | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.44.15.png "Luonnonluoliin sulautuva kammio, josta voi löytää Cave Chamber Key -avaimilla avattavia holveja.")
+![Pieni koetusluolasto | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.44.59.png "Maanalainen koetusluolasto, jonka hirviönluojista voi ansaita Cave Chamber Key -avaimia.")
 
-![End Lighthouse](https://cdn.modrinth.com/data/tpehi7ww/images/01f5dd70006b0639e09890fdd75baf77a9d97ae1_350.webp)
-![End Castle](https://cdn.modrinth.com/data/tpehi7ww/images/19676b2abab74995c20e2c58c0ce9aefef845320_350.webp)
-![End Ships](https://cdn.modrinth.com/data/tpehi7ww/images/202ffb9ceb01135ef35984c1a38fbaf6e397c24c_350.webp)
+### Pyhäköt ja pyhäkkötorni
+
+Teemallisia taisteluareenoita (1–5 kerrosta), joista voi ansaita *Shrine Key*- ja *Ominous Shrine Key* -avaimia. Viidennen tason pyhäköistä löytyy myös *Ominous Vault* -holveja.
+
+![Pyhäkkötorni 3 | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.42.09.png)
+![Pyhäkkötorni 5 | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.42.49.png)
+
+### Toxic lair
+
+Suobiomissa sijaitseva kohde, jonka maanpäällisten raunioiden alta avautuu maanalainen koetuskammio- ja holvikokonaisuus minibossilla. Holveista voi löytää *Antidote*-lumouksen sekä *Piercing*- ja *Multishot*-jousia.
+
+![Toxic lair | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.43.30.png "Suobiomin myrkkyluolasta löytyy miniboss, holveja sekä Antidote-, Piercing- ja Multishot-lumouksia.")
+
+### Noitakohteet
+
+Mangrovesuolta löytyy monia erilaisia noidan mökkityylejä, minkä lisäksi suo- ja mangrovesuobiomeissa esiintyy suuria noitakartanoita (*Witch Villa*) omine kokeineen ja takapihoineen.
+
+![Mangrovesuon noidan mökki | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.46.53.png "Noidan mökkejä voi löytää eri suotyypeiltä.")
+![Noitakartano | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.47.21.png "Noidan oma vastine kartanolle, täynnä taikakokeita ja salaisuuksia.")
+
+### Meren kohteet
+
+*Conduit Ruins*, jonka arkkujen vihjeet opastavat conduitin rakentamisessa. *Triden Trail Monument*, jonka koetusluojista voi ansaita atraimia (*Trident*) ja meren sydämiä (*Heart of the Sea*).
+
+![Kanavoijan raunio | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.45.23.png "Merenalainen arkeologinen kohde, jonka arkun vihjeet opastavat conduitin rakentamisessa.")
+![Atraimen koetusmonumentti | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.46.14.png "*Triden Trail Monument*, jonka koetusluojista voi ansaita atraimia ja meren sydämiä.")
+
+## Nether
+
+Netherissä eteneminen rakentuu karttojen ketjuille: pienemmistä leireistä ja torneista löydetyt kartat johdattavat kohti harvinaisempia suurrakennelmia ja arvokkaita lumouskirjoja.
+
+### Piglinien rakennelmat
+
+Yleisistä piglinleireistä löytyy kultamalmia ja kartta *Piglin Hamletiinin*. *Piglin Hamletin* maanalaisista holveista saa kartan harvinaiseen *Piglin Outstationiin*, joka puolestaan kätkee sisäänsä kartan jättimäiseen *Piglin Donjoniin*.
+
+![Piglinien leiri | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.49.38.png "Yleinen Piglin Capm, josta löytyy kultamalmia sekä kartta Piglin Hamletiinin.")
+![Piglin yhdyskunta | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.50.20.png "Piglin Colony, josta voi löytää kartan Piglin Hamletiinin.")
+![Piglin hamlet](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_21.27.05.png "Piglin Hamlet, jonka holveista voi löytää kartan Piglin Outstationiin.")
+
+#### *Piglin Outstation* ja  *Piglin Donjon*
+
+![Piglin outstation | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.50.44.png "Piglin Outstation, jonka holveissa on kartta Piglin Donjoniin.")
+
+![Piglin donjo | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.51.26.png "Piglin Donjon, josta löytyy valtavasti kultaa, holveja ja katolla sijaitseva areena.")
+
+### Skeleton rakennelmat
+
+Luurankojen ja hornankulkijoiden torneista löytyy kartta laavameren tasolle rakentuvaan *Nether Port* -rakennelmaan. Sataman holveista saa *Swift Soar* -lumouskirjoja sekä kartan *Nether Keepiin*, josta puolestaan löytyy kartta koko Netherin harvinaisimpaan rakennelmaan, *Sealing Hallsiin*.
+
+![Skeleton tower | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_21.28.18.png "Skeleton Camp, josta löytyy kartta Nether Port -rakennelmaan.")
+![Skeleton fort | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_21.29.01.png "Skeleton Fort, josta voi löytää kartan Nether Port -rakennelmaan.")
+![Skelton satama | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.52.09.png "Nether Port, josta voi löytää Swift Soar -lumouskirjoja sekä kartan Nether Keepiin.")
+
+#### *Nether Keep* ja *Sealing Halls*
+
+![Nether keep | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.52.40.png "Nether Keep, jättilinnoitus josta löytyy kartta Sealing Hallsiin.")
+![Sealing halls | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.53.51.png "Sealing Halls on Netherin harvinaisin rakennelma, josta voi löytää kaikki lisäosan Nether-lumouskirjat.")
+
+## End
+
+Endistä löytyy End-majakoita (joista saa karttoja End-linnaan sekä *End Ship Key* -avaimia), linnoituksen ja End-kaupungin yhdistäviä End-linnoja sekä yksinäisiä End-laivoja holveineen.
+
+![End-majakka | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.56.45.png "Endin vastine majataloille – täältä voi hankkia karttoja End-linnaan sekä End Ship Key -avaimia.")
+![End-linna | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.09.png "End-linnasta voi löytää Gravity- ja Wax Wings -lumouskirjoja sekä End Ship Key -avaimia.")
+![End-laiva | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.46.png "Yksinäisen End-laivan holvista löytyy aina elytra – parhaimmillaan Wax Wings -lumouksella varustettuna.")

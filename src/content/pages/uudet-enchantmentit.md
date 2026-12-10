@@ -2,6 +2,8 @@
 title: Uudet Enchantmentit
 metaTitle: Uudet Enchantmentit - Työleiri.fi
 description: Tietoa palvelimen uusista lumouksista ja niiden löytöpaikoista
+image: https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.18.39.png?w=2560&h=1440
+imageAlt: Luolasta katsottuna luolan suulla lumoamispöytä ja kauempana laguunissa näkyy saari ja sateenkaari
 ---
 
 Rakennelmien arkuista löytyy uusia lumouksia, joita ei saa suoraan Enchanting Tablesta. Lisäksi kun parannat kyläläisen tai tuot sellaisen johonkin rakennelmaan, voit ostaa Library-kyläläiseltä harvinaisimpia kirjoja.
