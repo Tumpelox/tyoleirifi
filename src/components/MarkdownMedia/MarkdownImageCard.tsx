@@ -75,7 +75,7 @@ export default function MarkdownImageCard({
   // NÄYTTÄVÄ HERO-BANNERI (saumaton häivytys kortin taustaan)
   if (variant === "hero") {
     return (
-      <header className="not-prose relative -mx-8 -mt-8 mb-5 overflow-hidden rounded-t-sm sm:-mx-8 sm:-mt-8">
+      <header className="not-prose relative -mx-4 sm:-mx-6 lg:-mx-8 -mt-4 sm:-mt-6 lg:-mt-8 mb-5 overflow-hidden rounded-t-sm">
         <div className="group relative h-[calc(var(--spacing)*52)] w-full [mask-image:linear-gradient(to_bottom,black_75%,transparent_100%)] sm:h-[calc(var(--spacing)*80)] md:h-[calc(var(--spacing)*96)] lg:h-[calc(var(--spacing)*108)] xl:h-[calc(var(--spacing)*120)]">
           {isAllowedSource ? (
             <Image
