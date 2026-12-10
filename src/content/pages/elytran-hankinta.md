@@ -1,7 +1,7 @@
 ---
 title: Elytran hankkiminen
 image: https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/elytra-hankinta/2026-12-10_18.17.34.png?w=2560&h=1440
-imageAlt: End City -laivan holvi, josta purkautuu Elytra-liitimet ja Netheriittiromua
+imageAlt: End City -laivan holvi, josta purkautuu Elytran ja Netheriittiromua
 ---
 
 Elytran hankkiminen vaatii matkaa Endiin, Ender Dragonin kukistamista sekä End City -laivan holvin (Vault) avaamista.
@@ -40,4 +40,4 @@ Kun holvi avautuu, se tupsauttaa palkinnot suoraan ulos yläkautta. Muista tyhje
 - **Elytra:** Pääpalkinto, jonka avulla pystyt lentämään halki maailman tai kuolemaan mitä typerimmällä tavalla.
 - **Muut arvotavarat:** Holvista purkautuu myös muita harvinaisia resursseja, kuten **Netheriittiromua** ja **Timanttia**.
 
-![Holvin palkinnot | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/elytra-hankinta/2026-12-10_18.17.34.png "Avattu holvi syöksee palkinnoksi Elytra-liitimet ja Netheriittiromua.")
+![Holvin palkinnot | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/elytra-hankinta/2026-12-10_18.17.34.png "Avattu holvi antaa palkinnoksi Elytran ja Netheriittiromua.")
