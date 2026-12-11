@@ -6,7 +6,7 @@ imageAlt: Vuoden 2026 servun rakennelmia
 
 Iso osa Minecraftin tavallisista rakennelmista on saanut uuden ilmeen, jonka lisäksi maailmasta löytyy runsaasti uusia kohteita, karttoja ja lumouskirjoja:
 
-## Ylämaailma
+## Overworld
 
 ### Majatalot
 
@@ -157,8 +157,11 @@ Luurankojen ja hornankulkijoiden torneista löytyy kartta laavameren tasolle rak
 
 ## End
 
-Endistä löytyy End-majakoita (joista saa karttoja End-linnaan sekä *End Ship Key* -avaimia), linnoituksen ja End-kaupungin yhdistäviä End-linnoja sekä yksinäisiä End-laivoja holveineen.
+Endistä löytyy End Lighthouse (joista saa karttoja End Castleen sekä *End Ship Key* -avaimia), valtavia End Castleja sekä yksinäisiä End Shippejä holveineen.
 
-![End-majakka | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.56.45.png "Endin vastine majataloille – täältä voi hankkia karttoja End-linnaan sekä End Ship Key -avaimia.")
-![End-linna | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.09.png "End-linnasta voi löytää Gravity- ja Wax Wings -lumouskirjoja sekä End Ship Key -avaimia.")
-![End-laiva | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.46.png "Yksinäisen End-laivan holvista löytyy aina elytra – parhaimmillaan Wax Wings -lumouksella varustettuna.")
+![Yksinäinen End Ship | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.56.45.png "Yksinäisessä End Shipissä on vault joka avautuu End Ship -avaimella ja sisältää Elytran ja mahdollisesti myös Wax Wings -lumouksella varustettuna")
+![End Lighthouse | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.09.png "End Lighthouse, Endin vastine Tavernalle, josta voit löytää kartan End Castleen ja End Ship -avaimen")
+
+### End Castle
+
+![End Castle | 2560x1440](https://storage.googleapis.com/nettisivusifi_testi/tyoleiri/sivut/rakennukset/2026-12-10_20.57.46.png "Valtava End Cityä muistuttava rakennelma josta löydät Gravity ja Wax Wings -kirjat, End Crystalleja ja muuta arvotavaraa. Löydettävissä esimerkiksi kartalla tai Eye of Enderillä")
