@@ -41,7 +41,7 @@ const Sidebar = () => {
             Pelaajat
           </Link>
           <Link
-            href="https://kartta.työleiri.fi"
+            href="/kartta"
             className="drop-shadow-md hover:text-[#ffff39] hover:drop-shadow-xl hover:shadow-black transition-colors"
           >
             Kartta

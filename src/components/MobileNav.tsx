@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { href: "/", label: "Etusivu" },
   { href: "/kategoriat", label: "Kategoriat" },
   { href: "/pelaajat", label: "Pelaajat" },
-  { href: "https://kartta.työleiri.fi", label: "Kartta" },
+  { href: "/kartta", label: "Kartta" },
 ];
 
 const MobileNav = () => {
