@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 export default async function Home() {
   return (
-    <div className="relative w-[calc(100%+var(--spacing)*8)] sm:w-[calc(100%+var(--spacing)*12)] lg:w-[calc(100%+var(--spacing)*16)] h-screen max-h-[calc(100vh-var(--spacing)*24)] md:max-h-[calc(100vh-var(--spacing)*26)] lg:max-h-[calc(100vh-var(--spacing)*34)] -m-4 sm:-m-6 lg:-m-8 flex flex-col">
+    <div className="relative w-[calc(100%+var(--spacing)*8)] sm:w-[calc(100%+var(--spacing)*12)] lg:w-[calc(100%+var(--spacing)*16)] h-screen max-h-[calc(100svh-var(--spacing)*24)] md:max-h-[calc(100vh-var(--spacing)*26)] lg:max-h-[calc(100vh-var(--spacing)*34)] -m-4 sm:-m-6 lg:-m-8 flex flex-col">
       <div className="flex justify-end items-center">
         <div className="absolute top-16 sm:top-12 right-4 rounded-sm bg-white/80 dark:bg-[#0e0e0ed6] backdrop-blur-sm">
           <Link
