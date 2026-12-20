@@ -34,7 +34,7 @@ export default async function Home() {
             rel="noopener noreferrer"
             className="inline-flex gap-4 items-center px-3 py-1 rounded-sm bg-tumma/5 dark:bg-[#db9c5a]/10 hover:bg-tumma/15 dark:hover:bg-[#db9c5a]/20 hover:text-[#8a5219] dark:hover:text-[#ffff39] font-medium transition-colors cursor-pointer"
           >
-            <span>Avaa kartta uuteen ikkunaan</span>
+            <span>Ikkunaan</span>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               className="w-4 h-4"
