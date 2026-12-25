@@ -67,7 +67,7 @@ async function generateCachedPlayerOgImage(
     return null;
   }
 
-  const textures = await getPlayerTextures(player?.uuid);
+  const textures = await getPlayerTextures(player.uuid);
 
   if (!textures?.skin) {
     return null;

@@ -66,14 +66,14 @@ export const getPlayerHead = async (url: string) => {
 
 export const getPlayerTextures = async (uuid: SignedPlayerUuid) => {
   try {
-    const verifiedUuid = verifyPlayerUuid(uuid);
+    const verifiedUuid = await verifyPlayerUuid(uuid);
 
     if (!verifiedUuid) {
       return null;
     }
 
     const res = await fetch(
-      `https://sessionserver.mojang.com/session/minecraft/profile/${uuid}`,
+      `https://sessionserver.mojang.com/session/minecraft/profile/${verifiedUuid}`,
       {
         headers: {
           "Content-Type": "application/json",
