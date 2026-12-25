@@ -44,3 +44,12 @@ _Tällä ohjeella voit asentaa myös Windowsille jos valitset ladatessa windows 
 ### Lisätietoa
 
 Aiemmin lisätyt servut, maailmat tai asetukset ei näy tämän kautta pelatessa mutta ne on edelleen säilössä muualla. Pääset niihin käsiksi avaamalla pelin normaali Minecraft Launcherin kautta
+
+## Voice-chatin käyttöönotto
+
+1. Paina V painiketta ja sinulle avautuu valikko. Voit aloittaa käyttöönoton klikkaamalla Next painiketta
+2. Valitse oikeat kaiuttimet ja mikrofoni. System default on usein riittävä.
+3. Valitse aktivoitumistila: 
+    - Push to talk: äänesi kuuluu muille kun painat valitsemaasi nappia pohjassa
+    - Voice activation: äänesi kuuluu koko ajan muille pelaajille
+4. Valitse aktivoimispainike jos valitsit Push to talk asetuksen
