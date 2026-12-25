@@ -142,7 +142,7 @@ const CategoryContent = async ({ slug }: { slug: Promise<string> }) => {
               values.slice(0, 3).map((player, index) => {
                 return (
                   <Link
-                    href={`/pelaajat/${player.uuid}`}
+                    href={`/pelaajat/${player.uuid.split(".")[0]}`}
                     title={player.name}
                     className="cursor-pointer flex flex-col items-center"
                     key={index}
