@@ -8,7 +8,6 @@ import PrintDate from "@/components/PrintDate";
 import { UUID } from "@/models";
 
 import type { Metadata } from "next";
-import { getPlayerProfile } from "@/services/playerProfile";
 import { getPlayer, getPlayerAdvancements } from "@/services/playerData";
 import { getOnlinePlayers } from "@/services/online";
 import PlayerStreak from "@/components/PlayerStreak";
@@ -58,7 +57,9 @@ const getPlayerData = async (uuid: Promise<string>) => {
     return notFound();
   }
 
-  const playerProfile = await getPlayerProfile(uuidValidation.data as UUID);
+  const playerProfile = await getPlayer(uuidValidation.data as UUID);
+
+  if (playerProfile === null) return notFound();
 
   const playerAdvancements = await getPlayerAdvancements(
     uuidValidation.data as UUID,
@@ -66,11 +67,7 @@ const getPlayerData = async (uuid: Promise<string>) => {
 
   const onlinePlayers = await getOnlinePlayers();
 
-  if (
-    playerProfile === null ||
-    playerAdvancements === null ||
-    onlinePlayers === null
-  ) {
+  if (playerAdvancements === null) {
     return notFound();
   }
 
@@ -115,8 +112,7 @@ async function PlayerContent({ uuid }: { uuid: Promise<string> }) {
             //     ? 'fly'
             //     : 'default'
           }
-          skin={playerProfile.skin ?? ""}
-          cape={playerProfile.cape}
+          uuid={playerProfile.uuid}
           className={`col-span-5 py-4 px-4 bg-linear-to-r from-tumma/35 to-tumma/40 rounded-sm justify-center`}
           controls={true}
         />

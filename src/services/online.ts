@@ -1,8 +1,8 @@
 "use server";
 
 import { Player } from "@/models";
-import { getPlayerProfile } from "./playerProfile";
-import { sortPlayersByName } from "@/utils/sortingFunctions";
+import { getSorted, SortingFunctions } from "@/utils/sortingFunctions";
+import { signPlayerUuid } from "@/utils/uuidVerify";
 
 export const getOnlinePlayers = async () => {
   try {
@@ -12,7 +12,7 @@ export const getOnlinePlayers = async () => {
         headers: {
           Authorization: process.env.API_KEY ?? "",
         },
-      }
+      },
     );
 
     if (!playersResponse.ok) {
@@ -21,27 +21,27 @@ export const getOnlinePlayers = async () => {
 
     const players: Player[] = await playersResponse.json();
 
-    return players;
+    return Promise.all(
+      players.map(async (p) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      })),
+    );
   } catch (e) {
     console.error("getOnlinePlayers ", e);
     return [];
   }
 };
 
-export const getOnlinePlayerProfiles = async (
+export const getSortedOnlinePlayers = async (
   limit: number | null = null,
-  sortFunction: (a: Player, b: Player) => number = sortPlayersByName
+  sortFunction: (typeof SortingFunctions)[keyof typeof SortingFunctions] = SortingFunctions.sortPlayersByName,
 ) => {
   try {
     const players = await getOnlinePlayers();
 
     const playerProfiles = await Promise.all(
-      players
-        .sort(sortFunction)
-        .slice(0, limit ?? players.length)
-        .map(async (player: Player) => {
-          return await getPlayerProfile(player.uuid);
-        })
+      players.sort(getSorted(sortFunction)).slice(0, limit ?? players.length),
     );
 
     return playerProfiles.filter((profile) => profile !== null);

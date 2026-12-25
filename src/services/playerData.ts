@@ -1,6 +1,7 @@
 "use server";
 
 import { Player, PlayerData, UUID } from "@/models";
+import { signPlayerUuid } from "@/utils/uuidVerify";
 
 export const getPlayer = async (uuid: UUID) => {
   try {
@@ -16,7 +17,7 @@ export const getPlayer = async (uuid: UUID) => {
 
     const player: Player = await playerData.json();
 
-    return player;
+    return { ...player, uuid: await signPlayerUuid(player.uuid) };
   } catch (e) {
     console.error("getPlayer ", e);
     return null;
@@ -37,7 +38,12 @@ export const getPlayers = async () => {
 
     const player: Player[] = await playersData.json();
 
-    return player;
+    return Promise.all(
+      player.map(async (p) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      })),
+    );
   } catch (e) {
     console.error("getPlayers ", e);
     return null;
@@ -85,9 +91,15 @@ export const getStatistic = async (stat: string) => {
 
     const stats = await statsResponse.json();
 
-    return stats
+    const playerStats = stats
       .flat()
+      .map(async (p: PlayerData) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      }))
       .filter((i: PlayerData | null) => i !== null) as PlayerData[];
+
+    return Promise.all(playerStats);
   } catch (e) {
     console.error("getStatistic ", e);
     return [];
@@ -137,9 +149,15 @@ export const getAdvancement = async (advancement: string) => {
 
     const stats = await statsResponse.json();
 
-    return stats
+    const playerStats = stats
       .flat()
+      .map(async (p: PlayerData) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      }))
       .filter((i: PlayerData | null) => i !== null) as PlayerData[];
+
+    return Promise.all(playerStats);
   } catch (e) {
     console.error("getAdvancement ", e);
     return [];

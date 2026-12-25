@@ -1,4 +1,4 @@
-import { PlayerProfile } from "@/models";
+import { Player } from "@/models";
 import PrintDate from "./PrintDate";
 import PrintTime from "./PrintTime";
 import ProfileLink from "./ProfileLink";
@@ -10,12 +10,12 @@ const PlayerCard = ({
   full = false,
   online = false,
 }: {
-  player: PlayerProfile;
+  player: Player;
   full?: boolean;
   online?: boolean;
 }) => {
   const calculatePlayTime = useCallback(
-    (player: PlayerProfile) => {
+    (player: Player) => {
       if (online) {
         return (
           (new Date().getTime() - new Date(player.lastJoinDate).getTime()) /

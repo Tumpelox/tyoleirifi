@@ -148,11 +148,7 @@ const CategoryContent = async ({ slug }: { slug: Promise<string> }) => {
                     key={index}
                     replace
                   >
-                    <SkinView
-                      skin={player.skin as string}
-                      cape={player.cape}
-                      priority={"0"}
-                    >
+                    <SkinView uuid={player.uuid} priority={"0"}>
                       <h3 className="text-2xl font-bold ">{player.name}</h3>
                       {playerValue(player.value, data.display)}
                     </SkinView>

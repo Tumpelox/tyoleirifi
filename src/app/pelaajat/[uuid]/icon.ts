@@ -1,8 +1,9 @@
 import * as zod from "zod";
 
 import { UUID } from "@/models";
-import { getPlayerHead, getPlayerProfile } from "@/services/playerProfile";
+import { getPlayerHead, getPlayerTextures } from "@/services/playerProfile";
 import sharp from "sharp";
+import { getPlayer } from "@/services/playerData";
 
 export const contentType = "image/png";
 
@@ -24,13 +25,19 @@ export default async function Icon({
     return new Response("Invalid UUID", { status: 400 });
   }
 
-  const playerProfile = await getPlayerProfile(uuidValidation.data as UUID);
+  const player = await getPlayer(uuidValidation.data as UUID);
 
-  if (!playerProfile || !playerProfile.skin) {
+  if (!player || !player.uuid) {
     return new Response("Not found", { status: 404 });
   }
 
-  const playerHead = await getPlayerHead(playerProfile.skin);
+  const textures = await getPlayerTextures(player?.uuid);
+
+  if (!textures?.skin) {
+    return new Response("Not found", { status: 404 });
+  }
+
+  const playerHead = await getPlayerHead(textures.skin);
 
   if (!playerHead) {
     return new Response("Not found", { status: 404 });

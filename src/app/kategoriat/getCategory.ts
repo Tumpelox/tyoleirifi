@@ -1,10 +1,9 @@
 "use server";
 
-import { PlayerData, PlayerProfile, UUID } from "@/models";
-import { getAdvancement, getStatistic } from "@/services/playerData";
+import { PlayerData, Player, UUID } from "@/models";
+import { getAdvancement, getPlayer, getStatistic } from "@/services/playerData";
 import { evaluate } from "mathjs";
 import categories from "./categories";
-import { getPlayerProfile } from "@/services/playerProfile";
 import { getPlaytime } from "@/services/playtime";
 import { cacheLife } from "next/cache";
 
@@ -20,7 +19,7 @@ export interface Kategoria {
   sortReverse: boolean;
 }
 
-export interface CombinedPlayerData extends PlayerData, PlayerProfile {}
+export interface CombinedPlayerData extends PlayerData, Player {}
 
 export interface Calculate {
   keys: string[];
@@ -146,22 +145,21 @@ export const getCategoryData = async (slug: string) => {
   });
 
   const players = new Promise<
-    {
+    (Omit<PlayerData, "uuid"> & {
       uuid: UUID;
-      value: number;
-      key: string;
-    }[]
+    })[]
   >(async (resolve) => {
     const total = await totalValues;
     const totalData = (await data)
       .reduce((acc: { uuid: UUID; data: PlayerData[] }[], cur) => {
-        const playerData = acc.find((player) => player.uuid === cur.uuid);
+        const uuid = cur.uuid.split(".")[0] as UUID;
+        const playerData = acc.find((player) => player.uuid === uuid);
 
         if (playerData === undefined) {
-          return acc.concat({ uuid: cur.uuid, data: [cur] });
+          return acc.concat({ uuid, data: [cur] });
         } else {
           return acc.map((player) =>
-            player.uuid === cur.uuid
+            player.uuid === uuid
               ? { ...player, data: [...player.data, cur] }
               : player,
           );
@@ -200,7 +198,7 @@ export const getCategoryData = async (slug: string) => {
 
   const sortedPlayers = new Promise<CombinedPlayerData[]>(async (resolve) => {
     const playerList = (await players).map(async (player) => {
-      const playerProfile = await getPlayerProfile(player.uuid);
+      const playerProfile = await getPlayer(player.uuid);
       if (playerProfile !== null) {
         return { ...player, ...playerProfile };
       } else return null;
@@ -222,6 +220,7 @@ export const getCategoryData = async (slug: string) => {
       }),
     );
   });
+  console.log(category.calculate);
 
   const total = new Promise<number>(async (resolve) => {
     if (category.calculate !== undefined) {

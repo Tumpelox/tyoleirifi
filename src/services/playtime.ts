@@ -1,6 +1,7 @@
 "use server";
 
 import { PlayerData, PlaytimeLog, UUID } from "@/models";
+import { signPlayerUuid } from "@/utils/uuidVerify";
 
 export const getPlayerPlaytimeLog = async (uuid: UUID) => {
   try {
@@ -19,7 +20,12 @@ export const getPlayerPlaytimeLog = async (uuid: UUID) => {
 
     const playtime = await playtimeResponse.json();
 
-    return playtime as PlaytimeLog[];
+    return Promise.all(
+      playtime.map(async (p: PlaytimeLog) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      })) as PlaytimeLog[],
+    );
   } catch (e) {
     console.error("getPlayerPlaytimeLog ", e);
     return null;
@@ -40,7 +46,12 @@ export const getPlaytimeLog = async () => {
 
     const playtime = await playtimeResponse.json();
 
-    return playtime as PlaytimeLog[];
+    return Promise.all(
+      playtime.map(async (p: PlaytimeLog) => ({
+        ...p,
+        uuid: await signPlayerUuid(p.uuid),
+      })) as PlaytimeLog[],
+    );
   } catch (e) {
     console.error("getPlaytimeLog ", e);
     return null;
@@ -81,14 +92,14 @@ export const getPlaytime = async () => {
         playerData.value +=
           new Date(log.endTime).getTime() - new Date(log.startTime).getTime();
         return acc
-          .map((data) => (data.uuid === (log.uuid as UUID) ? playerData : data))
+          .map((data) => (data.uuid === log.uuid ? playerData : data))
           .flat()
           .filter((i: PlayerData | null) => i !== null);
       } else {
         return [
           ...acc,
           {
-            uuid: log.uuid as UUID,
+            uuid: log.uuid,
             value:
               new Date(log.endTime).getTime() -
               new Date(log.startTime).getTime(),

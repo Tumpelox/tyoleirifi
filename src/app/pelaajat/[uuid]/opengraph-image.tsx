@@ -1,9 +1,10 @@
 import { UUID } from "@/models";
-import { getPlayerHead, getPlayerProfile } from "@/services/playerProfile";
+import { getPlayerHead, getPlayerTextures } from "@/services/playerProfile";
 import { readFile } from "fs/promises";
 import { join } from "path";
 import sharp from "sharp";
 import TextToSVG from "text-to-svg";
+import { getPlayer } from "@/services/playerData";
 
 // Image metadata
 export const alt = "Pelaajan profiilikuva";
@@ -60,16 +61,22 @@ async function generateCachedPlayerOgImage(
 ): Promise<Uint8Array | null> {
   "use cache";
 
-  const playerProfile = await getPlayerProfile(uuid as UUID);
+  const player = await getPlayer(uuid as UUID);
 
-  if (!playerProfile || !playerProfile.skin) {
+  if (!player || !player.uuid) {
+    return null;
+  }
+
+  const textures = await getPlayerTextures(player?.uuid);
+
+  if (!textures?.skin) {
     return null;
   }
 
   const staticDir = join(process.cwd(), "src", "static_images");
 
   const [playerHead, backgroundData, rawLogoData] = await Promise.all([
-    getPlayerHead(playerProfile.skin),
+    getPlayerHead(textures?.skin),
     readFile(join(staticDir, "light_mode.png")),
     readFile(join(staticDir, "tyoleirifi.png")),
   ]);
@@ -109,7 +116,7 @@ async function generateCachedPlayerOgImage(
       .toBuffer(),
   ]);
 
-  const playerName = playerProfile.name ?? uuid;
+  const playerName = player.name ?? uuid;
   const nameOverlay = createPlayerNameSvg(playerName);
 
   const outputBuffer = await sharp(backgroundBuffer)

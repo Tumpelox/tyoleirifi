@@ -2,7 +2,7 @@
 
 import ProfileLink from "@/components/ProfileLink";
 import { getOnlinePlayers } from "@/services/online";
-import { getPlayerProfiles } from "@/services/playerProfile";
+import { getSortedPlayers } from "@/services/playerProfile";
 import { cacheLife } from "next/cache";
 import { Suspense } from "react";
 
@@ -37,7 +37,7 @@ const PelaajatContent = async () => {
     expire: 3600,
   });
 
-  const playerData = await getPlayerProfiles();
+  const playerData = await getSortedPlayers();
   const onlinePlayers = await getOnlinePlayers();
   if (playerData === null || onlinePlayers === null) return null;
 

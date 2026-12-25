@@ -1,12 +1,13 @@
 "use cache";
 
 import RecentPlayers from "@/components/RecentPlayers";
-import { getOnlinePlayerProfiles } from "@/services/online";
-import { getPlayerProfiles } from "@/services/playerProfile";
+import { getSortedOnlinePlayers } from "@/services/online";
+import { getSortedPlayers } from "@/services/playerProfile";
 import { Metadata } from "next";
 import { cacheLife } from "next/cache";
 import { Suspense } from "react";
 import defaultMetadata from "@/app/metadata";
+import { SortingFunctions } from "@/utils/sortingFunctions";
 
 export const metadata: Metadata = defaultMetadata;
 
@@ -17,14 +18,14 @@ export default async function Home() {
     expire: 3600,
   });
 
-  const onlinePlayers = await getOnlinePlayerProfiles();
+  const onlinePlayers = await getSortedOnlinePlayers(
+    null,
+    SortingFunctions.sortPlayersByLastPlayed,
+  );
 
   const recentPlayers =
-    (await getPlayerProfiles(
-      null,
-      (a, b) =>
-        new Date(b.lastPlayDate).getTime() - new Date(a.lastPlayDate).getTime(),
-    )) ?? [];
+    (await getSortedPlayers(null, SortingFunctions.sortPlayersByLastPlayed)) ??
+    [];
 
   return (
     <>

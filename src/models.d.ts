@@ -2,8 +2,12 @@ type Brand<K, T> = K & { __brand: T };
 
 type UUID = Brand<string, "uuid">;
 
+export type SignedPlayerUuid = `${UUID}.${string}` & {
+  readonly __brand?: "SignedPlayerUuid";
+};
+
 export interface Player {
-  uuid: UUID;
+  uuid: SignedPlayerUuid;
   op: boolean;
   lastJoinDate: string;
   lastPlayDate: string;
@@ -13,19 +17,19 @@ export interface Player {
   name: string;
 }
 
-export interface PlayerProfile extends Player {
+export interface PlayerTextures {
   skin: string | null;
   cape: string | null;
 }
 
 export interface PlayerData {
-  uuid: UUID;
+  uuid: SignedPlayerUuid;
   key: string;
   value: number;
 }
 
 export interface PlaytimeLog {
-  uuid: string;
+  uuid: SignedPlayerUuid;
   startTime: number;
   endTime: number;
 }

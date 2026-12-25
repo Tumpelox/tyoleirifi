@@ -1,4 +1,6 @@
-import { PlayerProfile } from "@/models";
+"use client";
+
+import { Player } from "@/models";
 import Image from "next/image";
 import Link from "next/link";
 import PlayerStreak from "./PlayerStreak";
@@ -11,7 +13,7 @@ const ProfileLink = ({
   flex = false,
   online = false,
 }: {
-  player: PlayerProfile;
+  player: Player;
   className?: string;
   children?: React.ReactNode;
   flex?: boolean;
@@ -19,7 +21,7 @@ const ProfileLink = ({
 }) => {
   return (
     <Link
-      href={`/pelaajat/${player.uuid}`}
+      href={`/pelaajat/${player.uuid.split(".")[0]}`}
       title={player.name}
       className={cn(`cursor-pointer relative mb-1`, className)}
     >
@@ -51,19 +53,23 @@ const ProfileLink = ({
       ) : (
         <></>
       )}
-      <div className="aspect-square w-full h-auto dark:brightness-[0.85] relative flex items-center justify-center">
+      <div className="aspect-square w-full h-auto dark:brightness-[0.85] relative flex items-center justify-center overflow-hidden rounded-md">
         <Image
-          src={`/api/pelaajat/profile/head?url=${encodeURIComponent(
-            player.skin ?? "",
-          )}`}
+          src={`/api/pelaajat/${player.uuid}/textures/head`}
           unoptimized
           alt={`Pelaajan ${player?.name} kasvot`}
           style={{ imageRendering: "pixelated" }}
           width={80}
           height={80}
-          className={`w-full dark:brightness-[0.85] absolute z-0`}
+          className={cn(
+            "w-full h-full object-cover dark:brightness-[0.85] relative z-0 transition-all duration-300 ease-out",
+          )}
         />
-        <PlayerStreak player={player} className="absolute -top-2 -right-1" />
+
+        <PlayerStreak
+          player={player}
+          className="absolute -top-2 -right-1 z-20"
+        />
       </div>
       {children}
     </Link>

@@ -1,28 +1,29 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { PlayerProfile } from "@/models";
+import { Player } from "@/models";
 
-import { getOnlinePlayerProfiles } from "@/services/online";
-import { getPlayerProfiles } from "@/services/playerProfile";
+import { getSortedOnlinePlayers } from "@/services/online";
+import { getSortedPlayers } from "@/services/playerProfile";
 
 import PlayerCard from "./PlayerCard";
+import { SortingFunctions } from "@/utils/sortingFunctions";
 
 const RecentPlayers = ({
   initialOnlinePlayers,
   initialRecentPlayers,
 }: {
-  initialOnlinePlayers: PlayerProfile[];
-  initialRecentPlayers: PlayerProfile[];
+  initialOnlinePlayers: Player[];
+  initialRecentPlayers: Player[];
 }) => {
-  const [onlinePlayers, setOnlinePlayers] = useState<PlayerProfile[]>(
+  const [onlinePlayers, setOnlinePlayers] = useState<Player[]>(
     initialOnlinePlayers.sort(
       (a, b) =>
         new Date(b.lastJoinDate).getTime() - new Date(a.lastJoinDate).getTime(),
     ),
   );
 
-  const [recentPlayers, setRecentPlayers] = useState<PlayerProfile[]>(
+  const [recentPlayers, setRecentPlayers] = useState<Player[]>(
     initialRecentPlayers
       .filter(
         (player) => !initialOnlinePlayers.some((p) => p.uuid === player.uuid),
@@ -37,27 +38,22 @@ const RecentPlayers = ({
 
   useEffect(() => {
     const fetchPlayers = async () => {
-      const onlinePlayers = await getOnlinePlayerProfiles();
-
-      setOnlinePlayers(
-        onlinePlayers.sort(
-          (a, b) =>
-            new Date(b.lastJoinDate).getTime() -
-            new Date(a.lastJoinDate).getTime(),
-        ),
+      const onlinePlayers = await getSortedOnlinePlayers(
+        null,
+        SortingFunctions.sortPlayersByLastPlayed,
       );
 
-      const players = await getPlayerProfiles();
+      setOnlinePlayers(onlinePlayers);
+
+      const players = await getSortedPlayers(
+        null,
+        SortingFunctions.sortPlayersByLastPlayed,
+      );
 
       if (players === null) return;
 
       setRecentPlayers(
         players
-          .sort(
-            (a, b) =>
-              new Date(b.lastPlayDate).getTime() -
-              new Date(a.lastPlayDate).getTime(),
-          )
           .filter(
             (player) => !onlinePlayers.some((p) => p.uuid === player.uuid),
           )

@@ -7,13 +7,15 @@ import {
   BetterIdle3,
 } from "./Animations";
 import elytra from "./textures/elytra.png";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Skinview3d from "./Skinview3d";
 import { PlayerAnimation } from "skinview3d";
+import { PlayerTextures, SignedPlayerUuid } from "@/models";
+import Loading from "../Loading";
 
 interface SkinViewProps {
-  skin?: string;
-  cape?: string | null;
+  uuid?: SignedPlayerUuid | null;
+  skin?: string | null;
   children?: React.ReactNode;
   type?: "default" | "fly" | "gaze";
   priority?: "0" | "1" | "2" | "3";
@@ -42,8 +44,8 @@ interface Variant {
 }
 
 const SkinView = ({
-  skin = "",
-  cape = null,
+  uuid = null,
+  skin = null,
   children,
   type = "default",
   priority = "0",
@@ -52,6 +54,31 @@ const SkinView = ({
   className = "",
 }: SkinViewProps) => {
   const [toggleControl, setToggleControl] = useState(false);
+
+  const [playerTextures, setPlayerTextures] = useState<PlayerTextures | null>(
+    null,
+  );
+
+  useEffect(() => {
+    const fetchPlayerTextures = async () => {
+      try {
+        const response = await fetch(`/api/pelaajat/${uuid}/textures`);
+
+        if (!response.ok) {
+          throw new Error("Failed to fetch player textures");
+        }
+
+        const data: PlayerTextures = await response.json();
+
+        setPlayerTextures(data);
+      } catch (error) {
+        console.error("Error fetching player textures:", error);
+      }
+    };
+
+    if (uuid) fetchPlayerTextures();
+  }, [uuid]);
+
   const variants: Record<string, Variant> = {
     default: {
       height: 300,
@@ -117,39 +144,80 @@ const SkinView = ({
       <div
         className={`${toggleControl ? "hidden" : "absolute"} h-full w-full`}
       ></div>
-      <Skinview3d
-        skinUrl={`/api/pelaajat/profile/skin?url=${encodeURIComponent(skin)}`}
-        className={`h-auto! max-w-full! mx-auto w-[initial]! max-h-80`}
-        height={variants[type].height}
-        width={variants[type].width}
-        onReady={(viewer) => {
-          if (cape && variants[type].backEquipment === "cape") {
-            viewer.loadCape(cape, {
-              backEquipment: variants[type]?.backEquipment,
-            });
-          }
+      {skin === null &&
+        (playerTextures && playerTextures.skin ? (
+          <Skinview3d
+            skinUrl={`/api/pelaajat/profile/skin?url=${encodeURIComponent(playerTextures.skin)}`}
+            className={`h-auto! max-w-full! mx-auto w-[initial]! max-h-80`}
+            height={variants[type].height}
+            width={variants[type].width}
+            onReady={(viewer) => {
+              if (
+                playerTextures.cape &&
+                variants[type].backEquipment === "cape"
+              ) {
+                viewer.loadCape(playerTextures.cape, {
+                  backEquipment: variants[type]?.backEquipment,
+                });
+              }
 
-          if (variants[type].backEquipment === "elytra") {
-            viewer.loadCape(elytra, {
-              backEquipment: variants[type].backEquipment,
-            });
-          }
+              if (variants[type].backEquipment === "elytra") {
+                viewer.loadCape(elytra, {
+                  backEquipment: variants[type].backEquipment,
+                });
+              }
 
-          if (variants[type]?.positioning !== undefined) {
-            const cameraPosition = variants[type].positioning[positioning];
-            viewer.camera.position.set(...cameraPosition);
-          }
+              if (variants[type]?.positioning !== undefined) {
+                const cameraPosition = variants[type].positioning[positioning];
+                viewer.camera.position.set(...cameraPosition);
+              }
 
-          if (variants[type]?.zoomLevels !== undefined)
-            viewer.zoom = variants[type].zoomLevels[priority];
+              if (variants[type]?.zoomLevels !== undefined)
+                viewer.zoom = variants[type].zoomLevels[priority];
 
-          if (variants[type]?.animation !== undefined) {
-            viewer.animation = variants[type].animation();
-          }
+              if (variants[type]?.animation !== undefined) {
+                viewer.animation = variants[type].animation();
+              }
 
-          viewer.render();
-        }}
-      />
+              viewer.render();
+            }}
+          />
+        ) : (
+          <div className="max-w-full mx-auto w-[150px] h-[300px] max-h-80">
+            <Loading />
+          </div>
+        ))}
+
+      {skin && (
+        <Skinview3d
+          skinUrl={skin}
+          className={`h-auto! max-w-full! mx-auto w-[initial]! max-h-80`}
+          height={variants[type].height}
+          width={variants[type].width}
+          onReady={(viewer) => {
+            if (variants[type].backEquipment === "elytra") {
+              viewer.loadCape(elytra, {
+                backEquipment: variants[type].backEquipment,
+              });
+            }
+
+            if (variants[type]?.positioning !== undefined) {
+              const cameraPosition = variants[type].positioning[positioning];
+              viewer.camera.position.set(...cameraPosition);
+            }
+
+            if (variants[type]?.zoomLevels !== undefined)
+              viewer.zoom = variants[type].zoomLevels[priority];
+
+            if (variants[type]?.animation !== undefined) {
+              viewer.animation = variants[type].animation();
+            }
+
+            viewer.render();
+          }}
+        />
+      )}
+
       <button
         onClick={() => setToggleControl(!toggleControl)}
         title="Tarkastele skiniä"

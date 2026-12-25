@@ -27,8 +27,16 @@ const Skinview3d = ({
       width: width,
       height: height,
     });
-    if (skinUrl) viewer.loadSkin(skinUrl);
-    if (capeUrl) viewer.loadCape(capeUrl);
+    try {
+      if (skinUrl) viewer.loadSkin(skinUrl);
+    } catch (error) {
+      console.error("Failed to load skin:", error);
+    }
+    try {
+      if (capeUrl) viewer.loadCape(capeUrl);
+    } catch (error) {
+      console.error("Failed to load cape:", error);
+    }
     skinviewRef.current = viewer;
     if (onReady) {
       onReady(viewer);

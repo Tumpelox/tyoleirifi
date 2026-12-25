@@ -2,9 +2,10 @@
 
 import sharp from "sharp";
 
-import { sortPlayersByName } from "@/utils/sortingFunctions";
-import { Player, PlayerProfile, UUID } from "@/models";
-import { getPlayer, getPlayers } from "./playerData";
+import { getSorted, SortingFunctions } from "@/utils/sortingFunctions";
+import { Player, PlayerTextures, SignedPlayerUuid } from "@/models";
+import { getPlayers } from "./playerData";
+import { verifyPlayerUuid } from "@/utils/uuidVerify";
 
 export const getPlayerSkin = async (url: string) => {
   try {
@@ -63,11 +64,11 @@ export const getPlayerHead = async (url: string) => {
   }
 };
 
-export const getPlayerProfile = async (uuid: UUID) => {
+export const getPlayerTextures = async (uuid: SignedPlayerUuid) => {
   try {
-    const playerData = await getPlayer(uuid);
+    const verifiedUuid = verifyPlayerUuid(uuid);
 
-    if (!playerData) {
+    if (!verifiedUuid) {
       return null;
     }
 
@@ -78,7 +79,7 @@ export const getPlayerProfile = async (uuid: UUID) => {
           "Content-Type": "application/json",
         },
         next: { revalidate: 3600 },
-      }
+      },
     );
 
     if (res.status !== 200) return null;
@@ -90,8 +91,7 @@ export const getPlayerProfile = async (uuid: UUID) => {
     const skinUrl = data?.textures?.SKIN?.url;
     const capeUrl = data?.textures?.CAPE?.url;
 
-    const playerProfile: PlayerProfile = {
-      ...playerData,
+    const playerProfile: PlayerTextures = {
       skin: skinUrl,
       cape: capeUrl,
     };
@@ -103,9 +103,9 @@ export const getPlayerProfile = async (uuid: UUID) => {
   }
 };
 
-export const getPlayerProfiles = async (
+export const getSortedPlayers = async (
   limit: number | null = null,
-  sortFunction: (a: Player, b: Player) => number = sortPlayersByName
+  sortFunction: (typeof SortingFunctions)[keyof typeof SortingFunctions] = SortingFunctions.sortPlayersByName,
 ) => {
   try {
     const players = await getPlayers();
@@ -114,18 +114,10 @@ export const getPlayerProfiles = async (
       return null;
     }
 
-    const playerProfiles = await Promise.all(
-      players
-        .sort(sortFunction)
-        .slice(0, limit ?? players.length)
-        .map(async (player) => {
-          return await getPlayerProfile(player.uuid);
-        })
-    );
-
-    return playerProfiles.filter(
-      (profile): profile is PlayerProfile => profile !== null
-    );
+    return players
+      .toSorted(getSorted(sortFunction))
+      .slice(0, limit ?? players.length)
+      .filter((profile): profile is Player => profile !== null);
   } catch (e) {
     console.error("getPlayeProfiles ", e);
     return null;

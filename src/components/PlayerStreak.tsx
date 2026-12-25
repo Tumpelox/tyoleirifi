@@ -1,4 +1,4 @@
-import { PlayerProfile } from "@/models";
+import { Player } from "@/models";
 import { cn } from "@/utils/mergeClasses";
 import Image from "next/image";
 
@@ -7,7 +7,7 @@ const PlayerStreak = ({
   className,
   longest = false,
 }: {
-  player: PlayerProfile;
+  player: Player;
   className?: string;
   longest?: boolean;
 }) => {
