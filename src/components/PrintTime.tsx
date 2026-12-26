@@ -10,7 +10,7 @@ const PrintTime = ({
   showSeconds?: boolean;
 }) => {
   const hours = Math.floor(duration / 60 / 60);
-  const minutes = Math.round((duration - hours * 60 * 60) / 60);
+  const minutes = Math.floor((duration - hours * 60 * 60) / 60);
 
   if (className.length === 0) {
     return (
