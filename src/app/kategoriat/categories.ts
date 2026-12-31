@@ -47,6 +47,11 @@ export default [
       height: 16,
       width: 16,
     },
+    calculate: {
+      playerValue: "${minecraft:traded_with_villager}",
+      totalValue: "${total:minecraft:traded_with_villager}",
+      keys: ["minecraft:traded_with_villager"],
+    },
     display: {
       type: "number",
       playerValue: {
